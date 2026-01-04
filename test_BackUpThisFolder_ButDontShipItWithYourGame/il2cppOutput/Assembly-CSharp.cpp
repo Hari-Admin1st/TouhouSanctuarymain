@@ -1,0 +1,7055 @@
+﻿#include "pch-cpp.hpp"
+
+
+
+
+
+template <typename T1>
+struct VirtualActionInvoker1
+{
+	typedef void (*Action)(void*, T1, const RuntimeMethod*);
+
+	static inline void Invoke (Il2CppMethodSlot slot, RuntimeObject* obj, T1 p1)
+	{
+		const VirtualInvokeData& invokeData = il2cpp_codegen_get_virtual_invoke_data(slot, obj);
+		((Action)invokeData.methodPtr)(obj, p1, invokeData.method);
+	}
+};
+template <typename R>
+struct VirtualFuncInvoker0
+{
+	typedef R (*Func)(void*, const RuntimeMethod*);
+
+	static inline R Invoke (Il2CppMethodSlot slot, RuntimeObject* obj)
+	{
+		const VirtualInvokeData& invokeData = il2cpp_codegen_get_virtual_invoke_data(slot, obj);
+		return ((Func)invokeData.methodPtr)(obj, invokeData.method);
+	}
+};
+
+struct Action_1_tE8693FF0E67CDBA52BAFB211BFF1844D076ABAFB;
+struct Action_1_tD69A6DC9FBE94131E52F5A73B2A9D4AB51EEC404;
+struct Action_2_tD7438462601D3939500ED67463331FE00CFFBDB8;
+struct HashSet_1_t4A2F2B74276D0AD3ED0F873045BD61E9504ECAE2;
+struct InputControl_1_tC164085710F2FAA9161295C9B7FE273AF893CF66;
+struct InputProcessor_1_tFE49B42CB371A9A2A3F29802695BD251947AD0B4;
+struct InputProcessor_1_tD1A40E0E5825AAABC3416EC96E087FF6E6351DD2;
+struct List_1_tFED1C27AA4B8AC9813FF4858B3ABB1B3F74558EF;
+struct List_1_t2CDCA768E7F493F5EDEBC75AEB200FD621354E35;
+struct List_1_tB951CE80B58D1BF9650862451D8DAD8C231F207B;
+struct List_1_tE6BB71ABF15905EFA2BE92C38A2716547AEADB19;
+struct TweenRunner_1_t5BB0582F926E75E2FE795492679A6CF55A4B4BC4;
+struct InputProcessor_1U5BU5D_tFEE411B67EEAA6B997AF875A65D072993C8C809C;
+struct InputProcessor_1U5BU5D_t5083205703ED9D1A4B8037E3BBE765389957231A;
+struct ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031;
+struct CharU5BU5D_t799905CF001DD5F13F7DBB310181FC4D8B7D0AAB;
+struct DelegateU5BU5D_tC5AB7E8F745616680F337909D3A8E6C722CDF771;
+struct InputControlU5BU5D_t0B951FEF1504D6340387C4735F5D6F426F40FE17;
+struct IntPtrU5BU5D_tFD177F8C806A6921AD7150264CCC62FA00CAD832;
+struct InternedStringU5BU5D_t0B851758733FC0B118D84BE83AED10A0404C18D5;
+struct ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918;
+struct SecondarySpriteTextureU5BU5D_tC322D73EA4B9A8B747013A3584DEFEAFC0D87192;
+struct SelectableU5BU5D_t4160E135F02A40F75A63F787D36F31FEC6FE91A9;
+struct StackTraceU5BU5D_t32FBCB20930EAF5BAE3F450FF75228E5450DA0DF;
+struct TypeU5BU5D_t97234E1129B564EB38B8D85CAC2AD8B5B9522FFB;
+struct UIVertexU5BU5D_tBC532486B45D071A520751A90E819C77BA4E3D2F;
+struct UInt16U5BU5D_tEB7C42D811D999D2AA815BADC3FCCDD9C67B3F83;
+struct UInt32U5BU5D_t02FBD658AD156A17574ECE6106CF1FBFCC9807FA;
+struct Vector2U5BU5D_tFEBBC94BCC6C9C88277BA04047D2B3FDB6ED7FDA;
+struct Vector3U5BU5D_tFF1859CCE176131B909E2044F76443064254679C;
+struct ControlBitRangeNodeU5BU5D_t912A404149DE6D350D1735A026182C409C510F27;
+struct SectionU5BU5D_t9D3017555FFF42E71BE91904A2486EAF429F24C4;
+struct AnimationCurve_tCBFFAAD05CEBB35EF8D8631BD99914BE1A6BB354;
+struct AnimationTriggers_tA0DC06F89C5280C6DD972F6F4C8A56D7F4F79074;
+struct AsyncOperation_tD2789250E4B098DEDA92B366A577E500A92D2D3C;
+struct AxisControl_tD6613A2445A3C2BFA22C77E16CA3201AF72354A7;
+struct BaseRaycaster_t7DC8158FD3CA0193455344379DD5FF7CD5F1F832;
+struct Behaviour_t01970CFBBA658497AE30F311C447DB0440BAB7FA;
+struct Binder_t91BFCE95A7057FADF4D8A1A342AFE52872246235;
+struct Button_t6786514A57F7AFDEE5431112FEA0CAB24F5AE098;
+struct ButtonControl_t85949109B98AAF5B7ADC0285F0EC98A61EC88ECF;
+struct Camera_tA92CC927D7439999BC82DBEDC0AA45B470F9E184;
+struct CancellationTokenSource_tAAE1E0033BCFC233801F8CB4CED5C852B350CB7B;
+struct Canvas_t2DB4CEFDFF732884866C83F11ABF75F5AE8FFB26;
+struct CanvasRenderer_tAB9A55A976C4E3B2B37D0CE5616E5685A8B43860;
+struct Component_t39FBE53E5EFCF4409111FB22C15FF73717632EC3;
+struct Coroutine_t85EA685566A254C23F3FD77AB5BDFFFF8799596B;
+struct DelegateData_t9B286B493293CD2D23A5B2B5EF0E5B1324C2B77E;
+struct DeltaControl_t63053AF5E0CD02B62F3CDE79821E4A12F72D573B;
+struct EventSystem_t61C51380B105BE9D2C39C4F15B7E655659957707;
+struct FontData_tB8E562846C6CB59C43260F69AE346B9BF3157224;
+struct GameObject_t76FEDD663AB33C991A9C9A23129337651094216F;
+struct GlobalTapFx_tB57F3378472579BAAA054D582DB27B3CB5011392;
+struct Graphic_tCBFCA4585A19E2B75465AECFEAC43F4016BF7931;
+struct IDictionary_t6D03155AF1FA9083817AA5B6AD7DEEACC26AB220;
+struct IEnumerator_t7B609C2FFA6EB5167D9C62A0C32A21DE2F666DAA;
+struct Image_tBC1D03F63BF71132E9A5E472B8742F172A011E7E;
+struct InputDevice_t8BCF67533E872A75779C24C93D1D7085B72D364B;
+struct IntegerControl_tA24544EFF42204852F638FF5147F754962C997AB;
+struct InvokableCallList_t309E1C8C7CE885A0D2F98C84CEA77A8935688382;
+struct Material_t18053F08F347D0DCA5E1140EC7EC4533DD8A14E3;
+struct MemberFilter_tF644F1AE82F611B677CE1964D5A3277DDA21D553;
+struct Mesh_t6D9C539763A09BC2B12AEAEF36F6DFFC98AE63D4;
+struct MethodInfo_t;
+struct MonoBehaviour_t532A11E69716D348D8AA7F854AFCBFCB8AD17F71;
+struct NotSupportedException_t1429765983D409BD2986508963C98D214E4EBF4A;
+struct Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C;
+struct PersistentCallGroup_tB826EDF15DC80F71BCBCD8E410FD959A04C33F25;
+struct Pointer_t800EF2832B62E889AC9C182E3B18098AF220E32A;
+struct PointerEventData_t9670F3C7D823CCB738A1604C72A1EB90292396FB;
+struct Readme_tE17B99201D0F52BD5727638AD3F41072A65B3BBB;
+struct RectMask2D_tACF92BE999C791A665BD1ADEABF5BCEB82846670;
+struct RectTransform_t6C5DA5E41A89E0F488B001E45E58963480E543A5;
+struct SafeArea_t59162D0EF5A5E3B0322D4409B203FDDACC05A435;
+struct SafeSerializationManager_tCBB85B95DFD1634237140CD892E82D06ECB3F5E6;
+struct SakuraRain_t86C379C655E2FF26F6787258B75218CC607D4AFD;
+struct SceneFader_t41A0B4278C6BCDB89DEB66C032DF3623F7693E70;
+struct ScriptableObject_tB3BFDB921A1B1795B38A5417D3B97A89A140436A;
+struct Selectable_t3251808068A17B8E92FB33590A4C2FA66D456712;
+struct Slider_t87EA570E3D6556CABF57456C2F3873FFD86E652F;
+struct Sprite_tAFF74BC83CD68037494CB0B4F28CBDF8971CAB99;
+struct StartFlow_tBA90E79E8709679D2C9E43AAA76501B6E2D382A8;
+struct String_t;
+struct TapFX_t123805582160BE88FC13C2756F1EB7AD79D02673;
+struct TapFxOnUI_tBC5F3DCA836102DAEAED2EBAB6BA51C467FD60EB;
+struct TapInputCatcherUI_t6672867F410DAEF8089FD59F78069EFC7A2282E2;
+struct Text_tD60B2346DAA6666BF0D822FF607F0B220C2B9E62;
+struct TextGenerator_t85D00417640A53953556C01F9D4E7DDE1ABD8FEC;
+struct Texture2D_tE6505BC111DD8A424A9DBE8E05D7D09E11FFFCF4;
+struct Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1;
+struct Type_t;
+struct UIButtonPulse_tC501CB0AE459445BBF8BBC07E74BDCEE79806023;
+struct UIDocument_t4186BEBCC01278F63B895274AA08AD9ADFBF4C77;
+struct UnityAction_t11A1F3B953B365C072A5DCC32677EE1796A962A7;
+struct UnityEvent_tDC2C3548799DBC91D1E3F3DE60083A66F4751977;
+struct UnitySourceGeneratedAssemblyMonoScriptTypes_v1_tC95F24D0C6E6B77389433852BB389F39C692926E;
+struct Vector2Control_t8D1B4021A1D82671AF916D3C0A476AA94E46A432;
+struct VertexHelper_tB905FCB02AE67CBEE5F265FE37A5938FC5D136FE;
+struct VisualElement_t2667F9D19E62C7A315927506C06F223AB9234115;
+struct Void_t4861ACF8F4594C3437BB48B6E56783494B843915;
+struct WaitForSecondsRealtime_tA8CE0AAB4B0C872B843E7973637037D17682BA01;
+struct ButtonClickedEvent_t8EA72E90B3BD1392FB3B3EF167D5121C23569E4C;
+struct CameraCallback_t844E527BFE37BC0495E7F67993E43C07642DA9DD;
+struct WillRenderCanvases_tA4A6E66DBA797DCB45B995DBA449A9D1D80D0FBC;
+struct CullStateChangedEvent_t6073CD0D951EC1256BF74B8F9107D68FC89B99B8;
+struct Section_t50C894D0A717C2368EBAAE5477D4E8626D0B5401;
+struct ReapplyDrivenProperties_t3482EA130A01FF7EE2EEFE37F66A5215D08CFE24;
+struct U3CFadeU3Ed__3_t822934C392FBDAEB17B32E932496868DF24A0645;
+struct SliderEvent_t92A82EF6C62E15AF92B640FE2D960E877E8C6555;
+struct U3CU3Ec_t28280F07374B152ED6C8F4473910E70F493FD9B6;
+struct U3CBlinkPrayTextU3Ed__23_tF2D391E5869EF710A88112142034B0D72DAC38A8;
+struct U3CGoNextU3Ed__22_t7319DA8DECC04745C584A5B2DCA591FAE8B8A27C;
+struct U3CRunSplashFlowU3Ed__21_t3F2A046A51C3E0975FFD681C210861E26EB003EC;
+
+IL2CPP_EXTERN_C RuntimeClass* ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031_il2cpp_TypeInfo_var;
+IL2CPP_EXTERN_C RuntimeClass* Debug_t8394C7EEAECA3689C2C9B9DE9C7166D73596276F_il2cpp_TypeInfo_var;
+IL2CPP_EXTERN_C RuntimeClass* GameObject_t76FEDD663AB33C991A9C9A23129337651094216F_il2cpp_TypeInfo_var;
+IL2CPP_EXTERN_C RuntimeClass* GlobalTapFx_tB57F3378472579BAAA054D582DB27B3CB5011392_il2cpp_TypeInfo_var;
+IL2CPP_EXTERN_C RuntimeClass* Mathf_tE284D016E3B297B72311AAD9EB8F0E643F6A4682_il2cpp_TypeInfo_var;
+IL2CPP_EXTERN_C RuntimeClass* NotSupportedException_t1429765983D409BD2986508963C98D214E4EBF4A_il2cpp_TypeInfo_var;
+IL2CPP_EXTERN_C RuntimeClass* Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var;
+IL2CPP_EXTERN_C RuntimeClass* Pointer_t800EF2832B62E889AC9C182E3B18098AF220E32A_il2cpp_TypeInfo_var;
+IL2CPP_EXTERN_C RuntimeClass* Quaternion_tDA59F214EF07D7700B26E40E562F267AF7306974_il2cpp_TypeInfo_var;
+IL2CPP_EXTERN_C RuntimeClass* RectTransformUtility_t65C00A84A72F17D78B81F2E7D88C2AA98AB61244_il2cpp_TypeInfo_var;
+IL2CPP_EXTERN_C RuntimeClass* RectTransform_t6C5DA5E41A89E0F488B001E45E58963480E543A5_il2cpp_TypeInfo_var;
+IL2CPP_EXTERN_C RuntimeClass* SceneManager_tA0EF56A88ACA4A15731AF7FDC10A869FA4C698FA_il2cpp_TypeInfo_var;
+IL2CPP_EXTERN_C RuntimeClass* TypeU5BU5D_t97234E1129B564EB38B8D85CAC2AD8B5B9522FFB_il2cpp_TypeInfo_var;
+IL2CPP_EXTERN_C RuntimeClass* U3CBlinkPrayTextU3Ed__23_tF2D391E5869EF710A88112142034B0D72DAC38A8_il2cpp_TypeInfo_var;
+IL2CPP_EXTERN_C RuntimeClass* U3CFadeU3Ed__3_t822934C392FBDAEB17B32E932496868DF24A0645_il2cpp_TypeInfo_var;
+IL2CPP_EXTERN_C RuntimeClass* U3CGoNextU3Ed__22_t7319DA8DECC04745C584A5B2DCA591FAE8B8A27C_il2cpp_TypeInfo_var;
+IL2CPP_EXTERN_C RuntimeClass* U3CRunSplashFlowU3Ed__21_t3F2A046A51C3E0975FFD681C210861E26EB003EC_il2cpp_TypeInfo_var;
+IL2CPP_EXTERN_C RuntimeClass* U3CU3Ec_t28280F07374B152ED6C8F4473910E70F493FD9B6_il2cpp_TypeInfo_var;
+IL2CPP_EXTERN_C RuntimeClass* UnityAction_t11A1F3B953B365C072A5DCC32677EE1796A962A7_il2cpp_TypeInfo_var;
+IL2CPP_EXTERN_C RuntimeClass* Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7_il2cpp_TypeInfo_var;
+IL2CPP_EXTERN_C RuntimeClass* Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2_il2cpp_TypeInfo_var;
+IL2CPP_EXTERN_C RuntimeClass* WaitForSecondsRealtime_tA8CE0AAB4B0C872B843E7973637037D17682BA01_il2cpp_TypeInfo_var;
+IL2CPP_EXTERN_C RuntimeField* U3CPrivateImplementationDetailsU3E_t0F5473E849A5A5185A9F4C5246F0C32816C49FCA____41FC1441F4580DDFDD6F1558C298C46306DD55412F63041A98CA4BA48ACFE095_FieldInfo_var;
+IL2CPP_EXTERN_C RuntimeField* U3CPrivateImplementationDetailsU3E_t0F5473E849A5A5185A9F4C5246F0C32816C49FCA____BACEEEE725EBDDB60292DD96EAF371BDCA91CF7FE82E5F37D02E9685F0F17AB0_FieldInfo_var;
+IL2CPP_EXTERN_C String_t* _stringLiteral0958A18190FA3B0288FB96F0799FD154A0632631;
+IL2CPP_EXTERN_C String_t* _stringLiteral1842B8834D4E94A708E63A0CB7E30300FC6532D1;
+IL2CPP_EXTERN_C String_t* _stringLiteral507A2DF9FE4D354CB5335FDCD7A08B99B20E2438;
+IL2CPP_EXTERN_C String_t* _stringLiteral53A826C5CB1AA9FCCD2A1F87FE7808D95367F836;
+IL2CPP_EXTERN_C String_t* _stringLiteral563C809AEC3C7538484C78CC2059166A907C3BB6;
+IL2CPP_EXTERN_C String_t* _stringLiteral6A064A399C5D5C0D4BC8CC07A7311B215D79FD89;
+IL2CPP_EXTERN_C String_t* _stringLiteral758E1223E37DB498BF4E25C1DC407152FAF71C71;
+IL2CPP_EXTERN_C String_t* _stringLiteral7646E3A8241CC2CA0526A0F4CC3A56CD12232A4E;
+IL2CPP_EXTERN_C String_t* _stringLiteral8C6D7D9FD0C9F36B2F19C2B2CED036116618A0E4;
+IL2CPP_EXTERN_C String_t* _stringLiteral8EDCCD053F8C4404E95F77A802694B17C187F4EA;
+IL2CPP_EXTERN_C String_t* _stringLiteral9DAECDCE5DEC4F40CDF9BDBCC5CF30CCDF7E4D78;
+IL2CPP_EXTERN_C String_t* _stringLiteralA654CCEDEE30881B709A7040E9D889E00CEA6E97;
+IL2CPP_EXTERN_C String_t* _stringLiteralAFC2C7A52A20F92146D510EB0882BC8A63F21BB7;
+IL2CPP_EXTERN_C String_t* _stringLiteralB0C5D91315516C84F36CABAEF630E695B012DE99;
+IL2CPP_EXTERN_C String_t* _stringLiteralB0F9AF4E157B4A52112A318C154349928C0DACF7;
+IL2CPP_EXTERN_C String_t* _stringLiteralC3EE9D2BFFB8243F976A5D5EF889C43EBDF7CD94;
+IL2CPP_EXTERN_C String_t* _stringLiteralD00138D7CC29EAAFD79E94F08D74ACC43BC7303F;
+IL2CPP_EXTERN_C String_t* _stringLiteralE66D0127F406086C5A40D1A453613CB9DF255C40;
+IL2CPP_EXTERN_C String_t* _stringLiteralE7F3A56D98C3FF92F8A9A18EA627907ABD7A8DAB;
+IL2CPP_EXTERN_C String_t* _stringLiteralE9C276987A94F49F88F906ABFDB3F1BE940DF8AC;
+IL2CPP_EXTERN_C const RuntimeMethod* Component_GetComponent_TisButton_t6786514A57F7AFDEE5431112FEA0CAB24F5AE098_mFF8BA4CA5D7158D1D6249559A3289E7A6DF0A2BB_RuntimeMethod_var;
+IL2CPP_EXTERN_C const RuntimeMethod* Component_GetComponent_TisImage_tBC1D03F63BF71132E9A5E472B8742F172A011E7E_mE74EE63C85A63FC34DCFC631BC229207B420BC79_RuntimeMethod_var;
+IL2CPP_EXTERN_C const RuntimeMethod* Component_GetComponent_TisRectTransform_t6C5DA5E41A89E0F488B001E45E58963480E543A5_m0640480E7E38BB88B0D1F6AD59E697C8EE6AAFA4_RuntimeMethod_var;
+IL2CPP_EXTERN_C const RuntimeMethod* Component_GetComponent_TisSceneFader_t41A0B4278C6BCDB89DEB66C032DF3623F7693E70_mC4B07762AE35F4D407A5C353400E132C8CFCEE35_RuntimeMethod_var;
+IL2CPP_EXTERN_C const RuntimeMethod* GameObject_GetComponent_TisImage_tBC1D03F63BF71132E9A5E472B8742F172A011E7E_mA59EA7D5F9133B2593F4AB70B099928BA955EE7D_RuntimeMethod_var;
+IL2CPP_EXTERN_C const RuntimeMethod* GameObject_GetComponent_TisRectTransform_t6C5DA5E41A89E0F488B001E45E58963480E543A5_m1592DCB5AA07291F73A76006F0913A64DFB8A9C4_RuntimeMethod_var;
+IL2CPP_EXTERN_C const RuntimeMethod* InputControl_1_ReadValue_m362E05F00FE8CF8FC52F0D673291907EC7FA6541_RuntimeMethod_var;
+IL2CPP_EXTERN_C const RuntimeMethod* Object_Instantiate_TisTapFX_t123805582160BE88FC13C2756F1EB7AD79D02673_mCC8E53C1FD3A0D4E12FE30E01D04F643C975771F_RuntimeMethod_var;
+IL2CPP_EXTERN_C const RuntimeMethod* StartFlow_OnClickStart_mF0DB4B57131DE09F518A116F709F4F0AE56CF7D3_RuntimeMethod_var;
+IL2CPP_EXTERN_C const RuntimeMethod* U3CBlinkPrayTextU3Ed__23_System_Collections_IEnumerator_Reset_m077E94D7D1B89AC37848400D0ED903D997B0EBB4_RuntimeMethod_var;
+IL2CPP_EXTERN_C const RuntimeMethod* U3CFadeU3Ed__3_System_Collections_IEnumerator_Reset_m9B685866570198F6252CFFE50DC67139D82F8D95_RuntimeMethod_var;
+IL2CPP_EXTERN_C const RuntimeMethod* U3CGoNextU3Ed__22_System_Collections_IEnumerator_Reset_mB8C3195EF0C38494C2D532593A11A2B935BCC1BD_RuntimeMethod_var;
+IL2CPP_EXTERN_C const RuntimeMethod* U3CRunSplashFlowU3Ed__21_System_Collections_IEnumerator_Reset_m128E042FD84599E1B79A052F85479B626BDBF88C_RuntimeMethod_var;
+IL2CPP_EXTERN_C const RuntimeMethod* U3CU3Ec_U3CStartU3Eb__19_0_m3C52B610024BEB3DDC245D8B9317A3070D16BA2D_RuntimeMethod_var;
+IL2CPP_EXTERN_C const RuntimeType* Image_tBC1D03F63BF71132E9A5E472B8742F172A011E7E_0_0_0_var;
+IL2CPP_EXTERN_C const RuntimeType* RectTransform_t6C5DA5E41A89E0F488B001E45E58963480E543A5_0_0_0_var;
+struct Delegate_t_marshaled_com;
+struct Delegate_t_marshaled_pinvoke;
+struct Exception_t_marshaled_com;
+struct Exception_t_marshaled_pinvoke;
+
+struct ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031;
+struct TypeU5BU5D_t97234E1129B564EB38B8D85CAC2AD8B5B9522FFB;
+
+IL2CPP_EXTERN_C_BEGIN
+IL2CPP_EXTERN_C_END
+
+#ifdef __clang__
+#pragma clang diagnostic push
+#pragma clang diagnostic ignored "-Winvalid-offsetof"
+#pragma clang diagnostic ignored "-Wunused-variable"
+#endif
+struct U3CModuleU3E_tBB65183F1134474D09FF49B95625D25472B9BA8B 
+{
+};
+struct U3CPrivateImplementationDetailsU3E_t0F5473E849A5A5185A9F4C5246F0C32816C49FCA  : public RuntimeObject
+{
+};
+struct AbstractEventData_tAE1A127ED657117548181D29FFE4B1B14D8E67F7  : public RuntimeObject
+{
+	bool ___m_Used;
+};
+struct CustomYieldInstruction_t6B81A50D5D210C1ACAAE247FB53B65CDFFEB7617  : public RuntimeObject
+{
+};
+struct MemberInfo_t  : public RuntimeObject
+{
+};
+struct String_t  : public RuntimeObject
+{
+	int32_t ____stringLength;
+	Il2CppChar ____firstChar;
+};
+struct UnityEventBase_t4968A4C72559F35C0923E4BD9C042C3A842E1DB8  : public RuntimeObject
+{
+	InvokableCallList_t309E1C8C7CE885A0D2F98C84CEA77A8935688382* ___m_Calls;
+	PersistentCallGroup_tB826EDF15DC80F71BCBCD8E410FD959A04C33F25* ___m_PersistentCalls;
+	bool ___m_CallsDirty;
+};
+struct UnitySourceGeneratedAssemblyMonoScriptTypes_v1_tC95F24D0C6E6B77389433852BB389F39C692926E  : public RuntimeObject
+{
+};
+struct ValueType_t6D9B272BD21782F0A9A14F2E41F85A50E97A986F  : public RuntimeObject
+{
+};
+struct ValueType_t6D9B272BD21782F0A9A14F2E41F85A50E97A986F_marshaled_pinvoke
+{
+};
+struct ValueType_t6D9B272BD21782F0A9A14F2E41F85A50E97A986F_marshaled_com
+{
+};
+struct YieldInstruction_tFCE35FD0907950EFEE9BC2890AC664E41C53728D  : public RuntimeObject
+{
+};
+struct YieldInstruction_tFCE35FD0907950EFEE9BC2890AC664E41C53728D_marshaled_pinvoke
+{
+};
+struct YieldInstruction_tFCE35FD0907950EFEE9BC2890AC664E41C53728D_marshaled_com
+{
+};
+struct Section_t50C894D0A717C2368EBAAE5477D4E8626D0B5401  : public RuntimeObject
+{
+	String_t* ___heading;
+	String_t* ___text;
+	String_t* ___linkText;
+	String_t* ___url;
+};
+struct U3CFadeU3Ed__3_t822934C392FBDAEB17B32E932496868DF24A0645  : public RuntimeObject
+{
+	int32_t ___U3CU3E1__state;
+	RuntimeObject* ___U3CU3E2__current;
+	float ___from;
+	float ___to;
+	SceneFader_t41A0B4278C6BCDB89DEB66C032DF3623F7693E70* ___U3CU3E4__this;
+	float ___dur;
+	float ___U3CtU3E5__2;
+};
+struct U3CU3Ec_t28280F07374B152ED6C8F4473910E70F493FD9B6  : public RuntimeObject
+{
+};
+struct U3CGoNextU3Ed__22_t7319DA8DECC04745C584A5B2DCA591FAE8B8A27C  : public RuntimeObject
+{
+	int32_t ___U3CU3E1__state;
+	RuntimeObject* ___U3CU3E2__current;
+	StartFlow_tBA90E79E8709679D2C9E43AAA76501B6E2D382A8* ___U3CU3E4__this;
+	AsyncOperation_tD2789250E4B098DEDA92B366A577E500A92D2D3C* ___U3CopU3E5__2;
+};
+struct U3CRunSplashFlowU3Ed__21_t3F2A046A51C3E0975FFD681C210861E26EB003EC  : public RuntimeObject
+{
+	int32_t ___U3CU3E1__state;
+	RuntimeObject* ___U3CU3E2__current;
+	StartFlow_tBA90E79E8709679D2C9E43AAA76501B6E2D382A8* ___U3CU3E4__this;
+};
+struct InlinedArray_1_t2A86A6C75E0160EE14310E053C5249518871D847 
+{
+	int32_t ___length;
+	InputProcessor_1_tFE49B42CB371A9A2A3F29802695BD251947AD0B4* ___firstValue;
+	InputProcessor_1U5BU5D_tFEE411B67EEAA6B997AF875A65D072993C8C809C* ___additionalValues;
+};
+struct InlinedArray_1_tE5F1062E65707D24360CEAC52E03D32C6E5BA8BB 
+{
+	int32_t ___length;
+	InputProcessor_1_tD1A40E0E5825AAABC3416EC96E087FF6E6351DD2* ___firstValue;
+	InputProcessor_1U5BU5D_t5083205703ED9D1A4B8037E3BBE765389957231A* ___additionalValues;
+};
+struct BaseEventData_tE03A848325C0AE8E76C6CA15FD86395EBF83364F  : public AbstractEventData_tAE1A127ED657117548181D29FFE4B1B14D8E67F7
+{
+	EventSystem_t61C51380B105BE9D2C39C4F15B7E655659957707* ___m_EventSystem;
+};
+struct Boolean_t09A6377A54BE2F9E6985A8149F19234FD7DDFE22 
+{
+	bool ___m_value;
+};
+struct Byte_t94D9231AC217BE4D2E004C4CD32DF6D099EA41A3 
+{
+	uint8_t ___m_value;
+};
+struct Color_tD001788D726C3A7F1379BEED0260B9591F440C1F 
+{
+	float ___r;
+	float ___g;
+	float ___b;
+	float ___a;
+};
+struct DrivenRectTransformTracker_tFB0706C933E3C68E4F377C204FCEEF091F1EE0B1 
+{
+	union
+	{
+		struct
+		{
+		};
+		uint8_t DrivenRectTransformTracker_tFB0706C933E3C68E4F377C204FCEEF091F1EE0B1__padding[1];
+	};
+};
+struct Enum_t2A1A94B24E3B776EEF4E5E485E290BB9D4D072E2  : public ValueType_t6D9B272BD21782F0A9A14F2E41F85A50E97A986F
+{
+};
+struct Enum_t2A1A94B24E3B776EEF4E5E485E290BB9D4D072E2_marshaled_pinvoke
+{
+};
+struct Enum_t2A1A94B24E3B776EEF4E5E485E290BB9D4D072E2_marshaled_com
+{
+};
+struct FourCC_tA6CAA4015BC25A7F1053B6C512202D57A9C994ED 
+{
+	int32_t ___m_Code;
+};
+struct InputDeviceDescription_tE86DD77422AAF60ADDAC788B31E5A05E739B708F 
+{
+	String_t* ___m_InterfaceName;
+	String_t* ___m_DeviceClass;
+	String_t* ___m_Manufacturer;
+	String_t* ___m_Product;
+	String_t* ___m_Serial;
+	String_t* ___m_Version;
+	String_t* ___m_Capabilities;
+};
+struct InputDeviceDescription_tE86DD77422AAF60ADDAC788B31E5A05E739B708F_marshaled_pinvoke
+{
+	char* ___m_InterfaceName;
+	char* ___m_DeviceClass;
+	char* ___m_Manufacturer;
+	char* ___m_Product;
+	char* ___m_Serial;
+	char* ___m_Version;
+	char* ___m_Capabilities;
+};
+struct InputDeviceDescription_tE86DD77422AAF60ADDAC788B31E5A05E739B708F_marshaled_com
+{
+	Il2CppChar* ___m_InterfaceName;
+	Il2CppChar* ___m_DeviceClass;
+	Il2CppChar* ___m_Manufacturer;
+	Il2CppChar* ___m_Product;
+	Il2CppChar* ___m_Serial;
+	Il2CppChar* ___m_Version;
+	Il2CppChar* ___m_Capabilities;
+};
+struct Int32_t680FF22E76F6EFAD4375103CBBFFA0421349384C 
+{
+	int32_t ___m_value;
+};
+struct IntPtr_t 
+{
+	void* ___m_value;
+};
+struct InternedString_t8D62A48CB7D85AAE9CFCCCFB0A77AC2844905735 
+{
+	String_t* ___m_StringOriginalCase;
+	String_t* ___m_StringLowerCase;
+};
+struct InternedString_t8D62A48CB7D85AAE9CFCCCFB0A77AC2844905735_marshaled_pinvoke
+{
+	char* ___m_StringOriginalCase;
+	char* ___m_StringLowerCase;
+};
+struct InternedString_t8D62A48CB7D85AAE9CFCCCFB0A77AC2844905735_marshaled_com
+{
+	Il2CppChar* ___m_StringOriginalCase;
+	Il2CppChar* ___m_StringLowerCase;
+};
+struct Mathf_tE284D016E3B297B72311AAD9EB8F0E643F6A4682 
+{
+	union
+	{
+		struct
+		{
+		};
+		uint8_t Mathf_tE284D016E3B297B72311AAD9EB8F0E643F6A4682__padding[1];
+	};
+};
+struct Quaternion_tDA59F214EF07D7700B26E40E562F267AF7306974 
+{
+	float ___x;
+	float ___y;
+	float ___z;
+	float ___w;
+};
+struct Rect_tA04E0F8A1830E767F40FB27ECD8D309303571F0D 
+{
+	float ___m_XMin;
+	float ___m_YMin;
+	float ___m_Width;
+	float ___m_Height;
+};
+struct Single_t4530F2FF86FCB0DC29F35385CA1BD21BE294761C 
+{
+	float ___m_value;
+};
+struct SpriteState_tC8199570BE6337FB5C49347C97892B4222E5AACD 
+{
+	Sprite_tAFF74BC83CD68037494CB0B4F28CBDF8971CAB99* ___m_HighlightedSprite;
+	Sprite_tAFF74BC83CD68037494CB0B4F28CBDF8971CAB99* ___m_PressedSprite;
+	Sprite_tAFF74BC83CD68037494CB0B4F28CBDF8971CAB99* ___m_SelectedSprite;
+	Sprite_tAFF74BC83CD68037494CB0B4F28CBDF8971CAB99* ___m_DisabledSprite;
+};
+struct SpriteState_tC8199570BE6337FB5C49347C97892B4222E5AACD_marshaled_pinvoke
+{
+	Sprite_tAFF74BC83CD68037494CB0B4F28CBDF8971CAB99* ___m_HighlightedSprite;
+	Sprite_tAFF74BC83CD68037494CB0B4F28CBDF8971CAB99* ___m_PressedSprite;
+	Sprite_tAFF74BC83CD68037494CB0B4F28CBDF8971CAB99* ___m_SelectedSprite;
+	Sprite_tAFF74BC83CD68037494CB0B4F28CBDF8971CAB99* ___m_DisabledSprite;
+};
+struct SpriteState_tC8199570BE6337FB5C49347C97892B4222E5AACD_marshaled_com
+{
+	Sprite_tAFF74BC83CD68037494CB0B4F28CBDF8971CAB99* ___m_HighlightedSprite;
+	Sprite_tAFF74BC83CD68037494CB0B4F28CBDF8971CAB99* ___m_PressedSprite;
+	Sprite_tAFF74BC83CD68037494CB0B4F28CBDF8971CAB99* ___m_SelectedSprite;
+	Sprite_tAFF74BC83CD68037494CB0B4F28CBDF8971CAB99* ___m_DisabledSprite;
+};
+struct UnityEvent_tDC2C3548799DBC91D1E3F3DE60083A66F4751977  : public UnityEventBase_t4968A4C72559F35C0923E4BD9C042C3A842E1DB8
+{
+	ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918* ___m_InvokeArray;
+};
+struct Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 
+{
+	float ___x;
+	float ___y;
+};
+struct Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 
+{
+	float ___x;
+	float ___y;
+	float ___z;
+};
+struct Vector4_t58B63D32F48C0DBF50DE2C60794C4676C80EDBE3 
+{
+	float ___x;
+	float ___y;
+	float ___z;
+	float ___w;
+};
+struct Void_t4861ACF8F4594C3437BB48B6E56783494B843915 
+{
+	union
+	{
+		struct
+		{
+		};
+		uint8_t Void_t4861ACF8F4594C3437BB48B6E56783494B843915__padding[1];
+	};
+};
+struct WaitForSecondsRealtime_tA8CE0AAB4B0C872B843E7973637037D17682BA01  : public CustomYieldInstruction_t6B81A50D5D210C1ACAAE247FB53B65CDFFEB7617
+{
+	float ___U3CwaitTimeU3Ek__BackingField;
+	float ___m_WaitUntilTime;
+};
+#pragma pack(push, tp, 1)
+struct __StaticArrayInitTypeSizeU3D177_tA65854393A6A9F896787FBB5D5DE3F8304303383 
+{
+	union
+	{
+		struct
+		{
+			union
+			{
+			};
+		};
+		uint8_t __StaticArrayInitTypeSizeU3D177_tA65854393A6A9F896787FBB5D5DE3F8304303383__padding[177];
+	};
+};
+#pragma pack(pop, tp)
+#pragma pack(push, tp, 1)
+struct __StaticArrayInitTypeSizeU3D490_t406236E1E737B4D82F79633DD3A6A5FB0C0B952A 
+{
+	union
+	{
+		struct
+		{
+			union
+			{
+			};
+		};
+		uint8_t __StaticArrayInitTypeSizeU3D490_t406236E1E737B4D82F79633DD3A6A5FB0C0B952A__padding[490];
+	};
+};
+#pragma pack(pop, tp)
+struct MonoScriptData_t8F50E352855B96FFFC1D9CB07EACC90C99D73A3E 
+{
+	ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* ___FilePathsData;
+	ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* ___TypesData;
+	int32_t ___TotalTypes;
+	int32_t ___TotalFiles;
+	bool ___IsEditorOnly;
+};
+struct MonoScriptData_t8F50E352855B96FFFC1D9CB07EACC90C99D73A3E_marshaled_pinvoke
+{
+	Il2CppSafeArray* ___FilePathsData;
+	Il2CppSafeArray* ___TypesData;
+	int32_t ___TotalTypes;
+	int32_t ___TotalFiles;
+	int32_t ___IsEditorOnly;
+};
+struct MonoScriptData_t8F50E352855B96FFFC1D9CB07EACC90C99D73A3E_marshaled_com
+{
+	Il2CppSafeArray* ___FilePathsData;
+	Il2CppSafeArray* ___TypesData;
+	int32_t ___TotalTypes;
+	int32_t ___TotalFiles;
+	int32_t ___IsEditorOnly;
+};
+struct AnimationCurve_tCBFFAAD05CEBB35EF8D8631BD99914BE1A6BB354  : public RuntimeObject
+{
+	intptr_t ___m_Ptr;
+	bool ___m_RequiresNativeCleanup;
+};
+struct AnimationCurve_tCBFFAAD05CEBB35EF8D8631BD99914BE1A6BB354_marshaled_pinvoke
+{
+	intptr_t ___m_Ptr;
+	int32_t ___m_RequiresNativeCleanup;
+};
+struct AnimationCurve_tCBFFAAD05CEBB35EF8D8631BD99914BE1A6BB354_marshaled_com
+{
+	intptr_t ___m_Ptr;
+	int32_t ___m_RequiresNativeCleanup;
+};
+struct AsyncOperation_tD2789250E4B098DEDA92B366A577E500A92D2D3C  : public YieldInstruction_tFCE35FD0907950EFEE9BC2890AC664E41C53728D
+{
+	intptr_t ___m_Ptr;
+	Action_1_tE8693FF0E67CDBA52BAFB211BFF1844D076ABAFB* ___m_completeCallback;
+};
+struct AsyncOperation_tD2789250E4B098DEDA92B366A577E500A92D2D3C_marshaled_pinvoke : public YieldInstruction_tFCE35FD0907950EFEE9BC2890AC664E41C53728D_marshaled_pinvoke
+{
+	intptr_t ___m_Ptr;
+	Il2CppMethodPointer ___m_completeCallback;
+};
+struct AsyncOperation_tD2789250E4B098DEDA92B366A577E500A92D2D3C_marshaled_com : public YieldInstruction_tFCE35FD0907950EFEE9BC2890AC664E41C53728D_marshaled_com
+{
+	intptr_t ___m_Ptr;
+	Il2CppMethodPointer ___m_completeCallback;
+};
+struct ColorBlock_tDD7C62E7AFE442652FC98F8D058CE8AE6BFD7C11 
+{
+	Color_tD001788D726C3A7F1379BEED0260B9591F440C1F ___m_NormalColor;
+	Color_tD001788D726C3A7F1379BEED0260B9591F440C1F ___m_HighlightedColor;
+	Color_tD001788D726C3A7F1379BEED0260B9591F440C1F ___m_PressedColor;
+	Color_tD001788D726C3A7F1379BEED0260B9591F440C1F ___m_SelectedColor;
+	Color_tD001788D726C3A7F1379BEED0260B9591F440C1F ___m_DisabledColor;
+	float ___m_ColorMultiplier;
+	float ___m_FadeDuration;
+};
+struct Coroutine_t85EA685566A254C23F3FD77AB5BDFFFF8799596B  : public YieldInstruction_tFCE35FD0907950EFEE9BC2890AC664E41C53728D
+{
+	intptr_t ___m_Ptr;
+};
+struct Coroutine_t85EA685566A254C23F3FD77AB5BDFFFF8799596B_marshaled_pinvoke : public YieldInstruction_tFCE35FD0907950EFEE9BC2890AC664E41C53728D_marshaled_pinvoke
+{
+	intptr_t ___m_Ptr;
+};
+struct Coroutine_t85EA685566A254C23F3FD77AB5BDFFFF8799596B_marshaled_com : public YieldInstruction_tFCE35FD0907950EFEE9BC2890AC664E41C53728D_marshaled_com
+{
+	intptr_t ___m_Ptr;
+};
+struct Delegate_t  : public RuntimeObject
+{
+	intptr_t ___method_ptr;
+	intptr_t ___invoke_impl;
+	RuntimeObject* ___m_target;
+	intptr_t ___method;
+	intptr_t ___delegate_trampoline;
+	intptr_t ___extra_arg;
+	intptr_t ___method_code;
+	intptr_t ___interp_method;
+	intptr_t ___interp_invoke_impl;
+	MethodInfo_t* ___method_info;
+	MethodInfo_t* ___original_method_info;
+	DelegateData_t9B286B493293CD2D23A5B2B5EF0E5B1324C2B77E* ___data;
+	bool ___method_is_virtual;
+};
+struct Delegate_t_marshaled_pinvoke
+{
+	intptr_t ___method_ptr;
+	intptr_t ___invoke_impl;
+	Il2CppIUnknown* ___m_target;
+	intptr_t ___method;
+	intptr_t ___delegate_trampoline;
+	intptr_t ___extra_arg;
+	intptr_t ___method_code;
+	intptr_t ___interp_method;
+	intptr_t ___interp_invoke_impl;
+	MethodInfo_t* ___method_info;
+	MethodInfo_t* ___original_method_info;
+	DelegateData_t9B286B493293CD2D23A5B2B5EF0E5B1324C2B77E* ___data;
+	int32_t ___method_is_virtual;
+};
+struct Delegate_t_marshaled_com
+{
+	intptr_t ___method_ptr;
+	intptr_t ___invoke_impl;
+	Il2CppIUnknown* ___m_target;
+	intptr_t ___method;
+	intptr_t ___delegate_trampoline;
+	intptr_t ___extra_arg;
+	intptr_t ___method_code;
+	intptr_t ___interp_method;
+	intptr_t ___interp_invoke_impl;
+	MethodInfo_t* ___method_info;
+	MethodInfo_t* ___original_method_info;
+	DelegateData_t9B286B493293CD2D23A5B2B5EF0E5B1324C2B77E* ___data;
+	int32_t ___method_is_virtual;
+};
+struct Exception_t  : public RuntimeObject
+{
+	String_t* ____className;
+	String_t* ____message;
+	RuntimeObject* ____data;
+	Exception_t* ____innerException;
+	String_t* ____helpURL;
+	RuntimeObject* ____stackTrace;
+	String_t* ____stackTraceString;
+	String_t* ____remoteStackTraceString;
+	int32_t ____remoteStackIndex;
+	RuntimeObject* ____dynamicMethods;
+	int32_t ____HResult;
+	String_t* ____source;
+	SafeSerializationManager_tCBB85B95DFD1634237140CD892E82D06ECB3F5E6* ____safeSerializationManager;
+	StackTraceU5BU5D_t32FBCB20930EAF5BAE3F450FF75228E5450DA0DF* ___captured_traces;
+	IntPtrU5BU5D_tFD177F8C806A6921AD7150264CCC62FA00CAD832* ___native_trace_ips;
+	int32_t ___caught_in_unmanaged;
+};
+struct Exception_t_marshaled_pinvoke
+{
+	char* ____className;
+	char* ____message;
+	RuntimeObject* ____data;
+	Exception_t_marshaled_pinvoke* ____innerException;
+	char* ____helpURL;
+	Il2CppIUnknown* ____stackTrace;
+	char* ____stackTraceString;
+	char* ____remoteStackTraceString;
+	int32_t ____remoteStackIndex;
+	Il2CppIUnknown* ____dynamicMethods;
+	int32_t ____HResult;
+	char* ____source;
+	SafeSerializationManager_tCBB85B95DFD1634237140CD892E82D06ECB3F5E6* ____safeSerializationManager;
+	StackTraceU5BU5D_t32FBCB20930EAF5BAE3F450FF75228E5450DA0DF* ___captured_traces;
+	Il2CppSafeArray* ___native_trace_ips;
+	int32_t ___caught_in_unmanaged;
+};
+struct Exception_t_marshaled_com
+{
+	Il2CppChar* ____className;
+	Il2CppChar* ____message;
+	RuntimeObject* ____data;
+	Exception_t_marshaled_com* ____innerException;
+	Il2CppChar* ____helpURL;
+	Il2CppIUnknown* ____stackTrace;
+	Il2CppChar* ____stackTraceString;
+	Il2CppChar* ____remoteStackTraceString;
+	int32_t ____remoteStackIndex;
+	Il2CppIUnknown* ____dynamicMethods;
+	int32_t ____HResult;
+	Il2CppChar* ____source;
+	SafeSerializationManager_tCBB85B95DFD1634237140CD892E82D06ECB3F5E6* ____safeSerializationManager;
+	StackTraceU5BU5D_t32FBCB20930EAF5BAE3F450FF75228E5450DA0DF* ___captured_traces;
+	Il2CppSafeArray* ___native_trace_ips;
+	int32_t ___caught_in_unmanaged;
+};
+struct InputStateBlock_t0E05211ACF29A99C0FE7FC9EA7042196BFF1F3B5 
+{
+	FourCC_tA6CAA4015BC25A7F1053B6C512202D57A9C994ED ___U3CformatU3Ek__BackingField;
+	uint32_t ___m_ByteOffset;
+	uint32_t ___U3CbitOffsetU3Ek__BackingField;
+	uint32_t ___U3CsizeInBitsU3Ek__BackingField;
+};
+struct LoadSceneMode_t3E17ADA25A3C4F14ECF6026741219437DA054963 
+{
+	int32_t ___value__;
+};
+struct Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C  : public RuntimeObject
+{
+	intptr_t ___m_CachedPtr;
+};
+struct Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_marshaled_pinvoke
+{
+	intptr_t ___m_CachedPtr;
+};
+struct Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_marshaled_com
+{
+	intptr_t ___m_CachedPtr;
+};
+struct PenStatus_tCAD6543115EF443E17410B52D37EC67BCC88ABB8 
+{
+	int32_t ___value__;
+};
+struct RaycastResult_tEC6A7B7CABA99C386F054F01E498AEC426CF8023 
+{
+	GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* ___m_GameObject;
+	BaseRaycaster_t7DC8158FD3CA0193455344379DD5FF7CD5F1F832* ___module;
+	float ___distance;
+	float ___index;
+	int32_t ___depth;
+	int32_t ___sortingGroupID;
+	int32_t ___sortingGroupOrder;
+	int32_t ___sortingLayer;
+	int32_t ___sortingOrder;
+	Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 ___origin;
+	Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 ___worldPosition;
+	Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 ___worldNormal;
+	Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 ___screenPosition;
+	int32_t ___displayIndex;
+	UIDocument_t4186BEBCC01278F63B895274AA08AD9ADFBF4C77* ___document;
+	VisualElement_t2667F9D19E62C7A315927506C06F223AB9234115* ___element;
+};
+struct RaycastResult_tEC6A7B7CABA99C386F054F01E498AEC426CF8023_marshaled_pinvoke
+{
+	GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* ___m_GameObject;
+	BaseRaycaster_t7DC8158FD3CA0193455344379DD5FF7CD5F1F832* ___module;
+	float ___distance;
+	float ___index;
+	int32_t ___depth;
+	int32_t ___sortingGroupID;
+	int32_t ___sortingGroupOrder;
+	int32_t ___sortingLayer;
+	int32_t ___sortingOrder;
+	Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 ___origin;
+	Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 ___worldPosition;
+	Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 ___worldNormal;
+	Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 ___screenPosition;
+	int32_t ___displayIndex;
+	UIDocument_t4186BEBCC01278F63B895274AA08AD9ADFBF4C77* ___document;
+	VisualElement_t2667F9D19E62C7A315927506C06F223AB9234115* ___element;
+};
+struct RaycastResult_tEC6A7B7CABA99C386F054F01E498AEC426CF8023_marshaled_com
+{
+	GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* ___m_GameObject;
+	BaseRaycaster_t7DC8158FD3CA0193455344379DD5FF7CD5F1F832* ___module;
+	float ___distance;
+	float ___index;
+	int32_t ___depth;
+	int32_t ___sortingGroupID;
+	int32_t ___sortingGroupOrder;
+	int32_t ___sortingLayer;
+	int32_t ___sortingOrder;
+	Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 ___origin;
+	Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 ___worldPosition;
+	Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 ___worldNormal;
+	Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 ___screenPosition;
+	int32_t ___displayIndex;
+	UIDocument_t4186BEBCC01278F63B895274AA08AD9ADFBF4C77* ___document;
+	VisualElement_t2667F9D19E62C7A315927506C06F223AB9234115* ___element;
+};
+struct RenderMode_tB63553E26C26A0B62C47B995F86AC41768494633 
+{
+	int32_t ___value__;
+};
+struct RuntimeFieldHandle_t6E4C45B6D2EA12FC99185805A7E77527899B25C5 
+{
+	intptr_t ___value;
+};
+struct RuntimeTypeHandle_t332A452B8B6179E4469B69525D0FE82A88030F7B 
+{
+	intptr_t ___value;
+};
+struct TypeCode_tBEF9BE86C8BCF5A6B82F3381219738D27804EF79 
+{
+	int32_t ___value__;
+};
+struct Clamp_tCB96E8D34067B0DCBED42C565F4443DF880DD284 
+{
+	int32_t ___value__;
+};
+struct ButtonClickedEvent_t8EA72E90B3BD1392FB3B3EF167D5121C23569E4C  : public UnityEvent_tDC2C3548799DBC91D1E3F3DE60083A66F4751977
+{
+};
+struct FillMethod_t36837ED12068DF1582CC20489D571B0BCAA7AD19 
+{
+	int32_t ___value__;
+};
+struct Type_t81D6F138C2FC745112D5247CD91BD483EDFFC041 
+{
+	int32_t ___value__;
+};
+struct ControlFlags_t9C297F208DE19CEB00A0560F7FDE59F6A2004132 
+{
+	int32_t ___value__;
+};
+struct DeviceFlags_tF02F85DA24FF16879A67B540FCA560EC955CE728 
+{
+	int32_t ___value__;
+};
+struct Mode_t2D49D0E10E2FDA0026278C2400C16033888D0542 
+{
+	int32_t ___value__;
+};
+struct InputButton_t7F40241CC7C406EBD574D426F736CB744DE86CDA 
+{
+	int32_t ___value__;
+};
+struct Phase_t74BE56813E0AE462541C5E50DE652011893800CE 
+{
+	int32_t ___value__;
+};
+struct Transition_tF856A77C9FAC6D26EA3CA158CF68B739D35397B3 
+{
+	int32_t ___value__;
+};
+struct Direction_t4C81D17BB6C089A0EC1C4934525B86E75E693EFA 
+{
+	int32_t ___value__;
+};
+struct U3CBlinkPrayTextU3Ed__23_tF2D391E5869EF710A88112142034B0D72DAC38A8  : public RuntimeObject
+{
+	int32_t ___U3CU3E1__state;
+	RuntimeObject* ___U3CU3E2__current;
+	StartFlow_tBA90E79E8709679D2C9E43AAA76501B6E2D382A8* ___U3CU3E4__this;
+	Color_tD001788D726C3A7F1379BEED0260B9591F440C1F ___U3CbaseColU3E5__2;
+	float ___U3ChighAU3E5__3;
+	float ___U3ClowAU3E5__4;
+	float ___U3CdurU3E5__5;
+	float ___U3CtU3E5__6;
+};
+struct Component_t39FBE53E5EFCF4409111FB22C15FF73717632EC3  : public Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C
+{
+};
+struct GameObject_t76FEDD663AB33C991A9C9A23129337651094216F  : public Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C
+{
+};
+struct Material_t18053F08F347D0DCA5E1140EC7EC4533DD8A14E3  : public Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C
+{
+};
+struct MulticastDelegate_t  : public Delegate_t
+{
+	DelegateU5BU5D_tC5AB7E8F745616680F337909D3A8E6C722CDF771* ___delegates;
+};
+struct MulticastDelegate_t_marshaled_pinvoke : public Delegate_t_marshaled_pinvoke
+{
+	Delegate_t_marshaled_pinvoke** ___delegates;
+};
+struct MulticastDelegate_t_marshaled_com : public Delegate_t_marshaled_com
+{
+	Delegate_t_marshaled_com** ___delegates;
+};
+struct Navigation_t4D2E201D65749CF4E104E8AC1232CF1D6F14795C 
+{
+	int32_t ___m_Mode;
+	bool ___m_WrapAround;
+	Selectable_t3251808068A17B8E92FB33590A4C2FA66D456712* ___m_SelectOnUp;
+	Selectable_t3251808068A17B8E92FB33590A4C2FA66D456712* ___m_SelectOnDown;
+	Selectable_t3251808068A17B8E92FB33590A4C2FA66D456712* ___m_SelectOnLeft;
+	Selectable_t3251808068A17B8E92FB33590A4C2FA66D456712* ___m_SelectOnRight;
+};
+struct Navigation_t4D2E201D65749CF4E104E8AC1232CF1D6F14795C_marshaled_pinvoke
+{
+	int32_t ___m_Mode;
+	int32_t ___m_WrapAround;
+	Selectable_t3251808068A17B8E92FB33590A4C2FA66D456712* ___m_SelectOnUp;
+	Selectable_t3251808068A17B8E92FB33590A4C2FA66D456712* ___m_SelectOnDown;
+	Selectable_t3251808068A17B8E92FB33590A4C2FA66D456712* ___m_SelectOnLeft;
+	Selectable_t3251808068A17B8E92FB33590A4C2FA66D456712* ___m_SelectOnRight;
+};
+struct Navigation_t4D2E201D65749CF4E104E8AC1232CF1D6F14795C_marshaled_com
+{
+	int32_t ___m_Mode;
+	int32_t ___m_WrapAround;
+	Selectable_t3251808068A17B8E92FB33590A4C2FA66D456712* ___m_SelectOnUp;
+	Selectable_t3251808068A17B8E92FB33590A4C2FA66D456712* ___m_SelectOnDown;
+	Selectable_t3251808068A17B8E92FB33590A4C2FA66D456712* ___m_SelectOnLeft;
+	Selectable_t3251808068A17B8E92FB33590A4C2FA66D456712* ___m_SelectOnRight;
+};
+struct PointerEventData_t9670F3C7D823CCB738A1604C72A1EB90292396FB  : public BaseEventData_tE03A848325C0AE8E76C6CA15FD86395EBF83364F
+{
+	GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* ___U3CpointerEnterU3Ek__BackingField;
+	GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* ___m_PointerPress;
+	GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* ___U3ClastPressU3Ek__BackingField;
+	GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* ___U3CrawPointerPressU3Ek__BackingField;
+	GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* ___U3CpointerDragU3Ek__BackingField;
+	GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* ___U3CpointerClickU3Ek__BackingField;
+	RaycastResult_tEC6A7B7CABA99C386F054F01E498AEC426CF8023 ___U3CpointerCurrentRaycastU3Ek__BackingField;
+	RaycastResult_tEC6A7B7CABA99C386F054F01E498AEC426CF8023 ___U3CpointerPressRaycastU3Ek__BackingField;
+	List_1_tB951CE80B58D1BF9650862451D8DAD8C231F207B* ___hovered;
+	bool ___U3CeligibleForClickU3Ek__BackingField;
+	int32_t ___U3CdisplayIndexU3Ek__BackingField;
+	int32_t ___U3CpointerIdU3Ek__BackingField;
+	Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 ___U3CpositionU3Ek__BackingField;
+	Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 ___U3CdeltaU3Ek__BackingField;
+	Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 ___U3CpressPositionU3Ek__BackingField;
+	Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 ___U3CworldPositionU3Ek__BackingField;
+	Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 ___U3CworldNormalU3Ek__BackingField;
+	float ___U3CclickTimeU3Ek__BackingField;
+	int32_t ___U3CclickCountU3Ek__BackingField;
+	Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 ___U3CscrollDeltaU3Ek__BackingField;
+	bool ___U3CuseDragThresholdU3Ek__BackingField;
+	bool ___U3CdraggingU3Ek__BackingField;
+	int32_t ___U3CbuttonU3Ek__BackingField;
+	float ___U3CpressureU3Ek__BackingField;
+	float ___U3CtangentialPressureU3Ek__BackingField;
+	float ___U3CaltitudeAngleU3Ek__BackingField;
+	float ___U3CazimuthAngleU3Ek__BackingField;
+	float ___U3CtwistU3Ek__BackingField;
+	Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 ___U3CtiltU3Ek__BackingField;
+	int32_t ___U3CpenStatusU3Ek__BackingField;
+	Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 ___U3CradiusU3Ek__BackingField;
+	Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 ___U3CradiusVarianceU3Ek__BackingField;
+	bool ___U3CfullyExitedU3Ek__BackingField;
+	bool ___U3CreenteredU3Ek__BackingField;
+};
+struct PrimitiveValue_t1CC37566F40746757D5E3F87474A05909D85C2D4 
+{
+	union
+	{
+		#pragma pack(push, tp, 1)
+		struct
+		{
+			int32_t ___m_Type;
+		};
+		#pragma pack(pop, tp)
+		struct
+		{
+			int32_t ___m_Type_forAlignmentOnly;
+		};
+		#pragma pack(push, tp, 1)
+		struct
+		{
+			char ___m_BoolValue_OffsetPadding[4];
+			bool ___m_BoolValue;
+		};
+		#pragma pack(pop, tp)
+		struct
+		{
+			char ___m_BoolValue_OffsetPadding_forAlignmentOnly[4];
+			bool ___m_BoolValue_forAlignmentOnly;
+		};
+		#pragma pack(push, tp, 1)
+		struct
+		{
+			char ___m_CharValue_OffsetPadding[4];
+			Il2CppChar ___m_CharValue;
+		};
+		#pragma pack(pop, tp)
+		struct
+		{
+			char ___m_CharValue_OffsetPadding_forAlignmentOnly[4];
+			Il2CppChar ___m_CharValue_forAlignmentOnly;
+		};
+		#pragma pack(push, tp, 1)
+		struct
+		{
+			char ___m_ByteValue_OffsetPadding[4];
+			uint8_t ___m_ByteValue;
+		};
+		#pragma pack(pop, tp)
+		struct
+		{
+			char ___m_ByteValue_OffsetPadding_forAlignmentOnly[4];
+			uint8_t ___m_ByteValue_forAlignmentOnly;
+		};
+		#pragma pack(push, tp, 1)
+		struct
+		{
+			char ___m_SByteValue_OffsetPadding[4];
+			int8_t ___m_SByteValue;
+		};
+		#pragma pack(pop, tp)
+		struct
+		{
+			char ___m_SByteValue_OffsetPadding_forAlignmentOnly[4];
+			int8_t ___m_SByteValue_forAlignmentOnly;
+		};
+		#pragma pack(push, tp, 1)
+		struct
+		{
+			char ___m_ShortValue_OffsetPadding[4];
+			int16_t ___m_ShortValue;
+		};
+		#pragma pack(pop, tp)
+		struct
+		{
+			char ___m_ShortValue_OffsetPadding_forAlignmentOnly[4];
+			int16_t ___m_ShortValue_forAlignmentOnly;
+		};
+		#pragma pack(push, tp, 1)
+		struct
+		{
+			char ___m_UShortValue_OffsetPadding[4];
+			uint16_t ___m_UShortValue;
+		};
+		#pragma pack(pop, tp)
+		struct
+		{
+			char ___m_UShortValue_OffsetPadding_forAlignmentOnly[4];
+			uint16_t ___m_UShortValue_forAlignmentOnly;
+		};
+		#pragma pack(push, tp, 1)
+		struct
+		{
+			char ___m_IntValue_OffsetPadding[4];
+			int32_t ___m_IntValue;
+		};
+		#pragma pack(pop, tp)
+		struct
+		{
+			char ___m_IntValue_OffsetPadding_forAlignmentOnly[4];
+			int32_t ___m_IntValue_forAlignmentOnly;
+		};
+		#pragma pack(push, tp, 1)
+		struct
+		{
+			char ___m_UIntValue_OffsetPadding[4];
+			uint32_t ___m_UIntValue;
+		};
+		#pragma pack(pop, tp)
+		struct
+		{
+			char ___m_UIntValue_OffsetPadding_forAlignmentOnly[4];
+			uint32_t ___m_UIntValue_forAlignmentOnly;
+		};
+		#pragma pack(push, tp, 1)
+		struct
+		{
+			char ___m_LongValue_OffsetPadding[4];
+			int64_t ___m_LongValue;
+		};
+		#pragma pack(pop, tp)
+		struct
+		{
+			char ___m_LongValue_OffsetPadding_forAlignmentOnly[4];
+			int64_t ___m_LongValue_forAlignmentOnly;
+		};
+		#pragma pack(push, tp, 1)
+		struct
+		{
+			char ___m_ULongValue_OffsetPadding[4];
+			uint64_t ___m_ULongValue;
+		};
+		#pragma pack(pop, tp)
+		struct
+		{
+			char ___m_ULongValue_OffsetPadding_forAlignmentOnly[4];
+			uint64_t ___m_ULongValue_forAlignmentOnly;
+		};
+		#pragma pack(push, tp, 1)
+		struct
+		{
+			char ___m_FloatValue_OffsetPadding[4];
+			float ___m_FloatValue;
+		};
+		#pragma pack(pop, tp)
+		struct
+		{
+			char ___m_FloatValue_OffsetPadding_forAlignmentOnly[4];
+			float ___m_FloatValue_forAlignmentOnly;
+		};
+		#pragma pack(push, tp, 1)
+		struct
+		{
+			char ___m_DoubleValue_OffsetPadding[4];
+			double ___m_DoubleValue;
+		};
+		#pragma pack(pop, tp)
+		struct
+		{
+			char ___m_DoubleValue_OffsetPadding_forAlignmentOnly[4];
+			double ___m_DoubleValue_forAlignmentOnly;
+		};
+	};
+};
+struct PrimitiveValue_t1CC37566F40746757D5E3F87474A05909D85C2D4_marshaled_pinvoke
+{
+	union
+	{
+		#pragma pack(push, tp, 1)
+		struct
+		{
+			int32_t ___m_Type;
+		};
+		#pragma pack(pop, tp)
+		struct
+		{
+			int32_t ___m_Type_forAlignmentOnly;
+		};
+		#pragma pack(push, tp, 1)
+		struct
+		{
+			char ___m_BoolValue_OffsetPadding[4];
+			int32_t ___m_BoolValue;
+		};
+		#pragma pack(pop, tp)
+		struct
+		{
+			char ___m_BoolValue_OffsetPadding_forAlignmentOnly[4];
+			int32_t ___m_BoolValue_forAlignmentOnly;
+		};
+		#pragma pack(push, tp, 1)
+		struct
+		{
+			char ___m_CharValue_OffsetPadding[4];
+			uint8_t ___m_CharValue;
+		};
+		#pragma pack(pop, tp)
+		struct
+		{
+			char ___m_CharValue_OffsetPadding_forAlignmentOnly[4];
+			uint8_t ___m_CharValue_forAlignmentOnly;
+		};
+		#pragma pack(push, tp, 1)
+		struct
+		{
+			char ___m_ByteValue_OffsetPadding[4];
+			uint8_t ___m_ByteValue;
+		};
+		#pragma pack(pop, tp)
+		struct
+		{
+			char ___m_ByteValue_OffsetPadding_forAlignmentOnly[4];
+			uint8_t ___m_ByteValue_forAlignmentOnly;
+		};
+		#pragma pack(push, tp, 1)
+		struct
+		{
+			char ___m_SByteValue_OffsetPadding[4];
+			int8_t ___m_SByteValue;
+		};
+		#pragma pack(pop, tp)
+		struct
+		{
+			char ___m_SByteValue_OffsetPadding_forAlignmentOnly[4];
+			int8_t ___m_SByteValue_forAlignmentOnly;
+		};
+		#pragma pack(push, tp, 1)
+		struct
+		{
+			char ___m_ShortValue_OffsetPadding[4];
+			int16_t ___m_ShortValue;
+		};
+		#pragma pack(pop, tp)
+		struct
+		{
+			char ___m_ShortValue_OffsetPadding_forAlignmentOnly[4];
+			int16_t ___m_ShortValue_forAlignmentOnly;
+		};
+		#pragma pack(push, tp, 1)
+		struct
+		{
+			char ___m_UShortValue_OffsetPadding[4];
+			uint16_t ___m_UShortValue;
+		};
+		#pragma pack(pop, tp)
+		struct
+		{
+			char ___m_UShortValue_OffsetPadding_forAlignmentOnly[4];
+			uint16_t ___m_UShortValue_forAlignmentOnly;
+		};
+		#pragma pack(push, tp, 1)
+		struct
+		{
+			char ___m_IntValue_OffsetPadding[4];
+			int32_t ___m_IntValue;
+		};
+		#pragma pack(pop, tp)
+		struct
+		{
+			char ___m_IntValue_OffsetPadding_forAlignmentOnly[4];
+			int32_t ___m_IntValue_forAlignmentOnly;
+		};
+		#pragma pack(push, tp, 1)
+		struct
+		{
+			char ___m_UIntValue_OffsetPadding[4];
+			uint32_t ___m_UIntValue;
+		};
+		#pragma pack(pop, tp)
+		struct
+		{
+			char ___m_UIntValue_OffsetPadding_forAlignmentOnly[4];
+			uint32_t ___m_UIntValue_forAlignmentOnly;
+		};
+		#pragma pack(push, tp, 1)
+		struct
+		{
+			char ___m_LongValue_OffsetPadding[4];
+			int64_t ___m_LongValue;
+		};
+		#pragma pack(pop, tp)
+		struct
+		{
+			char ___m_LongValue_OffsetPadding_forAlignmentOnly[4];
+			int64_t ___m_LongValue_forAlignmentOnly;
+		};
+		#pragma pack(push, tp, 1)
+		struct
+		{
+			char ___m_ULongValue_OffsetPadding[4];
+			uint64_t ___m_ULongValue;
+		};
+		#pragma pack(pop, tp)
+		struct
+		{
+			char ___m_ULongValue_OffsetPadding_forAlignmentOnly[4];
+			uint64_t ___m_ULongValue_forAlignmentOnly;
+		};
+		#pragma pack(push, tp, 1)
+		struct
+		{
+			char ___m_FloatValue_OffsetPadding[4];
+			float ___m_FloatValue;
+		};
+		#pragma pack(pop, tp)
+		struct
+		{
+			char ___m_FloatValue_OffsetPadding_forAlignmentOnly[4];
+			float ___m_FloatValue_forAlignmentOnly;
+		};
+		#pragma pack(push, tp, 1)
+		struct
+		{
+			char ___m_DoubleValue_OffsetPadding[4];
+			double ___m_DoubleValue;
+		};
+		#pragma pack(pop, tp)
+		struct
+		{
+			char ___m_DoubleValue_OffsetPadding_forAlignmentOnly[4];
+			double ___m_DoubleValue_forAlignmentOnly;
+		};
+	};
+};
+struct PrimitiveValue_t1CC37566F40746757D5E3F87474A05909D85C2D4_marshaled_com
+{
+	union
+	{
+		#pragma pack(push, tp, 1)
+		struct
+		{
+			int32_t ___m_Type;
+		};
+		#pragma pack(pop, tp)
+		struct
+		{
+			int32_t ___m_Type_forAlignmentOnly;
+		};
+		#pragma pack(push, tp, 1)
+		struct
+		{
+			char ___m_BoolValue_OffsetPadding[4];
+			int32_t ___m_BoolValue;
+		};
+		#pragma pack(pop, tp)
+		struct
+		{
+			char ___m_BoolValue_OffsetPadding_forAlignmentOnly[4];
+			int32_t ___m_BoolValue_forAlignmentOnly;
+		};
+		#pragma pack(push, tp, 1)
+		struct
+		{
+			char ___m_CharValue_OffsetPadding[4];
+			uint8_t ___m_CharValue;
+		};
+		#pragma pack(pop, tp)
+		struct
+		{
+			char ___m_CharValue_OffsetPadding_forAlignmentOnly[4];
+			uint8_t ___m_CharValue_forAlignmentOnly;
+		};
+		#pragma pack(push, tp, 1)
+		struct
+		{
+			char ___m_ByteValue_OffsetPadding[4];
+			uint8_t ___m_ByteValue;
+		};
+		#pragma pack(pop, tp)
+		struct
+		{
+			char ___m_ByteValue_OffsetPadding_forAlignmentOnly[4];
+			uint8_t ___m_ByteValue_forAlignmentOnly;
+		};
+		#pragma pack(push, tp, 1)
+		struct
+		{
+			char ___m_SByteValue_OffsetPadding[4];
+			int8_t ___m_SByteValue;
+		};
+		#pragma pack(pop, tp)
+		struct
+		{
+			char ___m_SByteValue_OffsetPadding_forAlignmentOnly[4];
+			int8_t ___m_SByteValue_forAlignmentOnly;
+		};
+		#pragma pack(push, tp, 1)
+		struct
+		{
+			char ___m_ShortValue_OffsetPadding[4];
+			int16_t ___m_ShortValue;
+		};
+		#pragma pack(pop, tp)
+		struct
+		{
+			char ___m_ShortValue_OffsetPadding_forAlignmentOnly[4];
+			int16_t ___m_ShortValue_forAlignmentOnly;
+		};
+		#pragma pack(push, tp, 1)
+		struct
+		{
+			char ___m_UShortValue_OffsetPadding[4];
+			uint16_t ___m_UShortValue;
+		};
+		#pragma pack(pop, tp)
+		struct
+		{
+			char ___m_UShortValue_OffsetPadding_forAlignmentOnly[4];
+			uint16_t ___m_UShortValue_forAlignmentOnly;
+		};
+		#pragma pack(push, tp, 1)
+		struct
+		{
+			char ___m_IntValue_OffsetPadding[4];
+			int32_t ___m_IntValue;
+		};
+		#pragma pack(pop, tp)
+		struct
+		{
+			char ___m_IntValue_OffsetPadding_forAlignmentOnly[4];
+			int32_t ___m_IntValue_forAlignmentOnly;
+		};
+		#pragma pack(push, tp, 1)
+		struct
+		{
+			char ___m_UIntValue_OffsetPadding[4];
+			uint32_t ___m_UIntValue;
+		};
+		#pragma pack(pop, tp)
+		struct
+		{
+			char ___m_UIntValue_OffsetPadding_forAlignmentOnly[4];
+			uint32_t ___m_UIntValue_forAlignmentOnly;
+		};
+		#pragma pack(push, tp, 1)
+		struct
+		{
+			char ___m_LongValue_OffsetPadding[4];
+			int64_t ___m_LongValue;
+		};
+		#pragma pack(pop, tp)
+		struct
+		{
+			char ___m_LongValue_OffsetPadding_forAlignmentOnly[4];
+			int64_t ___m_LongValue_forAlignmentOnly;
+		};
+		#pragma pack(push, tp, 1)
+		struct
+		{
+			char ___m_ULongValue_OffsetPadding[4];
+			uint64_t ___m_ULongValue;
+		};
+		#pragma pack(pop, tp)
+		struct
+		{
+			char ___m_ULongValue_OffsetPadding_forAlignmentOnly[4];
+			uint64_t ___m_ULongValue_forAlignmentOnly;
+		};
+		#pragma pack(push, tp, 1)
+		struct
+		{
+			char ___m_FloatValue_OffsetPadding[4];
+			float ___m_FloatValue;
+		};
+		#pragma pack(pop, tp)
+		struct
+		{
+			char ___m_FloatValue_OffsetPadding_forAlignmentOnly[4];
+			float ___m_FloatValue_forAlignmentOnly;
+		};
+		#pragma pack(push, tp, 1)
+		struct
+		{
+			char ___m_DoubleValue_OffsetPadding[4];
+			double ___m_DoubleValue;
+		};
+		#pragma pack(pop, tp)
+		struct
+		{
+			char ___m_DoubleValue_OffsetPadding_forAlignmentOnly[4];
+			double ___m_DoubleValue_forAlignmentOnly;
+		};
+	};
+};
+struct ScriptableObject_tB3BFDB921A1B1795B38A5417D3B97A89A140436A  : public Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C
+{
+};
+struct ScriptableObject_tB3BFDB921A1B1795B38A5417D3B97A89A140436A_marshaled_pinvoke : public Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_marshaled_pinvoke
+{
+};
+struct ScriptableObject_tB3BFDB921A1B1795B38A5417D3B97A89A140436A_marshaled_com : public Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_marshaled_com
+{
+};
+struct Sprite_tAFF74BC83CD68037494CB0B4F28CBDF8971CAB99  : public Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C
+{
+};
+struct SystemException_tCC48D868298F4C0705279823E34B00F4FBDB7295  : public Exception_t
+{
+};
+struct Type_t  : public MemberInfo_t
+{
+	RuntimeTypeHandle_t332A452B8B6179E4469B69525D0FE82A88030F7B ____impl;
+};
+struct Behaviour_t01970CFBBA658497AE30F311C447DB0440BAB7FA  : public Component_t39FBE53E5EFCF4409111FB22C15FF73717632EC3
+{
+};
+struct InputControl_t74F06B623518F992BF8E38656A5E0857169E3E2E  : public RuntimeObject
+{
+	InputStateBlock_t0E05211ACF29A99C0FE7FC9EA7042196BFF1F3B5 ___m_StateBlock;
+	InternedString_t8D62A48CB7D85AAE9CFCCCFB0A77AC2844905735 ___m_Name;
+	String_t* ___m_Path;
+	String_t* ___m_DisplayName;
+	String_t* ___m_DisplayNameFromLayout;
+	String_t* ___m_ShortDisplayName;
+	String_t* ___m_ShortDisplayNameFromLayout;
+	InternedString_t8D62A48CB7D85AAE9CFCCCFB0A77AC2844905735 ___m_Layout;
+	InternedString_t8D62A48CB7D85AAE9CFCCCFB0A77AC2844905735 ___m_Variants;
+	InputDevice_t8BCF67533E872A75779C24C93D1D7085B72D364B* ___m_Device;
+	InputControl_t74F06B623518F992BF8E38656A5E0857169E3E2E* ___m_Parent;
+	int32_t ___m_UsageCount;
+	int32_t ___m_UsageStartIndex;
+	int32_t ___m_AliasCount;
+	int32_t ___m_AliasStartIndex;
+	int32_t ___m_ChildCount;
+	int32_t ___m_ChildStartIndex;
+	int32_t ___m_ControlFlags;
+	bool ___m_CachedValueIsStale;
+	bool ___m_UnprocessedCachedValueIsStale;
+	PrimitiveValue_t1CC37566F40746757D5E3F87474A05909D85C2D4 ___m_DefaultState;
+	PrimitiveValue_t1CC37566F40746757D5E3F87474A05909D85C2D4 ___m_MinValue;
+	PrimitiveValue_t1CC37566F40746757D5E3F87474A05909D85C2D4 ___m_MaxValue;
+	FourCC_tA6CAA4015BC25A7F1053B6C512202D57A9C994ED ___m_OptimizedControlDataType;
+};
+struct NotSupportedException_t1429765983D409BD2986508963C98D214E4EBF4A  : public SystemException_tCC48D868298F4C0705279823E34B00F4FBDB7295
+{
+};
+struct Readme_tE17B99201D0F52BD5727638AD3F41072A65B3BBB  : public ScriptableObject_tB3BFDB921A1B1795B38A5417D3B97A89A140436A
+{
+	Texture2D_tE6505BC111DD8A424A9DBE8E05D7D09E11FFFCF4* ___icon;
+	String_t* ___title;
+	SectionU5BU5D_t9D3017555FFF42E71BE91904A2486EAF429F24C4* ___sections;
+	bool ___loadedLayout;
+};
+struct Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1  : public Component_t39FBE53E5EFCF4409111FB22C15FF73717632EC3
+{
+};
+struct UnityAction_t11A1F3B953B365C072A5DCC32677EE1796A962A7  : public MulticastDelegate_t
+{
+};
+struct InputControl_1_t7A35A4AF63A7AA94678E000D4F3265A1FD84288A  : public InputControl_t74F06B623518F992BF8E38656A5E0857169E3E2E
+{
+	InlinedArray_1_t2A86A6C75E0160EE14310E053C5249518871D847 ___m_ProcessorStack;
+	float ___m_CachedValue;
+	float ___m_UnprocessedCachedValue;
+	bool ___evaluateProcessorsEveryRead;
+};
+struct InputControl_1_tC164085710F2FAA9161295C9B7FE273AF893CF66  : public InputControl_t74F06B623518F992BF8E38656A5E0857169E3E2E
+{
+	InlinedArray_1_tE5F1062E65707D24360CEAC52E03D32C6E5BA8BB ___m_ProcessorStack;
+	Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 ___m_CachedValue;
+	Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 ___m_UnprocessedCachedValue;
+	bool ___evaluateProcessorsEveryRead;
+};
+struct Camera_tA92CC927D7439999BC82DBEDC0AA45B470F9E184  : public Behaviour_t01970CFBBA658497AE30F311C447DB0440BAB7FA
+{
+	uint32_t ___m_NonSerializedVersion;
+};
+struct Canvas_t2DB4CEFDFF732884866C83F11ABF75F5AE8FFB26  : public Behaviour_t01970CFBBA658497AE30F311C447DB0440BAB7FA
+{
+};
+struct InputDevice_t8BCF67533E872A75779C24C93D1D7085B72D364B  : public InputControl_t74F06B623518F992BF8E38656A5E0857169E3E2E
+{
+	int32_t ___m_DeviceFlags;
+	int32_t ___m_DeviceId;
+	int32_t ___m_ParticipantId;
+	int32_t ___m_DeviceIndex;
+	uint32_t ___m_CurrentProcessedEventBytesOnUpdate;
+	InputDeviceDescription_tE86DD77422AAF60ADDAC788B31E5A05E739B708F ___m_Description;
+	double ___m_LastUpdateTimeInternal;
+	uint32_t ___m_CurrentUpdateStepCount;
+	InternedStringU5BU5D_t0B851758733FC0B118D84BE83AED10A0404C18D5* ___m_AliasesForEachControl;
+	InternedStringU5BU5D_t0B851758733FC0B118D84BE83AED10A0404C18D5* ___m_UsagesForEachControl;
+	InputControlU5BU5D_t0B951FEF1504D6340387C4735F5D6F426F40FE17* ___m_UsageToControl;
+	InputControlU5BU5D_t0B951FEF1504D6340387C4735F5D6F426F40FE17* ___m_ChildrenForEachControl;
+	HashSet_1_t4A2F2B74276D0AD3ED0F873045BD61E9504ECAE2* ___m_UpdatedButtons;
+	List_1_tFED1C27AA4B8AC9813FF4858B3ABB1B3F74558EF* ___m_ButtonControlsCheckingPressState;
+	bool ___m_UseCachePathForButtonPresses;
+	UInt32U5BU5D_t02FBD658AD156A17574ECE6106CF1FBFCC9807FA* ___m_StateOffsetToControlMap;
+	ControlBitRangeNodeU5BU5D_t912A404149DE6D350D1735A026182C409C510F27* ___m_ControlTreeNodes;
+	UInt16U5BU5D_tEB7C42D811D999D2AA815BADC3FCCDD9C67B3F83* ___m_ControlTreeIndices;
+};
+struct MonoBehaviour_t532A11E69716D348D8AA7F854AFCBFCB8AD17F71  : public Behaviour_t01970CFBBA658497AE30F311C447DB0440BAB7FA
+{
+	CancellationTokenSource_tAAE1E0033BCFC233801F8CB4CED5C852B350CB7B* ___m_CancellationTokenSource;
+};
+struct RectTransform_t6C5DA5E41A89E0F488B001E45E58963480E543A5  : public Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1
+{
+};
+struct AxisControl_tD6613A2445A3C2BFA22C77E16CA3201AF72354A7  : public InputControl_1_t7A35A4AF63A7AA94678E000D4F3265A1FD84288A
+{
+	int32_t ___clamp;
+	float ___clampMin;
+	float ___clampMax;
+	float ___clampConstant;
+	bool ___invert;
+	bool ___normalize;
+	float ___normalizeMin;
+	float ___normalizeMax;
+	float ___normalizeZero;
+	bool ___scale;
+	float ___scaleFactor;
+};
+struct GlobalTapFx_tB57F3378472579BAAA054D582DB27B3CB5011392  : public MonoBehaviour_t532A11E69716D348D8AA7F854AFCBFCB8AD17F71
+{
+	RectTransform_t6C5DA5E41A89E0F488B001E45E58963480E543A5* ___fxRoot;
+	Canvas_t2DB4CEFDFF732884866C83F11ABF75F5AE8FFB26* ___canvas;
+	TapFX_t123805582160BE88FC13C2756F1EB7AD79D02673* ___fxPrefab;
+	float ___life;
+	float ___spin;
+	float ___startScale;
+	float ___endScale;
+	float ___minAlpha;
+	float ___maxAlpha;
+};
+struct Pointer_t800EF2832B62E889AC9C182E3B18098AF220E32A  : public InputDevice_t8BCF67533E872A75779C24C93D1D7085B72D364B
+{
+	Vector2Control_t8D1B4021A1D82671AF916D3C0A476AA94E46A432* ___U3CpositionU3Ek__BackingField;
+	DeltaControl_t63053AF5E0CD02B62F3CDE79821E4A12F72D573B* ___U3CdeltaU3Ek__BackingField;
+	Vector2Control_t8D1B4021A1D82671AF916D3C0A476AA94E46A432* ___U3CradiusU3Ek__BackingField;
+	AxisControl_tD6613A2445A3C2BFA22C77E16CA3201AF72354A7* ___U3CpressureU3Ek__BackingField;
+	ButtonControl_t85949109B98AAF5B7ADC0285F0EC98A61EC88ECF* ___U3CpressU3Ek__BackingField;
+	IntegerControl_tA24544EFF42204852F638FF5147F754962C997AB* ___U3CdisplayIndexU3Ek__BackingField;
+};
+struct SafeArea_t59162D0EF5A5E3B0322D4409B203FDDACC05A435  : public MonoBehaviour_t532A11E69716D348D8AA7F854AFCBFCB8AD17F71
+{
+	RectTransform_t6C5DA5E41A89E0F488B001E45E58963480E543A5* ___rt;
+	Rect_tA04E0F8A1830E767F40FB27ECD8D309303571F0D ___last;
+};
+struct SakuraRain_t86C379C655E2FF26F6787258B75218CC607D4AFD  : public MonoBehaviour_t532A11E69716D348D8AA7F854AFCBFCB8AD17F71
+{
+	float ___rotationSpeed;
+	float ___fadeInTime;
+	float ___visibleHoldTime;
+	float ___fadeOutTime;
+	float ___invisibleHoldTime;
+	float ___minAlpha;
+	float ___maxAlpha;
+	bool ___compensateNonUniformScale;
+	bool ___forcePreserveAspect;
+	RectTransform_t6C5DA5E41A89E0F488B001E45E58963480E543A5* ____visualRT;
+	Image_tBC1D03F63BF71132E9A5E472B8742F172A011E7E* ____visualImage;
+	float ____timer;
+	int32_t ____phase;
+	Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 ____visualBaseLocalScale;
+};
+struct SceneFader_t41A0B4278C6BCDB89DEB66C032DF3623F7693E70  : public MonoBehaviour_t532A11E69716D348D8AA7F854AFCBFCB8AD17F71
+{
+	AnimationCurve_tCBFFAAD05CEBB35EF8D8631BD99914BE1A6BB354* ___curve;
+	Image_tBC1D03F63BF71132E9A5E472B8742F172A011E7E* ___img;
+};
+struct StartFlow_tBA90E79E8709679D2C9E43AAA76501B6E2D382A8  : public MonoBehaviour_t532A11E69716D348D8AA7F854AFCBFCB8AD17F71
+{
+	RectTransform_t6C5DA5E41A89E0F488B001E45E58963480E543A5* ___splashRoot;
+	RectTransform_t6C5DA5E41A89E0F488B001E45E58963480E543A5* ___startRoot;
+	RectTransform_t6C5DA5E41A89E0F488B001E45E58963480E543A5* ___loadingRoot;
+	Image_tBC1D03F63BF71132E9A5E472B8742F172A011E7E* ___splash01;
+	Image_tBC1D03F63BF71132E9A5E472B8742F172A011E7E* ___splash02;
+	Button_t6786514A57F7AFDEE5431112FEA0CAB24F5AE098* ___btnStart;
+	Button_t6786514A57F7AFDEE5431112FEA0CAB24F5AE098* ___btnSettings;
+	Button_t6786514A57F7AFDEE5431112FEA0CAB24F5AE098* ___btnExit;
+	SceneFader_t41A0B4278C6BCDB89DEB66C032DF3623F7693E70* ___fader;
+	float ___fadeIn;
+	float ___interval;
+	float ___between;
+	float ___startIn;
+	float ___startOut;
+	String_t* ___nextSceneName;
+	Slider_t87EA570E3D6556CABF57456C2F3873FFD86E652F* ___loadingBar;
+	Text_tD60B2346DAA6666BF0D822FF607F0B220C2B9E62* ___prayText;
+	Coroutine_t85EA685566A254C23F3FD77AB5BDFFFF8799596B* ___prayBlinkRoutine;
+};
+struct TapFX_t123805582160BE88FC13C2756F1EB7AD79D02673  : public MonoBehaviour_t532A11E69716D348D8AA7F854AFCBFCB8AD17F71
+{
+	float ___life;
+	float ___spin;
+	float ___startScale;
+	float ___endScale;
+	float ___minAlpha;
+	float ___maxAlpha;
+	float ___timer;
+	Image_tBC1D03F63BF71132E9A5E472B8742F172A011E7E* ___img;
+	RectTransform_t6C5DA5E41A89E0F488B001E45E58963480E543A5* ___rt;
+	float ___popScaleMultiplier;
+	float ___fadeOutDuration;
+};
+struct TapFxOnUI_tBC5F3DCA836102DAEAED2EBAB6BA51C467FD60EB  : public MonoBehaviour_t532A11E69716D348D8AA7F854AFCBFCB8AD17F71
+{
+	GlobalTapFx_tB57F3378472579BAAA054D582DB27B3CB5011392* ___fx;
+	Canvas_t2DB4CEFDFF732884866C83F11ABF75F5AE8FFB26* ___canvas;
+};
+struct TapInputCatcherUI_t6672867F410DAEF8089FD59F78069EFC7A2282E2  : public MonoBehaviour_t532A11E69716D348D8AA7F854AFCBFCB8AD17F71
+{
+};
+struct UIBehaviour_tB9D4295827BD2EEDEF0749200C6CA7090C742A9D  : public MonoBehaviour_t532A11E69716D348D8AA7F854AFCBFCB8AD17F71
+{
+};
+struct UIButtonPulse_tC501CB0AE459445BBF8BBC07E74BDCEE79806023  : public MonoBehaviour_t532A11E69716D348D8AA7F854AFCBFCB8AD17F71
+{
+	float ___scaleMin;
+	float ___scaleMax;
+	float ___speed;
+	RectTransform_t6C5DA5E41A89E0F488B001E45E58963480E543A5* ___rt;
+};
+struct Vector2Control_t8D1B4021A1D82671AF916D3C0A476AA94E46A432  : public InputControl_1_tC164085710F2FAA9161295C9B7FE273AF893CF66
+{
+	AxisControl_tD6613A2445A3C2BFA22C77E16CA3201AF72354A7* ___U3CxU3Ek__BackingField;
+	AxisControl_tD6613A2445A3C2BFA22C77E16CA3201AF72354A7* ___U3CyU3Ek__BackingField;
+};
+struct ButtonControl_t85949109B98AAF5B7ADC0285F0EC98A61EC88ECF  : public AxisControl_tD6613A2445A3C2BFA22C77E16CA3201AF72354A7
+{
+	bool ___m_NeedsToCheckFramePress;
+	uint32_t ___m_UpdateCountLastPressed;
+	uint32_t ___m_UpdateCountLastReleased;
+	bool ___m_LastUpdateWasPress;
+	bool ___U3CneedsToCheckFramePressU3Ek__BackingField;
+	float ___pressPoint;
+};
+struct Graphic_tCBFCA4585A19E2B75465AECFEAC43F4016BF7931  : public UIBehaviour_tB9D4295827BD2EEDEF0749200C6CA7090C742A9D
+{
+	Material_t18053F08F347D0DCA5E1140EC7EC4533DD8A14E3* ___m_Material;
+	Color_tD001788D726C3A7F1379BEED0260B9591F440C1F ___m_Color;
+	bool ___m_SkipLayoutUpdate;
+	bool ___m_SkipMaterialUpdate;
+	bool ___m_RaycastTarget;
+	bool ___m_RaycastTargetCache;
+	Vector4_t58B63D32F48C0DBF50DE2C60794C4676C80EDBE3 ___m_RaycastPadding;
+	RectTransform_t6C5DA5E41A89E0F488B001E45E58963480E543A5* ___m_RectTransform;
+	CanvasRenderer_tAB9A55A976C4E3B2B37D0CE5616E5685A8B43860* ___m_CanvasRenderer;
+	Canvas_t2DB4CEFDFF732884866C83F11ABF75F5AE8FFB26* ___m_Canvas;
+	bool ___m_VertsDirty;
+	bool ___m_MaterialDirty;
+	UnityAction_t11A1F3B953B365C072A5DCC32677EE1796A962A7* ___m_OnDirtyLayoutCallback;
+	UnityAction_t11A1F3B953B365C072A5DCC32677EE1796A962A7* ___m_OnDirtyVertsCallback;
+	UnityAction_t11A1F3B953B365C072A5DCC32677EE1796A962A7* ___m_OnDirtyMaterialCallback;
+	Mesh_t6D9C539763A09BC2B12AEAEF36F6DFFC98AE63D4* ___m_CachedMesh;
+	Vector2U5BU5D_tFEBBC94BCC6C9C88277BA04047D2B3FDB6ED7FDA* ___m_CachedUvs;
+	TweenRunner_1_t5BB0582F926E75E2FE795492679A6CF55A4B4BC4* ___m_ColorTweenRunner;
+	bool ___U3CuseLegacyMeshGenerationU3Ek__BackingField;
+};
+struct Selectable_t3251808068A17B8E92FB33590A4C2FA66D456712  : public UIBehaviour_tB9D4295827BD2EEDEF0749200C6CA7090C742A9D
+{
+	bool ___m_EnableCalled;
+	Navigation_t4D2E201D65749CF4E104E8AC1232CF1D6F14795C ___m_Navigation;
+	int32_t ___m_Transition;
+	ColorBlock_tDD7C62E7AFE442652FC98F8D058CE8AE6BFD7C11 ___m_Colors;
+	SpriteState_tC8199570BE6337FB5C49347C97892B4222E5AACD ___m_SpriteState;
+	AnimationTriggers_tA0DC06F89C5280C6DD972F6F4C8A56D7F4F79074* ___m_AnimationTriggers;
+	bool ___m_Interactable;
+	Graphic_tCBFCA4585A19E2B75465AECFEAC43F4016BF7931* ___m_TargetGraphic;
+	bool ___m_GroupsAllowInteraction;
+	int32_t ___m_CurrentIndex;
+	bool ___U3CisPointerInsideU3Ek__BackingField;
+	bool ___U3CisPointerDownU3Ek__BackingField;
+	bool ___U3ChasSelectionU3Ek__BackingField;
+	List_1_t2CDCA768E7F493F5EDEBC75AEB200FD621354E35* ___m_CanvasGroupCache;
+};
+struct Button_t6786514A57F7AFDEE5431112FEA0CAB24F5AE098  : public Selectable_t3251808068A17B8E92FB33590A4C2FA66D456712
+{
+	ButtonClickedEvent_t8EA72E90B3BD1392FB3B3EF167D5121C23569E4C* ___m_OnClick;
+};
+struct MaskableGraphic_tFC5B6BE351C90DE53744DF2A70940242774B361E  : public Graphic_tCBFCA4585A19E2B75465AECFEAC43F4016BF7931
+{
+	bool ___m_ShouldRecalculateStencil;
+	Material_t18053F08F347D0DCA5E1140EC7EC4533DD8A14E3* ___m_MaskMaterial;
+	RectMask2D_tACF92BE999C791A665BD1ADEABF5BCEB82846670* ___m_ParentMask;
+	bool ___m_Maskable;
+	bool ___m_IsMaskingGraphic;
+	bool ___m_IncludeForMasking;
+	CullStateChangedEvent_t6073CD0D951EC1256BF74B8F9107D68FC89B99B8* ___m_OnCullStateChanged;
+	bool ___m_ShouldRecalculate;
+	int32_t ___m_StencilValue;
+	Vector3U5BU5D_tFF1859CCE176131B909E2044F76443064254679C* ___m_Corners;
+};
+struct Slider_t87EA570E3D6556CABF57456C2F3873FFD86E652F  : public Selectable_t3251808068A17B8E92FB33590A4C2FA66D456712
+{
+	RectTransform_t6C5DA5E41A89E0F488B001E45E58963480E543A5* ___m_FillRect;
+	RectTransform_t6C5DA5E41A89E0F488B001E45E58963480E543A5* ___m_HandleRect;
+	int32_t ___m_Direction;
+	float ___m_MinValue;
+	float ___m_MaxValue;
+	bool ___m_WholeNumbers;
+	float ___m_Value;
+	SliderEvent_t92A82EF6C62E15AF92B640FE2D960E877E8C6555* ___m_OnValueChanged;
+	Image_tBC1D03F63BF71132E9A5E472B8742F172A011E7E* ___m_FillImage;
+	Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* ___m_FillTransform;
+	RectTransform_t6C5DA5E41A89E0F488B001E45E58963480E543A5* ___m_FillContainerRect;
+	Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* ___m_HandleTransform;
+	RectTransform_t6C5DA5E41A89E0F488B001E45E58963480E543A5* ___m_HandleContainerRect;
+	Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 ___m_Offset;
+	DrivenRectTransformTracker_tFB0706C933E3C68E4F377C204FCEEF091F1EE0B1 ___m_Tracker;
+	bool ___m_DelayedUpdateVisuals;
+};
+struct Image_tBC1D03F63BF71132E9A5E472B8742F172A011E7E  : public MaskableGraphic_tFC5B6BE351C90DE53744DF2A70940242774B361E
+{
+	Sprite_tAFF74BC83CD68037494CB0B4F28CBDF8971CAB99* ___m_Sprite;
+	Sprite_tAFF74BC83CD68037494CB0B4F28CBDF8971CAB99* ___m_OverrideSprite;
+	int32_t ___m_Type;
+	bool ___m_PreserveAspect;
+	bool ___m_FillCenter;
+	int32_t ___m_FillMethod;
+	float ___m_FillAmount;
+	bool ___m_FillClockwise;
+	int32_t ___m_FillOrigin;
+	float ___m_AlphaHitTestMinimumThreshold;
+	bool ___m_Tracked;
+	bool ___m_UseSpriteMesh;
+	float ___m_PixelsPerUnitMultiplier;
+	float ___m_CachedReferencePixelsPerUnit;
+	SecondarySpriteTextureU5BU5D_tC322D73EA4B9A8B747013A3584DEFEAFC0D87192* ___m_SecondaryTextures;
+};
+struct Text_tD60B2346DAA6666BF0D822FF607F0B220C2B9E62  : public MaskableGraphic_tFC5B6BE351C90DE53744DF2A70940242774B361E
+{
+	FontData_tB8E562846C6CB59C43260F69AE346B9BF3157224* ___m_FontData;
+	String_t* ___m_Text;
+	TextGenerator_t85D00417640A53953556C01F9D4E7DDE1ABD8FEC* ___m_TextCache;
+	TextGenerator_t85D00417640A53953556C01F9D4E7DDE1ABD8FEC* ___m_TextCacheForLayout;
+	bool ___m_DisableFontTextureRebuiltCallback;
+	UIVertexU5BU5D_tBC532486B45D071A520751A90E819C77BA4E3D2F* ___m_TempVerts;
+};
+struct U3CPrivateImplementationDetailsU3E_t0F5473E849A5A5185A9F4C5246F0C32816C49FCA_StaticFields
+{
+	__StaticArrayInitTypeSizeU3D490_t406236E1E737B4D82F79633DD3A6A5FB0C0B952A ___41FC1441F4580DDFDD6F1558C298C46306DD55412F63041A98CA4BA48ACFE095;
+	__StaticArrayInitTypeSizeU3D177_tA65854393A6A9F896787FBB5D5DE3F8304303383 ___BACEEEE725EBDDB60292DD96EAF371BDCA91CF7FE82E5F37D02E9685F0F17AB0;
+};
+struct String_t_StaticFields
+{
+	String_t* ___Empty;
+};
+struct U3CU3Ec_t28280F07374B152ED6C8F4473910E70F493FD9B6_StaticFields
+{
+	U3CU3Ec_t28280F07374B152ED6C8F4473910E70F493FD9B6* ___U3CU3E9;
+	UnityAction_t11A1F3B953B365C072A5DCC32677EE1796A962A7* ___U3CU3E9__19_0;
+};
+struct Boolean_t09A6377A54BE2F9E6985A8149F19234FD7DDFE22_StaticFields
+{
+	String_t* ___TrueString;
+	String_t* ___FalseString;
+};
+struct IntPtr_t_StaticFields
+{
+	intptr_t ___Zero;
+};
+struct Mathf_tE284D016E3B297B72311AAD9EB8F0E643F6A4682_StaticFields
+{
+	float ___Epsilon;
+};
+struct Quaternion_tDA59F214EF07D7700B26E40E562F267AF7306974_StaticFields
+{
+	Quaternion_tDA59F214EF07D7700B26E40E562F267AF7306974 ___identityQuaternion;
+};
+struct Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7_StaticFields
+{
+	Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 ___zeroVector;
+	Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 ___oneVector;
+	Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 ___upVector;
+	Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 ___downVector;
+	Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 ___leftVector;
+	Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 ___rightVector;
+	Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 ___positiveInfinityVector;
+	Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 ___negativeInfinityVector;
+};
+struct Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2_StaticFields
+{
+	Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 ___zeroVector;
+	Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 ___oneVector;
+	Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 ___upVector;
+	Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 ___downVector;
+	Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 ___leftVector;
+	Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 ___rightVector;
+	Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 ___forwardVector;
+	Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 ___backVector;
+	Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 ___positiveInfinityVector;
+	Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 ___negativeInfinityVector;
+};
+struct Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_StaticFields
+{
+	int32_t ___OffsetOfInstanceIDInCPlusPlusObject;
+};
+struct Material_t18053F08F347D0DCA5E1140EC7EC4533DD8A14E3_StaticFields
+{
+	int32_t ___k_ColorId;
+	int32_t ___k_MainTexId;
+};
+struct Type_t_StaticFields
+{
+	Binder_t91BFCE95A7057FADF4D8A1A342AFE52872246235* ___s_defaultBinder;
+	Il2CppChar ___Delimiter;
+	TypeU5BU5D_t97234E1129B564EB38B8D85CAC2AD8B5B9522FFB* ___EmptyTypes;
+	RuntimeObject* ___Missing;
+	MemberFilter_tF644F1AE82F611B677CE1964D5A3277DDA21D553* ___FilterAttribute;
+	MemberFilter_tF644F1AE82F611B677CE1964D5A3277DDA21D553* ___FilterName;
+	MemberFilter_tF644F1AE82F611B677CE1964D5A3277DDA21D553* ___FilterNameIgnoreCase;
+};
+struct Camera_tA92CC927D7439999BC82DBEDC0AA45B470F9E184_StaticFields
+{
+	CameraCallback_t844E527BFE37BC0495E7F67993E43C07642DA9DD* ___onPreCull;
+	CameraCallback_t844E527BFE37BC0495E7F67993E43C07642DA9DD* ___onPreRender;
+	CameraCallback_t844E527BFE37BC0495E7F67993E43C07642DA9DD* ___onPostRender;
+};
+struct Canvas_t2DB4CEFDFF732884866C83F11ABF75F5AE8FFB26_StaticFields
+{
+	WillRenderCanvases_tA4A6E66DBA797DCB45B995DBA449A9D1D80D0FBC* ___preWillRenderCanvases;
+	WillRenderCanvases_tA4A6E66DBA797DCB45B995DBA449A9D1D80D0FBC* ___willRenderCanvases;
+	Action_1_tD69A6DC9FBE94131E52F5A73B2A9D4AB51EEC404* ___U3CexternBeginRenderOverlaysU3Ek__BackingField;
+	Action_2_tD7438462601D3939500ED67463331FE00CFFBDB8* ___U3CexternRenderOverlaysBeforeU3Ek__BackingField;
+	Action_1_tD69A6DC9FBE94131E52F5A73B2A9D4AB51EEC404* ___U3CexternEndRenderOverlaysU3Ek__BackingField;
+};
+struct RectTransform_t6C5DA5E41A89E0F488B001E45E58963480E543A5_StaticFields
+{
+	ReapplyDrivenProperties_t3482EA130A01FF7EE2EEFE37F66A5215D08CFE24* ___reapplyDrivenProperties;
+};
+struct GlobalTapFx_tB57F3378472579BAAA054D582DB27B3CB5011392_StaticFields
+{
+	GlobalTapFx_tB57F3378472579BAAA054D582DB27B3CB5011392* ___U3CInstanceU3Ek__BackingField;
+};
+struct Pointer_t800EF2832B62E889AC9C182E3B18098AF220E32A_StaticFields
+{
+	Pointer_t800EF2832B62E889AC9C182E3B18098AF220E32A* ___U3CcurrentU3Ek__BackingField;
+};
+struct ButtonControl_t85949109B98AAF5B7ADC0285F0EC98A61EC88ECF_StaticFields
+{
+	float ___s_GlobalDefaultButtonPressPoint;
+	float ___s_GlobalDefaultButtonReleaseThreshold;
+};
+struct Graphic_tCBFCA4585A19E2B75465AECFEAC43F4016BF7931_StaticFields
+{
+	Material_t18053F08F347D0DCA5E1140EC7EC4533DD8A14E3* ___s_DefaultUI;
+	Texture2D_tE6505BC111DD8A424A9DBE8E05D7D09E11FFFCF4* ___s_WhiteTexture;
+	Mesh_t6D9C539763A09BC2B12AEAEF36F6DFFC98AE63D4* ___s_Mesh;
+	VertexHelper_tB905FCB02AE67CBEE5F265FE37A5938FC5D136FE* ___s_VertexHelper;
+};
+struct Selectable_t3251808068A17B8E92FB33590A4C2FA66D456712_StaticFields
+{
+	SelectableU5BU5D_t4160E135F02A40F75A63F787D36F31FEC6FE91A9* ___s_Selectables;
+	int32_t ___s_SelectableCount;
+};
+struct Image_tBC1D03F63BF71132E9A5E472B8742F172A011E7E_StaticFields
+{
+	Material_t18053F08F347D0DCA5E1140EC7EC4533DD8A14E3* ___s_ETC1DefaultUI;
+	SecondarySpriteTextureU5BU5D_tC322D73EA4B9A8B747013A3584DEFEAFC0D87192* ___s_TempNewSecondaryTextures;
+	Vector2U5BU5D_tFEBBC94BCC6C9C88277BA04047D2B3FDB6ED7FDA* ___s_VertScratch;
+	Vector2U5BU5D_tFEBBC94BCC6C9C88277BA04047D2B3FDB6ED7FDA* ___s_UVScratch;
+	Vector3U5BU5D_tFF1859CCE176131B909E2044F76443064254679C* ___s_Xy;
+	Vector3U5BU5D_tFF1859CCE176131B909E2044F76443064254679C* ___s_Uv;
+	List_1_tE6BB71ABF15905EFA2BE92C38A2716547AEADB19* ___m_TrackedTexturelessImages;
+	bool ___s_Initialized;
+};
+struct Text_tD60B2346DAA6666BF0D822FF607F0B220C2B9E62_StaticFields
+{
+	Material_t18053F08F347D0DCA5E1140EC7EC4533DD8A14E3* ___s_DefaultText;
+};
+#ifdef __clang__
+#pragma clang diagnostic pop
+#endif
+struct TypeU5BU5D_t97234E1129B564EB38B8D85CAC2AD8B5B9522FFB  : public RuntimeArray
+{
+	ALIGN_FIELD (8) Type_t* m_Items[1];
+
+	inline Type_t* GetAt(il2cpp_array_size_t index) const
+	{
+		IL2CPP_ARRAY_BOUNDS_CHECK(index, (uint32_t)(this)->max_length);
+		return m_Items[index];
+	}
+	inline Type_t** GetAddressAt(il2cpp_array_size_t index)
+	{
+		IL2CPP_ARRAY_BOUNDS_CHECK(index, (uint32_t)(this)->max_length);
+		return m_Items + index;
+	}
+	inline void SetAt(il2cpp_array_size_t index, Type_t* value)
+	{
+		IL2CPP_ARRAY_BOUNDS_CHECK(index, (uint32_t)(this)->max_length);
+		m_Items[index] = value;
+		Il2CppCodeGenWriteBarrier((void**)m_Items + index, (void*)value);
+	}
+	inline Type_t* GetAtUnchecked(il2cpp_array_size_t index) const
+	{
+		return m_Items[index];
+	}
+	inline Type_t** GetAddressAtUnchecked(il2cpp_array_size_t index)
+	{
+		return m_Items + index;
+	}
+	inline void SetAtUnchecked(il2cpp_array_size_t index, Type_t* value)
+	{
+		m_Items[index] = value;
+		Il2CppCodeGenWriteBarrier((void**)m_Items + index, (void*)value);
+	}
+};
+struct ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031  : public RuntimeArray
+{
+	ALIGN_FIELD (8) uint8_t m_Items[1];
+
+	inline uint8_t GetAt(il2cpp_array_size_t index) const
+	{
+		IL2CPP_ARRAY_BOUNDS_CHECK(index, (uint32_t)(this)->max_length);
+		return m_Items[index];
+	}
+	inline uint8_t* GetAddressAt(il2cpp_array_size_t index)
+	{
+		IL2CPP_ARRAY_BOUNDS_CHECK(index, (uint32_t)(this)->max_length);
+		return m_Items + index;
+	}
+	inline void SetAt(il2cpp_array_size_t index, uint8_t value)
+	{
+		IL2CPP_ARRAY_BOUNDS_CHECK(index, (uint32_t)(this)->max_length);
+		m_Items[index] = value;
+	}
+	inline uint8_t GetAtUnchecked(il2cpp_array_size_t index) const
+	{
+		return m_Items[index];
+	}
+	inline uint8_t* GetAddressAtUnchecked(il2cpp_array_size_t index)
+	{
+		return m_Items + index;
+	}
+	inline void SetAtUnchecked(il2cpp_array_size_t index, uint8_t value)
+	{
+		m_Items[index] = value;
+	}
+};
+
+
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* Component_GetComponent_TisRuntimeObject_m7181F81CAEC2CF53F5D2BC79B7425C16E1F80D33_gshared (Component_t39FBE53E5EFCF4409111FB22C15FF73717632EC3* __this, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* Object_Instantiate_TisRuntimeObject_m75BF3B0A3747B60491845FA41612FE7F795F0A59_gshared (RuntimeObject* ___0_original, Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* ___1_parent, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* GameObject_GetComponent_TisRuntimeObject_m6EAED4AA356F0F48288F67899E5958792395563B_gshared (GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* __this, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 InputControl_1_ReadValue_m362E05F00FE8CF8FC52F0D673291907EC7FA6541_gshared (InputControl_1_tC164085710F2FAA9161295C9B7FE273AF893CF66* __this, const RuntimeMethod* method) ;
+
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ScriptableObject__ctor_mD037FDB0B487295EA47F79A4DB1BF1846C9087FF (ScriptableObject_tB3BFDB921A1B1795B38A5417D3B97A89A140436A* __this, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Object__ctor_mE837C6B9FA8C6D5D109F4B2EC885D79919AC0EA2 (RuntimeObject* __this, const RuntimeMethod* method) ;
+inline RectTransform_t6C5DA5E41A89E0F488B001E45E58963480E543A5* Component_GetComponent_TisRectTransform_t6C5DA5E41A89E0F488B001E45E58963480E543A5_m0640480E7E38BB88B0D1F6AD59E697C8EE6AAFA4 (Component_t39FBE53E5EFCF4409111FB22C15FF73717632EC3* __this, const RuntimeMethod* method)
+{
+	return ((  RectTransform_t6C5DA5E41A89E0F488B001E45E58963480E543A5* (*) (Component_t39FBE53E5EFCF4409111FB22C15FF73717632EC3*, const RuntimeMethod*))Component_GetComponent_TisRuntimeObject_m7181F81CAEC2CF53F5D2BC79B7425C16E1F80D33_gshared)(__this, method);
+}
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void SafeArea_Apply_mFFF401D4F7ADF4CBA641C19A0FDC168E347169AF (SafeArea_t59162D0EF5A5E3B0322D4409B203FDDACC05A435* __this, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Rect_tA04E0F8A1830E767F40FB27ECD8D309303571F0D Screen_get_safeArea_m2ADAD6C36CC5DB40CC2DAD300DD1DF7CA4DF2525 (const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR bool Rect_op_Equality_mF2A038255CAF5F1E86079B9EE0FC96DE54307C1F_inline (Rect_tA04E0F8A1830E767F40FB27ECD8D309303571F0D ___0_lhs, Rect_tA04E0F8A1830E767F40FB27ECD8D309303571F0D ___1_rhs, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t Screen_get_width_mF608FF3252213E7EFA1F0D2F744C28110E9E5AC9 (const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t Screen_get_height_m01A3102DE71EE1FBEA51D09D6B0261CF864FE8F9 (const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void Vector2__ctor_m9525B79969AFFE3254B303A40997A56DEEB6F548_inline (Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7* __this, float ___0_x, float ___1_y, const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR float Rect_get_xMin_mE89C40702926D016A633399E20DB9501E251630D_inline (Rect_tA04E0F8A1830E767F40FB27ECD8D309303571F0D* __this, const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR float Rect_get_yMin_mB19848FB25DE61EDF958F7A22CFDD86DE103062F_inline (Rect_tA04E0F8A1830E767F40FB27ECD8D309303571F0D* __this, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void RectTransform_set_anchorMin_m931442ABE3368D6D4309F43DF1D64AB64B0F52E3 (RectTransform_t6C5DA5E41A89E0F488B001E45E58963480E543A5* __this, Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 ___0_value, const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR float Rect_get_xMax_m2339C7D2FCDA98A9B007F815F6E2059BA6BE425F_inline (Rect_tA04E0F8A1830E767F40FB27ECD8D309303571F0D* __this, const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR float Rect_get_yMax_mBC37BEE1CD632AADD8B9EAF9FE3BA143F79CAF8E_inline (Rect_tA04E0F8A1830E767F40FB27ECD8D309303571F0D* __this, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void RectTransform_set_anchorMax_m52829ABEDD229ABD3DA20BCA676FA1DCA4A39B7D (RectTransform_t6C5DA5E41A89E0F488B001E45E58963480E543A5* __this, Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 ___0_value, const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 Vector2_get_zero_m32506C40EC2EE7D5D4410BF40D3EE683A3D5F32C_inline (const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void RectTransform_set_offsetMax_m5514D09D86516F2C0E25FA6D11A3A4274D3D002D (RectTransform_t6C5DA5E41A89E0F488B001E45E58963480E543A5* __this, Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 ___0_value, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void RectTransform_set_offsetMin_m07F38B4105C7CA9CC9FBDC9ED0DB008602880AB9 (RectTransform_t6C5DA5E41A89E0F488B001E45E58963480E543A5* __this, Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 ___0_value, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void MonoBehaviour__ctor_m592DB0105CA0BC97AA1C5F4AD27B12D68A3B7C1E (MonoBehaviour_t532A11E69716D348D8AA7F854AFCBFCB8AD17F71* __this, const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR GlobalTapFx_tB57F3378472579BAAA054D582DB27B3CB5011392* GlobalTapFx_get_Instance_m9172AE239843DFB51ADC7FC05D421EB7D26C8C6F_inline (const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool Object_op_Inequality_mD0BE578448EAA61948F25C32F8DD55AB1F778602 (Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C* ___0_x, Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C* ___1_y, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* Component_get_gameObject_m57AEFBB14DB39EC476F740BA000E170355DE691B (Component_t39FBE53E5EFCF4409111FB22C15FF73717632EC3* __this, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Object_Destroy_mE97D0A766419A81296E8D4E5C23D01D3FE91ACBB (Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C* ___0_obj, const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void GlobalTapFx_set_Instance_m21635A38868D1B243C9F316D2A8CFDB32DB164FB_inline (GlobalTapFx_tB57F3378472579BAAA054D582DB27B3CB5011392* ___0_value, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool Object_op_Implicit_m93896EF7D68FA113C42D3FE2BC6F661FC7EF514A (Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C* ___0_exists, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Debug_LogError_m94F967AB31244EACE68C3BE1DD85B69ED3334C0E (RuntimeObject* ___0_message, Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C* ___1_context, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t Canvas_get_renderMode_m1BEF259548C6CAD27E4466F31D20752D246688CC (Canvas_t2DB4CEFDFF732884866C83F11ABF75F5AE8FFB26* __this, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Camera_tA92CC927D7439999BC82DBEDC0AA45B470F9E184* Canvas_get_worldCamera_mD2FDE13B61A5213F4E64B40008EB0A8D2D07B853 (Canvas_t2DB4CEFDFF732884866C83F11ABF75F5AE8FFB26* __this, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool RectTransformUtility_ScreenPointToLocalPointInRectangle_m01A75CAFB6D1019F1C65BA606635EAB10AF31195 (RectTransform_t6C5DA5E41A89E0F488B001E45E58963480E543A5* ___0_rect, Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 ___1_screenPoint, Camera_tA92CC927D7439999BC82DBEDC0AA45B470F9E184* ___2_cam, Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7* ___3_localPoint, const RuntimeMethod* method) ;
+inline TapFX_t123805582160BE88FC13C2756F1EB7AD79D02673* Object_Instantiate_TisTapFX_t123805582160BE88FC13C2756F1EB7AD79D02673_mCC8E53C1FD3A0D4E12FE30E01D04F643C975771F (TapFX_t123805582160BE88FC13C2756F1EB7AD79D02673* ___0_original, Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* ___1_parent, const RuntimeMethod* method)
+{
+	return ((  TapFX_t123805582160BE88FC13C2756F1EB7AD79D02673* (*) (TapFX_t123805582160BE88FC13C2756F1EB7AD79D02673*, Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1*, const RuntimeMethod*))Object_Instantiate_TisRuntimeObject_m75BF3B0A3747B60491845FA41612FE7F795F0A59_gshared)(___0_original, ___1_parent, method);
+}
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* Component_get_transform_m2919A1D81931E6932C7F06D4C2F0AB8DDA9A5371 (Component_t39FBE53E5EFCF4409111FB22C15FF73717632EC3* __this, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void RectTransform_set_anchoredPosition_mF903ACE04F6959B1CD67E2B94FABC0263068F965 (RectTransform_t6C5DA5E41A89E0F488B001E45E58963480E543A5* __this, Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 ___0_value, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void TapFX_Play_mD37072A7C65036310AA34B0FE831132BA592FF41 (TapFX_t123805582160BE88FC13C2756F1EB7AD79D02673* __this, float ___0_life, float ___1_spin, float ___2_startScale, float ___3_endScale, float ___4_minAlpha, float ___5_maxAlpha, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void SakuraRain_EnsureVisualChild_m8129488F1AA12135E1DBCEEDAD3F330948904E51 (SakuraRain_t86C379C655E2FF26F6787258B75218CC607D4AFD* __this, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool Object_op_Equality_mB6120F782D83091EF56A198FCEBCF066DB4A9605 (Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C* ___0_x, Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C* ___1_y, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Behaviour_set_enabled_mF1DCFE60EB09E0529FE9476CA804A3AA2D72B16A (Behaviour_t01970CFBBA658497AE30F311C447DB0440BAB7FA* __this, bool ___0_value, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Image_set_preserveAspect_mF465AFD1313C0F002B37C8B86C75F98CB72A4098 (Image_tBC1D03F63BF71132E9A5E472B8742F172A011E7E* __this, bool ___0_value, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void SakuraRain_SetAlpha_m8509ACCB09D72324A2BB638A33F18C1DD8FB3CC5 (SakuraRain_t86C379C655E2FF26F6787258B75218CC607D4AFD* __this, float ___0_a, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 Transform_get_localScale_m804A002A53A645CDFCD15BB0F37209162720363F (Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* __this, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void SakuraRain_ApplyCounterScale_m5E1163D0C275AD64DC6D72520FE6D991963FC6ED (SakuraRain_t86C379C655E2FF26F6787258B75218CC607D4AFD* __this, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 Transform_get_localEulerAngles_m358AA9AE8FA24FD1BB7842D231C8644D1C2910C6 (Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* __this, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR float Time_get_unscaledDeltaTime_mF057EECA857E5C0F90A3F910D26D3EE59F27C4B5 (const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void Vector3__ctor_m376936E6B999EF1ECBE57D990A386303E2283DE0_inline (Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2* __this, float ___0_x, float ___1_y, float ___2_z, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Transform_set_localEulerAngles_m0458551662A1A51FDCA4C0417282B25D391661DF (Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* __this, Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 ___0_value, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void SakuraRain_Fade_mCF72194A52DA3B9C267246A59B4DEC8645A9D063 (SakuraRain_t86C379C655E2FF26F6787258B75218CC607D4AFD* __this, float ___0_from, float ___1_to, float ___2_duration, int32_t ___3_next, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void SakuraRain_NextPhase_mA8D3B2E3A4A71FD6DC80371B76181DCD27074398 (SakuraRain_t86C379C655E2FF26F6787258B75218CC607D4AFD* __this, int32_t ___0_next, const RuntimeMethod* method) ;
+inline Image_tBC1D03F63BF71132E9A5E472B8742F172A011E7E* Component_GetComponent_TisImage_tBC1D03F63BF71132E9A5E472B8742F172A011E7E_mE74EE63C85A63FC34DCFC631BC229207B420BC79 (Component_t39FBE53E5EFCF4409111FB22C15FF73717632EC3* __this, const RuntimeMethod* method)
+{
+	return ((  Image_tBC1D03F63BF71132E9A5E472B8742F172A011E7E* (*) (Component_t39FBE53E5EFCF4409111FB22C15FF73717632EC3*, const RuntimeMethod*))Component_GetComponent_TisRuntimeObject_m7181F81CAEC2CF53F5D2BC79B7425C16E1F80D33_gshared)(__this, method);
+}
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* Transform_Find_m3087032B0E1C5B96A2D2C27020BAEAE2DA08F932 (Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* __this, String_t* ___0_n, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Type_t* Type_GetTypeFromHandle_m6062B81682F79A4D6DF2640692EE6D9987858C57 (RuntimeTypeHandle_t332A452B8B6179E4469B69525D0FE82A88030F7B ___0_handle, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void GameObject__ctor_m721D643351E55308EA4F5F41B67D5446D11C61F0 (GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* __this, String_t* ___0_name, TypeU5BU5D_t97234E1129B564EB38B8D85CAC2AD8B5B9522FFB* ___1_components, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* GameObject_get_transform_m0BC10ADFA1632166AE5544BDF9038A2650C2AE56 (GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* __this, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Transform_SetParent_m9BDD7B7476714B2D7919B10BDC22CE75C0A0A195 (Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* __this, Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* ___0_parent, bool ___1_worldPositionStays, const RuntimeMethod* method) ;
+inline RectTransform_t6C5DA5E41A89E0F488B001E45E58963480E543A5* GameObject_GetComponent_TisRectTransform_t6C5DA5E41A89E0F488B001E45E58963480E543A5_m1592DCB5AA07291F73A76006F0913A64DFB8A9C4 (GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* __this, const RuntimeMethod* method)
+{
+	return ((  RectTransform_t6C5DA5E41A89E0F488B001E45E58963480E543A5* (*) (GameObject_t76FEDD663AB33C991A9C9A23129337651094216F*, const RuntimeMethod*))GameObject_GetComponent_TisRuntimeObject_m6EAED4AA356F0F48288F67899E5958792395563B_gshared)(__this, method);
+}
+inline Image_tBC1D03F63BF71132E9A5E472B8742F172A011E7E* GameObject_GetComponent_TisImage_tBC1D03F63BF71132E9A5E472B8742F172A011E7E_mA59EA7D5F9133B2593F4AB70B099928BA955EE7D (GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* __this, const RuntimeMethod* method)
+{
+	return ((  Image_tBC1D03F63BF71132E9A5E472B8742F172A011E7E* (*) (GameObject_t76FEDD663AB33C991A9C9A23129337651094216F*, const RuntimeMethod*))GameObject_GetComponent_TisRuntimeObject_m6EAED4AA356F0F48288F67899E5958792395563B_gshared)(__this, method);
+}
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 Vector2_get_one_m9097EB8DC23C26118A591AF16702796C3EF51DFB_inline (const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void RectTransform_set_sizeDelta_mC9A980EA6036E6725EF24CEDF3EE80A9B2B50EE5 (RectTransform_t6C5DA5E41A89E0F488B001E45E58963480E543A5* __this, Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 ___0_value, const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Quaternion_tDA59F214EF07D7700B26E40E562F267AF7306974 Quaternion_get_identity_m7E701AE095ED10FD5EA0B50ABCFDE2EEFF2173A5_inline (const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Transform_set_localRotation_mAB4A011D134BA58AB780BECC0025CA65F16185FA (Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* __this, Quaternion_tDA59F214EF07D7700B26E40E562F267AF7306974 ___0_value, const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 Vector3_get_one_mC9B289F1E15C42C597180C9FE6FB492495B51D02_inline (const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Transform_set_localScale_mBA79E811BAF6C47B80FF76414C12B47B3CD03633 (Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* __this, Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 ___0_value, const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Sprite_tAFF74BC83CD68037494CB0B4F28CBDF8971CAB99* Image_get_sprite_mB2AA377708722E100574F6F75BC102513BB3BCB1_inline (Image_tBC1D03F63BF71132E9A5E472B8742F172A011E7E* __this, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Image_set_sprite_mC0C248340BA27AAEE56855A3FAFA0D8CA12956DE (Image_tBC1D03F63BF71132E9A5E472B8742F172A011E7E* __this, Sprite_tAFF74BC83CD68037494CB0B4F28CBDF8971CAB99* ___0_value, const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR int32_t Image_get_type_m7CE3AA14B38E1C50AC8362176AE842992DA8C639_inline (Image_tBC1D03F63BF71132E9A5E472B8742F172A011E7E* __this, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Image_set_type_mECB8D34772AA393FFBC867B03D18EA0F1A8546BF (Image_tBC1D03F63BF71132E9A5E472B8742F172A011E7E* __this, int32_t ___0_value, const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR bool Image_get_preserveAspect_mCF10199F127659628F58CDC7C91E686816B34B5F_inline (Image_tBC1D03F63BF71132E9A5E472B8742F172A011E7E* __this, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 Transform_get_lossyScale_mFF740DA4BE1489C6882CD2F3A37B7321176E5D07 (Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* __this, const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR bool Mathf_Approximately_m1DADD012A8FC82E11FB282501AE2EBBF9A77150B_inline (float ___0_a, float ___1_b, const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR float Mathf_Clamp01_mA7E048DBDA832D399A581BE4D6DED9FA44CE0F14_inline (float ___0_value, const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR float Mathf_Lerp_m47EF2FFB7647BD0A1FDC26DC03E28B19812139B5_inline (float ___0_a, float ___1_b, float ___2_t, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CFadeU3Ed__3__ctor_m20561127554DFE9CE601AF8B9216CFC7AFA21629 (U3CFadeU3Ed__3_t822934C392FBDAEB17B32E932496868DF24A0645* __this, int32_t ___0_U3CU3E1__state, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR AnimationCurve_tCBFFAAD05CEBB35EF8D8631BD99914BE1A6BB354* AnimationCurve_EaseInOut_m01DD06E6C8962F8F62F293C9EAE491C3D3F2CAF3 (float ___0_timeStart, float ___1_valueStart, float ___2_timeEnd, float ___3_valueEnd, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR float AnimationCurve_Evaluate_m50B857043DE251A186032ADBCBB4CEF817F4EE3C (AnimationCurve_tCBFFAAD05CEBB35EF8D8631BD99914BE1A6BB354* __this, float ___0_time, const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void Color__ctor_m3786F0D6E510D9CFA544523A955870BD2A514C8C_inline (Color_tD001788D726C3A7F1379BEED0260B9591F440C1F* __this, float ___0_r, float ___1_g, float ___2_b, float ___3_a, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void NotSupportedException__ctor_m1398D0CDE19B36AA3DE9392879738C1EA2439CDF (NotSupportedException_t1429765983D409BD2986508963C98D214E4EBF4A* __this, const RuntimeMethod* method) ;
+inline Button_t6786514A57F7AFDEE5431112FEA0CAB24F5AE098* Component_GetComponent_TisButton_t6786514A57F7AFDEE5431112FEA0CAB24F5AE098_mFF8BA4CA5D7158D1D6249559A3289E7A6DF0A2BB (Component_t39FBE53E5EFCF4409111FB22C15FF73717632EC3* __this, const RuntimeMethod* method)
+{
+	return ((  Button_t6786514A57F7AFDEE5431112FEA0CAB24F5AE098* (*) (Component_t39FBE53E5EFCF4409111FB22C15FF73717632EC3*, const RuntimeMethod*))Component_GetComponent_TisRuntimeObject_m7181F81CAEC2CF53F5D2BC79B7425C16E1F80D33_gshared)(__this, method);
+}
+inline SceneFader_t41A0B4278C6BCDB89DEB66C032DF3623F7693E70* Component_GetComponent_TisSceneFader_t41A0B4278C6BCDB89DEB66C032DF3623F7693E70_mC4B07762AE35F4D407A5C353400E132C8CFCEE35 (Component_t39FBE53E5EFCF4409111FB22C15FF73717632EC3* __this, const RuntimeMethod* method)
+{
+	return ((  SceneFader_t41A0B4278C6BCDB89DEB66C032DF3623F7693E70* (*) (Component_t39FBE53E5EFCF4409111FB22C15FF73717632EC3*, const RuntimeMethod*))Component_GetComponent_TisRuntimeObject_m7181F81CAEC2CF53F5D2BC79B7425C16E1F80D33_gshared)(__this, method);
+}
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void GameObject_SetActive_m638E92E1E75E519E5B24CF150B08CA8E0CDFAB92 (GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* __this, bool ___0_value, const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR ButtonClickedEvent_t8EA72E90B3BD1392FB3B3EF167D5121C23569E4C* Button_get_onClick_m701712A7F7F000CC80D517C4510697E15722C35C_inline (Button_t6786514A57F7AFDEE5431112FEA0CAB24F5AE098* __this, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void UnityAction__ctor_mC53E20D6B66E0D5688CD81B88DBB34F5A58B7131 (UnityAction_t11A1F3B953B365C072A5DCC32677EE1796A962A7* __this, RuntimeObject* ___0_object, intptr_t ___1_method, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void UnityEvent_AddListener_m8AA4287C16628486B41DA41CA5E7A856A706D302 (UnityEvent_tDC2C3548799DBC91D1E3F3DE60083A66F4751977* __this, UnityAction_t11A1F3B953B365C072A5DCC32677EE1796A962A7* ___0_call, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* StartFlow_RunSplashFlow_mC42520519BA8D551C09C450A48B2CCB9925AE219 (StartFlow_tBA90E79E8709679D2C9E43AAA76501B6E2D382A8* __this, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Coroutine_t85EA685566A254C23F3FD77AB5BDFFFF8799596B* MonoBehaviour_StartCoroutine_m4CAFF732AA28CD3BDC5363B44A863575530EC812 (MonoBehaviour_t532A11E69716D348D8AA7F854AFCBFCB8AD17F71* __this, RuntimeObject* ___0_routine, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Selectable_set_interactable_m8DD581C1AD99B2EFA8B3EE9AF69EDDF26688B492 (Selectable_t3251808068A17B8E92FB33590A4C2FA66D456712* __this, bool ___0_value, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* StartFlow_GoNext_mE5FF105C689C25ED7FEBB5BEEB23382D90B7343B (StartFlow_tBA90E79E8709679D2C9E43AAA76501B6E2D382A8* __this, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CRunSplashFlowU3Ed__21__ctor_m6FD5DC6E218DFDBBA5C296BE5F072E26F72D66E2 (U3CRunSplashFlowU3Ed__21_t3F2A046A51C3E0975FFD681C210861E26EB003EC* __this, int32_t ___0_U3CU3E1__state, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CGoNextU3Ed__22__ctor_m5234A6319186EFB16E510EEB0A37DB99B6A99AF1 (U3CGoNextU3Ed__22_t7319DA8DECC04745C584A5B2DCA591FAE8B8A27C* __this, int32_t ___0_U3CU3E1__state, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CBlinkPrayTextU3Ed__23__ctor_mB19BE70EB0668E2F174E35CCE31119731B334CA0 (U3CBlinkPrayTextU3Ed__23_tF2D391E5869EF710A88112142034B0D72DAC38A8* __this, int32_t ___0_U3CU3E1__state, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CU3Ec__ctor_m5DDE78D64E5902396627DF3BCAEE014420888060 (U3CU3Ec_t28280F07374B152ED6C8F4473910E70F493FD9B6* __this, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Debug_Log_m87A9A3C761FF5C43ED8A53B16190A53D08F818BB (RuntimeObject* ___0_message, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* String_Concat_m9E3155FB84015C823606188F53B47CB44C444991 (String_t* ___0_str0, String_t* ___1_str1, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* SceneFader_Fade_mE05B7F1E1A6A8D88EB0798136F7DA0ADD615DC1B (SceneFader_t41A0B4278C6BCDB89DEB66C032DF3623F7693E70* __this, float ___0_from, float ___1_to, float ___2_dur, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool String_IsNullOrEmpty_mEA9E3FB005AC28FE02E69FCF95A7B8456192B478 (String_t* ___0_value, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void MonoBehaviour_StopCoroutine_mB0FC91BE84203BD8E360B3FBAE5B958B4C5ED22A (MonoBehaviour_t532A11E69716D348D8AA7F854AFCBFCB8AD17F71* __this, Coroutine_t85EA685566A254C23F3FD77AB5BDFFFF8799596B* ___0_routine, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* StartFlow_BlinkPrayText_m2D65478EB3EF36DBBAB3069473931BAB10EF6666 (StartFlow_tBA90E79E8709679D2C9E43AAA76501B6E2D382A8* __this, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR AsyncOperation_tD2789250E4B098DEDA92B366A577E500A92D2D3C* SceneManager_LoadSceneAsync_m29D55D2C6CB7A019B26DA3F44C0881FF6AC491EC (String_t* ___0_sceneName, int32_t ___1_mode, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AsyncOperation_set_allowSceneActivation_mBD94FAB342455508CD7962D3CED490C64AF74522 (AsyncOperation_tD2789250E4B098DEDA92B366A577E500A92D2D3C* __this, bool ___0_value, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR float AsyncOperation_get_progress_mF3B2837C1A5DDF3C2F7A3BA1E449DD4C71C632EE (AsyncOperation_tD2789250E4B098DEDA92B366A577E500A92D2D3C* __this, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void WaitForSecondsRealtime__ctor_mBFC1E4F0E042D5EC6E7EEB211A2FE5193A8F6D6F (WaitForSecondsRealtime_tA8CE0AAB4B0C872B843E7973637037D17682BA01* __this, float ___0_time, const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR float Mathf_Max_mF5379E63D2BBAC76D090748695D833934F8AD051_inline (float ___0_a, float ___1_b, const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 Vector3_op_Multiply_m87BA7C578F96C8E49BB07088DAAC4649F83B0353_inline (Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 ___0_a, float ___1_d, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void TapFX_SetAlpha_m954F041CED3FB17008140E77CA3B1E9F0850E033 (TapFX_t123805582160BE88FC13C2756F1EB7AD79D02673* __this, float ___0_a, const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 Vector3_get_forward_mAA55A7034304DF8B2152EAD49AE779FC4CA2EB4A_inline (const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Transform_Rotate_m2A308205498AFEEA3DF784B1C86E4F7C126CA2EE (Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* __this, Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 ___0_eulers, const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 PointerEventData_get_position_m5BE71C28EB72EFB8435749E4E6E839213AEF458C_inline (PointerEventData_t9670F3C7D823CCB738A1604C72A1EB90292396FB* __this, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void GlobalTapFx_SpawnAt_mCF0823825D8A7600D61FD8E6E53C2C07DE714863 (GlobalTapFx_tB57F3378472579BAAA054D582DB27B3CB5011392* __this, Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 ___0_screenPos, const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Pointer_t800EF2832B62E889AC9C182E3B18098AF220E32A* Pointer_get_current_m207443803344C305DEAAEBA56C445980D6C22CB3_inline (const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR ButtonControl_t85949109B98AAF5B7ADC0285F0EC98A61EC88ECF* Pointer_get_press_mAA52CB31F8DC8DB039435D78EB327F79ACD937AD_inline (Pointer_t800EF2832B62E889AC9C182E3B18098AF220E32A* __this, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool ButtonControl_get_wasPressedThisFrame_m6ED1DB185035A406B0659A055C3096A5058DBD5B (ButtonControl_t85949109B98AAF5B7ADC0285F0EC98A61EC88ECF* __this, const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Vector2Control_t8D1B4021A1D82671AF916D3C0A476AA94E46A432* Pointer_get_position_m4286004169788483EEDA6AF833CEFDB04FEDF3D8_inline (Pointer_t800EF2832B62E889AC9C182E3B18098AF220E32A* __this, const RuntimeMethod* method) ;
+inline Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 InputControl_1_ReadValue_m362E05F00FE8CF8FC52F0D673291907EC7FA6541 (InputControl_1_tC164085710F2FAA9161295C9B7FE273AF893CF66* __this, const RuntimeMethod* method)
+{
+	return ((  Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 (*) (InputControl_1_tC164085710F2FAA9161295C9B7FE273AF893CF66*, const RuntimeMethod*))InputControl_1_ReadValue_m362E05F00FE8CF8FC52F0D673291907EC7FA6541_gshared)(__this, method);
+}
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR float Time_get_unscaledTime_mAF4040B858903E1325D1C65B8BF1AC61460B2503 (const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void RuntimeHelpers_InitializeArray_m751372AA3F24FBF6DA9B9D687CBFA2DE436CAB9B (RuntimeArray* ___0_array, RuntimeFieldHandle_t6E4C45B6D2EA12FC99185805A7E77527899B25C5 ___1_fldHandle, const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR float Rect_get_x_mB267B718E0D067F2BAE31BA477647FBF964916EB_inline (Rect_tA04E0F8A1830E767F40FB27ECD8D309303571F0D* __this, const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR float Rect_get_y_mC733E8D49F3CE21B2A3D40A1B72D687F22C97F49_inline (Rect_tA04E0F8A1830E767F40FB27ECD8D309303571F0D* __this, const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR float Rect_get_width_m620D67551372073C9C32C4C4624C2A5713F7F9A9_inline (Rect_tA04E0F8A1830E767F40FB27ECD8D309303571F0D* __this, const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR float Rect_get_height_mE1AA6C6C725CCD2D317BD2157396D3CF7D47C9D8_inline (Rect_tA04E0F8A1830E767F40FB27ECD8D309303571F0D* __this, const RuntimeMethod* method) ;
+#ifdef __clang__
+#pragma clang diagnostic push
+#pragma clang diagnostic ignored "-Winvalid-offsetof"
+#pragma clang diagnostic ignored "-Wunused-variable"
+#endif
+#ifdef __clang__
+#pragma clang diagnostic pop
+#endif
+#ifdef __clang__
+#pragma clang diagnostic push
+#pragma clang diagnostic ignored "-Winvalid-offsetof"
+#pragma clang diagnostic ignored "-Wunused-variable"
+#endif
+// Method Definition Index: 87796
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Readme__ctor_m69C325C4C171DCB0312B646A9034AA91EA8C39C6 (Readme_tE17B99201D0F52BD5727638AD3F41072A65B3BBB* __this, const RuntimeMethod* method) 
+{
+	{
+		ScriptableObject__ctor_mD037FDB0B487295EA47F79A4DB1BF1846C9087FF(__this, NULL);
+		return;
+	}
+}
+#ifdef __clang__
+#pragma clang diagnostic pop
+#endif
+#ifdef __clang__
+#pragma clang diagnostic push
+#pragma clang diagnostic ignored "-Winvalid-offsetof"
+#pragma clang diagnostic ignored "-Wunused-variable"
+#endif
+// Method Definition Index: 87797
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Section__ctor_m5F732533E4DFC0167D965E5F5DB332E46055399B (Section_t50C894D0A717C2368EBAAE5477D4E8626D0B5401* __this, const RuntimeMethod* method) 
+{
+	{
+		Object__ctor_mE837C6B9FA8C6D5D109F4B2EC885D79919AC0EA2(__this, NULL);
+		return;
+	}
+}
+#ifdef __clang__
+#pragma clang diagnostic pop
+#endif
+#ifdef __clang__
+#pragma clang diagnostic push
+#pragma clang diagnostic ignored "-Winvalid-offsetof"
+#pragma clang diagnostic ignored "-Wunused-variable"
+#endif
+// Method Definition Index: 87798
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void SafeArea_Awake_m0FBA93BC89FDE7C54FBB4C01BB6682AE8C3566BC (SafeArea_t59162D0EF5A5E3B0322D4409B203FDDACC05A435* __this, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Component_GetComponent_TisRectTransform_t6C5DA5E41A89E0F488B001E45E58963480E543A5_m0640480E7E38BB88B0D1F6AD59E697C8EE6AAFA4_RuntimeMethod_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	{
+		//<source_info:C:/Users/harry/Touhou Sanctuary ios/Assets/_Project/Scripts/Systems/SafeArea.cs:8>
+		RectTransform_t6C5DA5E41A89E0F488B001E45E58963480E543A5* L_0;
+		L_0 = Component_GetComponent_TisRectTransform_t6C5DA5E41A89E0F488B001E45E58963480E543A5_m0640480E7E38BB88B0D1F6AD59E697C8EE6AAFA4(__this, Component_GetComponent_TisRectTransform_t6C5DA5E41A89E0F488B001E45E58963480E543A5_m0640480E7E38BB88B0D1F6AD59E697C8EE6AAFA4_RuntimeMethod_var);
+		__this->___rt = L_0;
+		Il2CppCodeGenWriteBarrier((void**)(&__this->___rt), (void*)L_0);
+		//<source_info:C:/Users/harry/Touhou Sanctuary ios/Assets/_Project/Scripts/Systems/SafeArea.cs:8>
+		SafeArea_Apply_mFFF401D4F7ADF4CBA641C19A0FDC168E347169AF(__this, NULL);
+		//<source_info:C:/Users/harry/Touhou Sanctuary ios/Assets/_Project/Scripts/Systems/SafeArea.cs:8>
+		return;
+	}
+}
+// Method Definition Index: 87799
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void SafeArea_OnRectTransformDimensionsChange_m6DF5E049695DD80EC3B481C193F0C5EF6E59DD55 (SafeArea_t59162D0EF5A5E3B0322D4409B203FDDACC05A435* __this, const RuntimeMethod* method) 
+{
+	{
+		//<source_info:C:/Users/harry/Touhou Sanctuary ios/Assets/_Project/Scripts/Systems/SafeArea.cs:9>
+		SafeArea_Apply_mFFF401D4F7ADF4CBA641C19A0FDC168E347169AF(__this, NULL);
+		//<source_info:C:/Users/harry/Touhou Sanctuary ios/Assets/_Project/Scripts/Systems/SafeArea.cs:9>
+		return;
+	}
+}
+// Method Definition Index: 87800
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void SafeArea_Apply_mFFF401D4F7ADF4CBA641C19A0FDC168E347169AF (SafeArea_t59162D0EF5A5E3B0322D4409B203FDDACC05A435* __this, const RuntimeMethod* method) 
+{
+	Rect_tA04E0F8A1830E767F40FB27ECD8D309303571F0D V_0;
+	memset((&V_0), 0, sizeof(V_0));
+	Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 V_1;
+	memset((&V_1), 0, sizeof(V_1));
+	Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 V_2;
+	memset((&V_2), 0, sizeof(V_2));
+	{
+		//<source_info:C:/Users/harry/Touhou Sanctuary ios/Assets/_Project/Scripts/Systems/SafeArea.cs:13>
+		Rect_tA04E0F8A1830E767F40FB27ECD8D309303571F0D L_0;
+		L_0 = Screen_get_safeArea_m2ADAD6C36CC5DB40CC2DAD300DD1DF7CA4DF2525(NULL);
+		V_0 = L_0;
+		//<source_info:C:/Users/harry/Touhou Sanctuary ios/Assets/_Project/Scripts/Systems/SafeArea.cs:14>
+		Rect_tA04E0F8A1830E767F40FB27ECD8D309303571F0D L_1 = V_0;
+		Rect_tA04E0F8A1830E767F40FB27ECD8D309303571F0D L_2 = __this->___last;
+		bool L_3;
+		L_3 = Rect_op_Equality_mF2A038255CAF5F1E86079B9EE0FC96DE54307C1F_inline(L_1, L_2, NULL);
+		if (!L_3)
+		{
+			goto IL_0015;
+		}
+	}
+	{
+		//<source_info:C:/Users/harry/Touhou Sanctuary ios/Assets/_Project/Scripts/Systems/SafeArea.cs:14>
+		return;
+	}
+
+IL_0015:
+	{
+		//<source_info:C:/Users/harry/Touhou Sanctuary ios/Assets/_Project/Scripts/Systems/SafeArea.cs:15>
+		Rect_tA04E0F8A1830E767F40FB27ECD8D309303571F0D L_4 = V_0;
+		__this->___last = L_4;
+		//<source_info:C:/Users/harry/Touhou Sanctuary ios/Assets/_Project/Scripts/Systems/SafeArea.cs:17>
+		int32_t L_5;
+		L_5 = Screen_get_width_mF608FF3252213E7EFA1F0D2F744C28110E9E5AC9(NULL);
+		int32_t L_6;
+		L_6 = Screen_get_height_m01A3102DE71EE1FBEA51D09D6B0261CF864FE8F9(NULL);
+		Vector2__ctor_m9525B79969AFFE3254B303A40997A56DEEB6F548_inline((&V_1), ((float)L_5), ((float)L_6), NULL);
+		//<source_info:C:/Users/harry/Touhou Sanctuary ios/Assets/_Project/Scripts/Systems/SafeArea.cs:18>
+		RectTransform_t6C5DA5E41A89E0F488B001E45E58963480E543A5* L_7 = __this->___rt;
+		float L_8;
+		L_8 = Rect_get_xMin_mE89C40702926D016A633399E20DB9501E251630D_inline((&V_0), NULL);
+		Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 L_9 = V_1;
+		float L_10 = L_9.___x;
+		float L_11;
+		L_11 = Rect_get_yMin_mB19848FB25DE61EDF958F7A22CFDD86DE103062F_inline((&V_0), NULL);
+		Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 L_12 = V_1;
+		float L_13 = L_12.___y;
+		Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 L_14;
+		memset((&L_14), 0, sizeof(L_14));
+		Vector2__ctor_m9525B79969AFFE3254B303A40997A56DEEB6F548_inline((&L_14), ((float)(L_8/L_10)), ((float)(L_11/L_13)), NULL);
+		NullCheck(L_7);
+		RectTransform_set_anchorMin_m931442ABE3368D6D4309F43DF1D64AB64B0F52E3(L_7, L_14, NULL);
+		//<source_info:C:/Users/harry/Touhou Sanctuary ios/Assets/_Project/Scripts/Systems/SafeArea.cs:19>
+		RectTransform_t6C5DA5E41A89E0F488B001E45E58963480E543A5* L_15 = __this->___rt;
+		float L_16;
+		L_16 = Rect_get_xMax_m2339C7D2FCDA98A9B007F815F6E2059BA6BE425F_inline((&V_0), NULL);
+		Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 L_17 = V_1;
+		float L_18 = L_17.___x;
+		float L_19;
+		L_19 = Rect_get_yMax_mBC37BEE1CD632AADD8B9EAF9FE3BA143F79CAF8E_inline((&V_0), NULL);
+		Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 L_20 = V_1;
+		float L_21 = L_20.___y;
+		Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 L_22;
+		memset((&L_22), 0, sizeof(L_22));
+		Vector2__ctor_m9525B79969AFFE3254B303A40997A56DEEB6F548_inline((&L_22), ((float)(L_16/L_18)), ((float)(L_19/L_21)), NULL);
+		NullCheck(L_15);
+		RectTransform_set_anchorMax_m52829ABEDD229ABD3DA20BCA676FA1DCA4A39B7D(L_15, L_22, NULL);
+		//<source_info:C:/Users/harry/Touhou Sanctuary ios/Assets/_Project/Scripts/Systems/SafeArea.cs:20>
+		RectTransform_t6C5DA5E41A89E0F488B001E45E58963480E543A5* L_23 = __this->___rt;
+		RectTransform_t6C5DA5E41A89E0F488B001E45E58963480E543A5* L_24 = __this->___rt;
+		Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 L_25;
+		L_25 = Vector2_get_zero_m32506C40EC2EE7D5D4410BF40D3EE683A3D5F32C_inline(NULL);
+		Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 L_26 = L_25;
+		V_2 = L_26;
+		NullCheck(L_24);
+		RectTransform_set_offsetMax_m5514D09D86516F2C0E25FA6D11A3A4274D3D002D(L_24, L_26, NULL);
+		Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 L_27 = V_2;
+		NullCheck(L_23);
+		RectTransform_set_offsetMin_m07F38B4105C7CA9CC9FBDC9ED0DB008602880AB9(L_23, L_27, NULL);
+		//<source_info:C:/Users/harry/Touhou Sanctuary ios/Assets/_Project/Scripts/Systems/SafeArea.cs:21>
+		return;
+	}
+}
+// Method Definition Index: 87801
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void SafeArea__ctor_m1AF464D252734CAEB885EB555CB6A1DC17A13682 (SafeArea_t59162D0EF5A5E3B0322D4409B203FDDACC05A435* __this, const RuntimeMethod* method) 
+{
+	{
+		MonoBehaviour__ctor_m592DB0105CA0BC97AA1C5F4AD27B12D68A3B7C1E(__this, NULL);
+		return;
+	}
+}
+#ifdef __clang__
+#pragma clang diagnostic pop
+#endif
+#ifdef __clang__
+#pragma clang diagnostic push
+#pragma clang diagnostic ignored "-Winvalid-offsetof"
+#pragma clang diagnostic ignored "-Wunused-variable"
+#endif
+// Method Definition Index: 87802
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR GlobalTapFx_tB57F3378472579BAAA054D582DB27B3CB5011392* GlobalTapFx_get_Instance_m9172AE239843DFB51ADC7FC05D421EB7D26C8C6F (const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&GlobalTapFx_tB57F3378472579BAAA054D582DB27B3CB5011392_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	{
+		//<source_info:C:/Users/harry/Touhou Sanctuary ios/Assets/_Project/Scripts/UI/GlobalTapFx.cs:5>
+		GlobalTapFx_tB57F3378472579BAAA054D582DB27B3CB5011392* L_0 = ((GlobalTapFx_tB57F3378472579BAAA054D582DB27B3CB5011392_StaticFields*)il2cpp_codegen_static_fields_for(GlobalTapFx_tB57F3378472579BAAA054D582DB27B3CB5011392_il2cpp_TypeInfo_var))->___U3CInstanceU3Ek__BackingField;
+		return L_0;
+	}
+}
+// Method Definition Index: 87803
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void GlobalTapFx_set_Instance_m21635A38868D1B243C9F316D2A8CFDB32DB164FB (GlobalTapFx_tB57F3378472579BAAA054D582DB27B3CB5011392* ___0_value, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&GlobalTapFx_tB57F3378472579BAAA054D582DB27B3CB5011392_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	{
+		//<source_info:C:/Users/harry/Touhou Sanctuary ios/Assets/_Project/Scripts/UI/GlobalTapFx.cs:5>
+		GlobalTapFx_tB57F3378472579BAAA054D582DB27B3CB5011392* L_0 = ___0_value;
+		((GlobalTapFx_tB57F3378472579BAAA054D582DB27B3CB5011392_StaticFields*)il2cpp_codegen_static_fields_for(GlobalTapFx_tB57F3378472579BAAA054D582DB27B3CB5011392_il2cpp_TypeInfo_var))->___U3CInstanceU3Ek__BackingField = L_0;
+		Il2CppCodeGenWriteBarrier((void**)(&((GlobalTapFx_tB57F3378472579BAAA054D582DB27B3CB5011392_StaticFields*)il2cpp_codegen_static_fields_for(GlobalTapFx_tB57F3378472579BAAA054D582DB27B3CB5011392_il2cpp_TypeInfo_var))->___U3CInstanceU3Ek__BackingField), (void*)L_0);
+		return;
+	}
+}
+// Method Definition Index: 87804
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void GlobalTapFx_Awake_m129B9F30EA0FFD422E4F8466AB26804064FD2DE4 (GlobalTapFx_tB57F3378472579BAAA054D582DB27B3CB5011392* __this, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Debug_t8394C7EEAECA3689C2C9B9DE9C7166D73596276F_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteralB0C5D91315516C84F36CABAEF630E695B012DE99);
+		s_Il2CppMethodInitialized = true;
+	}
+	{
+		//<source_info:C:/Users/harry/Touhou Sanctuary ios/Assets/_Project/Scripts/UI/GlobalTapFx.cs:25>
+		GlobalTapFx_tB57F3378472579BAAA054D582DB27B3CB5011392* L_0;
+		L_0 = GlobalTapFx_get_Instance_m9172AE239843DFB51ADC7FC05D421EB7D26C8C6F_inline(NULL);
+		il2cpp_codegen_runtime_class_init_inline(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
+		bool L_1;
+		L_1 = Object_op_Inequality_mD0BE578448EAA61948F25C32F8DD55AB1F778602(L_0, (Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C*)NULL, NULL);
+		if (!L_1)
+		{
+			goto IL_0026;
+		}
+	}
+	{
+		GlobalTapFx_tB57F3378472579BAAA054D582DB27B3CB5011392* L_2;
+		L_2 = GlobalTapFx_get_Instance_m9172AE239843DFB51ADC7FC05D421EB7D26C8C6F_inline(NULL);
+		il2cpp_codegen_runtime_class_init_inline(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
+		bool L_3;
+		L_3 = Object_op_Inequality_mD0BE578448EAA61948F25C32F8DD55AB1F778602(L_2, __this, NULL);
+		if (!L_3)
+		{
+			goto IL_0026;
+		}
+	}
+	{
+		//<source_info:C:/Users/harry/Touhou Sanctuary ios/Assets/_Project/Scripts/UI/GlobalTapFx.cs:27>
+		GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* L_4;
+		L_4 = Component_get_gameObject_m57AEFBB14DB39EC476F740BA000E170355DE691B(__this, NULL);
+		il2cpp_codegen_runtime_class_init_inline(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
+		Object_Destroy_mE97D0A766419A81296E8D4E5C23D01D3FE91ACBB(L_4, NULL);
+		//<source_info:C:/Users/harry/Touhou Sanctuary ios/Assets/_Project/Scripts/UI/GlobalTapFx.cs:28>
+		return;
+	}
+
+IL_0026:
+	{
+		//<source_info:C:/Users/harry/Touhou Sanctuary ios/Assets/_Project/Scripts/UI/GlobalTapFx.cs:30>
+		GlobalTapFx_set_Instance_m21635A38868D1B243C9F316D2A8CFDB32DB164FB_inline(__this, NULL);
+		//<source_info:C:/Users/harry/Touhou Sanctuary ios/Assets/_Project/Scripts/UI/GlobalTapFx.cs:36>
+		RectTransform_t6C5DA5E41A89E0F488B001E45E58963480E543A5* L_5 = __this->___fxRoot;
+		il2cpp_codegen_runtime_class_init_inline(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
+		bool L_6;
+		L_6 = Object_op_Implicit_m93896EF7D68FA113C42D3FE2BC6F661FC7EF514A(L_5, NULL);
+		if (!L_6)
+		{
+			goto IL_0053;
+		}
+	}
+	{
+		Canvas_t2DB4CEFDFF732884866C83F11ABF75F5AE8FFB26* L_7 = __this->___canvas;
+		il2cpp_codegen_runtime_class_init_inline(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
+		bool L_8;
+		L_8 = Object_op_Implicit_m93896EF7D68FA113C42D3FE2BC6F661FC7EF514A(L_7, NULL);
+		if (!L_8)
+		{
+			goto IL_0053;
+		}
+	}
+	{
+		TapFX_t123805582160BE88FC13C2756F1EB7AD79D02673* L_9 = __this->___fxPrefab;
+		il2cpp_codegen_runtime_class_init_inline(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
+		bool L_10;
+		L_10 = Object_op_Implicit_m93896EF7D68FA113C42D3FE2BC6F661FC7EF514A(L_9, NULL);
+		if (L_10)
+		{
+			goto IL_005e;
+		}
+	}
+
+IL_0053:
+	{
+		//<source_info:C:/Users/harry/Touhou Sanctuary ios/Assets/_Project/Scripts/UI/GlobalTapFx.cs:38>
+		il2cpp_codegen_runtime_class_init_inline(Debug_t8394C7EEAECA3689C2C9B9DE9C7166D73596276F_il2cpp_TypeInfo_var);
+		Debug_LogError_m94F967AB31244EACE68C3BE1DD85B69ED3334C0E(_stringLiteralB0C5D91315516C84F36CABAEF630E695B012DE99, __this, NULL);
+	}
+
+IL_005e:
+	{
+		//<source_info:C:/Users/harry/Touhou Sanctuary ios/Assets/_Project/Scripts/UI/GlobalTapFx.cs:40>
+		return;
+	}
+}
+// Method Definition Index: 87805
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void GlobalTapFx_SpawnAt_mCF0823825D8A7600D61FD8E6E53C2C07DE714863 (GlobalTapFx_tB57F3378472579BAAA054D582DB27B3CB5011392* __this, Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 ___0_screenPos, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Object_Instantiate_TisTapFX_t123805582160BE88FC13C2756F1EB7AD79D02673_mCC8E53C1FD3A0D4E12FE30E01D04F643C975771F_RuntimeMethod_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&RectTransformUtility_t65C00A84A72F17D78B81F2E7D88C2AA98AB61244_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&RectTransform_t6C5DA5E41A89E0F488B001E45E58963480E543A5_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 V_0;
+	memset((&V_0), 0, sizeof(V_0));
+	Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 G_B6_0;
+	memset((&G_B6_0), 0, sizeof(G_B6_0));
+	RectTransform_t6C5DA5E41A89E0F488B001E45E58963480E543A5* G_B6_1 = NULL;
+	Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 G_B5_0;
+	memset((&G_B5_0), 0, sizeof(G_B5_0));
+	RectTransform_t6C5DA5E41A89E0F488B001E45E58963480E543A5* G_B5_1 = NULL;
+	Camera_tA92CC927D7439999BC82DBEDC0AA45B470F9E184* G_B7_0 = NULL;
+	Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 G_B7_1;
+	memset((&G_B7_1), 0, sizeof(G_B7_1));
+	RectTransform_t6C5DA5E41A89E0F488B001E45E58963480E543A5* G_B7_2 = NULL;
+	{
+		//<source_info:C:/Users/harry/Touhou Sanctuary ios/Assets/_Project/Scripts/UI/GlobalTapFx.cs:47>
+		RectTransform_t6C5DA5E41A89E0F488B001E45E58963480E543A5* L_0 = __this->___fxRoot;
+		il2cpp_codegen_runtime_class_init_inline(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
+		bool L_1;
+		L_1 = Object_op_Implicit_m93896EF7D68FA113C42D3FE2BC6F661FC7EF514A(L_0, NULL);
+		if (!L_1)
+		{
+			goto IL_0027;
+		}
+	}
+	{
+		TapFX_t123805582160BE88FC13C2756F1EB7AD79D02673* L_2 = __this->___fxPrefab;
+		il2cpp_codegen_runtime_class_init_inline(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
+		bool L_3;
+		L_3 = Object_op_Implicit_m93896EF7D68FA113C42D3FE2BC6F661FC7EF514A(L_2, NULL);
+		if (!L_3)
+		{
+			goto IL_0027;
+		}
+	}
+	{
+		Canvas_t2DB4CEFDFF732884866C83F11ABF75F5AE8FFB26* L_4 = __this->___canvas;
+		il2cpp_codegen_runtime_class_init_inline(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
+		bool L_5;
+		L_5 = Object_op_Implicit_m93896EF7D68FA113C42D3FE2BC6F661FC7EF514A(L_4, NULL);
+		if (L_5)
+		{
+			goto IL_0028;
+		}
+	}
+
+IL_0027:
+	{
+		//<source_info:C:/Users/harry/Touhou Sanctuary ios/Assets/_Project/Scripts/UI/GlobalTapFx.cs:47>
+		return;
+	}
+
+IL_0028:
+	{
+		//<source_info:C:/Users/harry/Touhou Sanctuary ios/Assets/_Project/Scripts/UI/GlobalTapFx.cs:50>
+		//<source_info:C:/Users/harry/Touhou Sanctuary ios/Assets/_Project/Scripts/UI/GlobalTapFx.cs:51>
+		//<source_info:C:/Users/harry/Touhou Sanctuary ios/Assets/_Project/Scripts/UI/GlobalTapFx.cs:52>
+		//<source_info:C:/Users/harry/Touhou Sanctuary ios/Assets/_Project/Scripts/UI/GlobalTapFx.cs:53>
+		//<source_info:C:/Users/harry/Touhou Sanctuary ios/Assets/_Project/Scripts/UI/GlobalTapFx.cs:54>
+		//<source_info:C:/Users/harry/Touhou Sanctuary ios/Assets/_Project/Scripts/UI/GlobalTapFx.cs:55>
+		RectTransform_t6C5DA5E41A89E0F488B001E45E58963480E543A5* L_6 = __this->___fxRoot;
+		Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 L_7 = ___0_screenPos;
+		Canvas_t2DB4CEFDFF732884866C83F11ABF75F5AE8FFB26* L_8 = __this->___canvas;
+		NullCheck(L_8);
+		int32_t L_9;
+		L_9 = Canvas_get_renderMode_m1BEF259548C6CAD27E4466F31D20752D246688CC(L_8, NULL);
+		if (!L_9)
+		{
+			G_B6_0 = L_7;
+			G_B6_1 = L_6;
+			goto IL_0049;
+		}
+		G_B5_0 = L_7;
+		G_B5_1 = L_6;
+	}
+	{
+		Canvas_t2DB4CEFDFF732884866C83F11ABF75F5AE8FFB26* L_10 = __this->___canvas;
+		NullCheck(L_10);
+		Camera_tA92CC927D7439999BC82DBEDC0AA45B470F9E184* L_11;
+		L_11 = Canvas_get_worldCamera_mD2FDE13B61A5213F4E64B40008EB0A8D2D07B853(L_10, NULL);
+		G_B7_0 = L_11;
+		G_B7_1 = G_B5_0;
+		G_B7_2 = G_B5_1;
+		goto IL_004a;
+	}
+
+IL_0049:
+	{
+		G_B7_0 = ((Camera_tA92CC927D7439999BC82DBEDC0AA45B470F9E184*)(NULL));
+		G_B7_1 = G_B6_0;
+		G_B7_2 = G_B6_1;
+	}
+
+IL_004a:
+	{
+		il2cpp_codegen_runtime_class_init_inline(RectTransformUtility_t65C00A84A72F17D78B81F2E7D88C2AA98AB61244_il2cpp_TypeInfo_var);
+		bool L_12;
+		L_12 = RectTransformUtility_ScreenPointToLocalPointInRectangle_m01A75CAFB6D1019F1C65BA606635EAB10AF31195(G_B7_2, G_B7_1, G_B7_0, (&V_0), NULL);
+		//<source_info:C:/Users/harry/Touhou Sanctuary ios/Assets/_Project/Scripts/UI/GlobalTapFx.cs:58>
+		TapFX_t123805582160BE88FC13C2756F1EB7AD79D02673* L_13 = __this->___fxPrefab;
+		RectTransform_t6C5DA5E41A89E0F488B001E45E58963480E543A5* L_14 = __this->___fxRoot;
+		il2cpp_codegen_runtime_class_init_inline(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
+		TapFX_t123805582160BE88FC13C2756F1EB7AD79D02673* L_15;
+		L_15 = Object_Instantiate_TisTapFX_t123805582160BE88FC13C2756F1EB7AD79D02673_mCC8E53C1FD3A0D4E12FE30E01D04F643C975771F(L_13, L_14, Object_Instantiate_TisTapFX_t123805582160BE88FC13C2756F1EB7AD79D02673_mCC8E53C1FD3A0D4E12FE30E01D04F643C975771F_RuntimeMethod_var);
+		//<source_info:C:/Users/harry/Touhou Sanctuary ios/Assets/_Project/Scripts/UI/GlobalTapFx.cs:59>
+		TapFX_t123805582160BE88FC13C2756F1EB7AD79D02673* L_16 = L_15;
+		NullCheck(L_16);
+		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_17;
+		L_17 = Component_get_transform_m2919A1D81931E6932C7F06D4C2F0AB8DDA9A5371(L_16, NULL);
+		//<source_info:C:/Users/harry/Touhou Sanctuary ios/Assets/_Project/Scripts/UI/GlobalTapFx.cs:60>
+		Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 L_18 = V_0;
+		NullCheck(((RectTransform_t6C5DA5E41A89E0F488B001E45E58963480E543A5*)IsInstSealed((RuntimeObject*)L_17, RectTransform_t6C5DA5E41A89E0F488B001E45E58963480E543A5_il2cpp_TypeInfo_var)));
+		RectTransform_set_anchoredPosition_mF903ACE04F6959B1CD67E2B94FABC0263068F965(((RectTransform_t6C5DA5E41A89E0F488B001E45E58963480E543A5*)IsInstSealed((RuntimeObject*)L_17, RectTransform_t6C5DA5E41A89E0F488B001E45E58963480E543A5_il2cpp_TypeInfo_var)), L_18, NULL);
+		//<source_info:C:/Users/harry/Touhou Sanctuary ios/Assets/_Project/Scripts/UI/GlobalTapFx.cs:63>
+		float L_19 = __this->___life;
+		float L_20 = __this->___spin;
+		float L_21 = __this->___startScale;
+		float L_22 = __this->___endScale;
+		float L_23 = __this->___minAlpha;
+		float L_24 = __this->___maxAlpha;
+		NullCheck(L_16);
+		TapFX_Play_mD37072A7C65036310AA34B0FE831132BA592FF41(L_16, L_19, L_20, L_21, L_22, L_23, L_24, NULL);
+		//<source_info:C:/Users/harry/Touhou Sanctuary ios/Assets/_Project/Scripts/UI/GlobalTapFx.cs:64>
+		return;
+	}
+}
+// Method Definition Index: 87806
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void GlobalTapFx__ctor_m2E491C6C8EE078EF2BBD18DE8ACFB613C1DD7E33 (GlobalTapFx_tB57F3378472579BAAA054D582DB27B3CB5011392* __this, const RuntimeMethod* method) 
+{
+	{
+		//<source_info:C:/Users/harry/Touhou Sanctuary ios/Assets/_Project/Scripts/UI/GlobalTapFx.cs:15>
+		__this->___life = (0.600000024f);
+		//<source_info:C:/Users/harry/Touhou Sanctuary ios/Assets/_Project/Scripts/UI/GlobalTapFx.cs:16>
+		__this->___spin = (540.0f);
+		//<source_info:C:/Users/harry/Touhou Sanctuary ios/Assets/_Project/Scripts/UI/GlobalTapFx.cs:17>
+		__this->___startScale = (0.600000024f);
+		//<source_info:C:/Users/harry/Touhou Sanctuary ios/Assets/_Project/Scripts/UI/GlobalTapFx.cs:18>
+		__this->___endScale = (1.20000005f);
+		//<source_info:C:/Users/harry/Touhou Sanctuary ios/Assets/_Project/Scripts/UI/GlobalTapFx.cs:19>
+		__this->___minAlpha = (0.159999996f);
+		//<source_info:C:/Users/harry/Touhou Sanctuary ios/Assets/_Project/Scripts/UI/GlobalTapFx.cs:20>
+		__this->___maxAlpha = (1.0f);
+		MonoBehaviour__ctor_m592DB0105CA0BC97AA1C5F4AD27B12D68A3B7C1E(__this, NULL);
+		return;
+	}
+}
+#ifdef __clang__
+#pragma clang diagnostic pop
+#endif
+#ifdef __clang__
+#pragma clang diagnostic push
+#pragma clang diagnostic ignored "-Winvalid-offsetof"
+#pragma clang diagnostic ignored "-Wunused-variable"
+#endif
+// Method Definition Index: 87807
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void SakuraRain_Awake_mA4B155424E0F9ADE150E4BE4196BCE3C4BC55574 (SakuraRain_t86C379C655E2FF26F6787258B75218CC607D4AFD* __this, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Debug_t8394C7EEAECA3689C2C9B9DE9C7166D73596276F_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteral9DAECDCE5DEC4F40CDF9BDBCC5CF30CCDF7E4D78);
+		s_Il2CppMethodInitialized = true;
+	}
+	{
+		//<source_info:C:/Users/harry/Touhou Sanctuary ios/Assets/_Project/Scripts/UI/Ommyou.cs:77>
+		SakuraRain_EnsureVisualChild_m8129488F1AA12135E1DBCEEDAD3F330948904E51(__this, NULL);
+		//<source_info:C:/Users/harry/Touhou Sanctuary ios/Assets/_Project/Scripts/UI/Ommyou.cs:79>
+		Image_tBC1D03F63BF71132E9A5E472B8742F172A011E7E* L_0 = __this->____visualImage;
+		il2cpp_codegen_runtime_class_init_inline(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
+		bool L_1;
+		L_1 = Object_op_Equality_mB6120F782D83091EF56A198FCEBCF066DB4A9605(L_0, (Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C*)NULL, NULL);
+		if (L_1)
+		{
+			goto IL_0022;
+		}
+	}
+	{
+		RectTransform_t6C5DA5E41A89E0F488B001E45E58963480E543A5* L_2 = __this->____visualRT;
+		il2cpp_codegen_runtime_class_init_inline(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
+		bool L_3;
+		L_3 = Object_op_Equality_mB6120F782D83091EF56A198FCEBCF066DB4A9605(L_2, (Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C*)NULL, NULL);
+		if (!L_3)
+		{
+			goto IL_0035;
+		}
+	}
+
+IL_0022:
+	{
+		//<source_info:C:/Users/harry/Touhou Sanctuary ios/Assets/_Project/Scripts/UI/Ommyou.cs:81>
+		il2cpp_codegen_runtime_class_init_inline(Debug_t8394C7EEAECA3689C2C9B9DE9C7166D73596276F_il2cpp_TypeInfo_var);
+		Debug_LogError_m94F967AB31244EACE68C3BE1DD85B69ED3334C0E(_stringLiteral9DAECDCE5DEC4F40CDF9BDBCC5CF30CCDF7E4D78, __this, NULL);
+		//<source_info:C:/Users/harry/Touhou Sanctuary ios/Assets/_Project/Scripts/UI/Ommyou.cs:82>
+		Behaviour_set_enabled_mF1DCFE60EB09E0529FE9476CA804A3AA2D72B16A(__this, (bool)0, NULL);
+		//<source_info:C:/Users/harry/Touhou Sanctuary ios/Assets/_Project/Scripts/UI/Ommyou.cs:83>
+		return;
+	}
+
+IL_0035:
+	{
+		//<source_info:C:/Users/harry/Touhou Sanctuary ios/Assets/_Project/Scripts/UI/Ommyou.cs:86>
+		bool L_4 = __this->___forcePreserveAspect;
+		if (!L_4)
+		{
+			goto IL_0049;
+		}
+	}
+	{
+		//<source_info:C:/Users/harry/Touhou Sanctuary ios/Assets/_Project/Scripts/UI/Ommyou.cs:87>
+		Image_tBC1D03F63BF71132E9A5E472B8742F172A011E7E* L_5 = __this->____visualImage;
+		NullCheck(L_5);
+		Image_set_preserveAspect_mF465AFD1313C0F002B37C8B86C75F98CB72A4098(L_5, (bool)1, NULL);
+	}
+
+IL_0049:
+	{
+		//<source_info:C:/Users/harry/Touhou Sanctuary ios/Assets/_Project/Scripts/UI/Ommyou.cs:90>
+		float L_6 = __this->___minAlpha;
+		SakuraRain_SetAlpha_m8509ACCB09D72324A2BB638A33F18C1DD8FB3CC5(__this, L_6, NULL);
+		//<source_info:C:/Users/harry/Touhou Sanctuary ios/Assets/_Project/Scripts/UI/Ommyou.cs:91>
+		__this->____phase = 0;
+		//<source_info:C:/Users/harry/Touhou Sanctuary ios/Assets/_Project/Scripts/UI/Ommyou.cs:92>
+		__this->____timer = (0.0f);
+		//<source_info:C:/Users/harry/Touhou Sanctuary ios/Assets/_Project/Scripts/UI/Ommyou.cs:94>
+		RectTransform_t6C5DA5E41A89E0F488B001E45E58963480E543A5* L_7 = __this->____visualRT;
+		NullCheck(L_7);
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_8;
+		L_8 = Transform_get_localScale_m804A002A53A645CDFCD15BB0F37209162720363F(L_7, NULL);
+		__this->____visualBaseLocalScale = L_8;
+		//<source_info:C:/Users/harry/Touhou Sanctuary ios/Assets/_Project/Scripts/UI/Ommyou.cs:95>
+		return;
+	}
+}
+// Method Definition Index: 87808
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void SakuraRain_Update_mB63FFEC4BF6434BBDDB0DAD07CF95B821C4A32DA (SakuraRain_t86C379C655E2FF26F6787258B75218CC607D4AFD* __this, const RuntimeMethod* method) 
+{
+	float V_0 = 0.0f;
+	int32_t V_1 = 0;
+	{
+		//<source_info:C:/Users/harry/Touhou Sanctuary ios/Assets/_Project/Scripts/UI/Ommyou.cs:100>
+		bool L_0 = __this->___compensateNonUniformScale;
+		if (!L_0)
+		{
+			goto IL_000e;
+		}
+	}
+	{
+		//<source_info:C:/Users/harry/Touhou Sanctuary ios/Assets/_Project/Scripts/UI/Ommyou.cs:101>
+		SakuraRain_ApplyCounterScale_m5E1163D0C275AD64DC6D72520FE6D991963FC6ED(__this, NULL);
+	}
+
+IL_000e:
+	{
+		//<source_info:C:/Users/harry/Touhou Sanctuary ios/Assets/_Project/Scripts/UI/Ommyou.cs:105>
+		RectTransform_t6C5DA5E41A89E0F488B001E45E58963480E543A5* L_1 = __this->____visualRT;
+		NullCheck(L_1);
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_2;
+		L_2 = Transform_get_localEulerAngles_m358AA9AE8FA24FD1BB7842D231C8644D1C2910C6(L_1, NULL);
+		float L_3 = L_2.___z;
+		V_0 = L_3;
+		//<source_info:C:/Users/harry/Touhou Sanctuary ios/Assets/_Project/Scripts/UI/Ommyou.cs:106>
+		float L_4 = V_0;
+		float L_5 = __this->___rotationSpeed;
+		float L_6;
+		L_6 = Time_get_unscaledDeltaTime_mF057EECA857E5C0F90A3F910D26D3EE59F27C4B5(NULL);
+		V_0 = ((float)il2cpp_codegen_add(L_4, ((float)il2cpp_codegen_multiply(L_5, L_6))));
+		//<source_info:C:/Users/harry/Touhou Sanctuary ios/Assets/_Project/Scripts/UI/Ommyou.cs:107>
+		RectTransform_t6C5DA5E41A89E0F488B001E45E58963480E543A5* L_7 = __this->____visualRT;
+		float L_8 = V_0;
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_9;
+		memset((&L_9), 0, sizeof(L_9));
+		Vector3__ctor_m376936E6B999EF1ECBE57D990A386303E2283DE0_inline((&L_9), (0.0f), (0.0f), L_8, NULL);
+		NullCheck(L_7);
+		Transform_set_localEulerAngles_m0458551662A1A51FDCA4C0417282B25D391661DF(L_7, L_9, NULL);
+		//<source_info:C:/Users/harry/Touhou Sanctuary ios/Assets/_Project/Scripts/UI/Ommyou.cs:110>
+		float L_10 = __this->____timer;
+		float L_11;
+		L_11 = Time_get_unscaledDeltaTime_mF057EECA857E5C0F90A3F910D26D3EE59F27C4B5(NULL);
+		__this->____timer = ((float)il2cpp_codegen_add(L_10, L_11));
+		//<source_info:C:/Users/harry/Touhou Sanctuary ios/Assets/_Project/Scripts/UI/Ommyou.cs:112>
+		int32_t L_12 = __this->____phase;
+		V_1 = L_12;
+		int32_t L_13 = V_1;
+		switch (L_13)
+		{
+			case 0:
+			{
+				goto IL_0079;
+			}
+			case 1:
+			{
+				goto IL_0093;
+			}
+			case 2:
+			{
+				goto IL_00a9;
+			}
+			case 3:
+			{
+				goto IL_00c3;
+			}
+		}
+	}
+	{
+		return;
+	}
+
+IL_0079:
+	{
+		//<source_info:C:/Users/harry/Touhou Sanctuary ios/Assets/_Project/Scripts/UI/Ommyou.cs:115>
+		float L_14 = __this->___minAlpha;
+		float L_15 = __this->___maxAlpha;
+		float L_16 = __this->___fadeInTime;
+		SakuraRain_Fade_mCF72194A52DA3B9C267246A59B4DEC8645A9D063(__this, L_14, L_15, L_16, 1, NULL);
+		//<source_info:C:/Users/harry/Touhou Sanctuary ios/Assets/_Project/Scripts/UI/Ommyou.cs:116>
+		return;
+	}
+
+IL_0093:
+	{
+		//<source_info:C:/Users/harry/Touhou Sanctuary ios/Assets/_Project/Scripts/UI/Ommyou.cs:119>
+		float L_17 = __this->____timer;
+		float L_18 = __this->___visibleHoldTime;
+		if ((!(((float)L_17) >= ((float)L_18))))
+		{
+			goto IL_00d8;
+		}
+	}
+	{
+		//<source_info:C:/Users/harry/Touhou Sanctuary ios/Assets/_Project/Scripts/UI/Ommyou.cs:120>
+		SakuraRain_NextPhase_mA8D3B2E3A4A71FD6DC80371B76181DCD27074398(__this, 2, NULL);
+		//<source_info:C:/Users/harry/Touhou Sanctuary ios/Assets/_Project/Scripts/UI/Ommyou.cs:121>
+		return;
+	}
+
+IL_00a9:
+	{
+		//<source_info:C:/Users/harry/Touhou Sanctuary ios/Assets/_Project/Scripts/UI/Ommyou.cs:124>
+		float L_19 = __this->___maxAlpha;
+		float L_20 = __this->___minAlpha;
+		float L_21 = __this->___fadeOutTime;
+		SakuraRain_Fade_mCF72194A52DA3B9C267246A59B4DEC8645A9D063(__this, L_19, L_20, L_21, 3, NULL);
+		//<source_info:C:/Users/harry/Touhou Sanctuary ios/Assets/_Project/Scripts/UI/Ommyou.cs:125>
+		return;
+	}
+
+IL_00c3:
+	{
+		//<source_info:C:/Users/harry/Touhou Sanctuary ios/Assets/_Project/Scripts/UI/Ommyou.cs:128>
+		float L_22 = __this->____timer;
+		float L_23 = __this->___invisibleHoldTime;
+		if ((!(((float)L_22) >= ((float)L_23))))
+		{
+			goto IL_00d8;
+		}
+	}
+	{
+		//<source_info:C:/Users/harry/Touhou Sanctuary ios/Assets/_Project/Scripts/UI/Ommyou.cs:129>
+		SakuraRain_NextPhase_mA8D3B2E3A4A71FD6DC80371B76181DCD27074398(__this, 0, NULL);
+	}
+
+IL_00d8:
+	{
+		//<source_info:C:/Users/harry/Touhou Sanctuary ios/Assets/_Project/Scripts/UI/Ommyou.cs:132>
+		return;
+	}
+}
+// Method Definition Index: 87809
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void SakuraRain_EnsureVisualChild_m8129488F1AA12135E1DBCEEDAD3F330948904E51 (SakuraRain_t86C379C655E2FF26F6787258B75218CC607D4AFD* __this, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Component_GetComponent_TisImage_tBC1D03F63BF71132E9A5E472B8742F172A011E7E_mE74EE63C85A63FC34DCFC631BC229207B420BC79_RuntimeMethod_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Component_GetComponent_TisRectTransform_t6C5DA5E41A89E0F488B001E45E58963480E543A5_m0640480E7E38BB88B0D1F6AD59E697C8EE6AAFA4_RuntimeMethod_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&GameObject_GetComponent_TisImage_tBC1D03F63BF71132E9A5E472B8742F172A011E7E_mA59EA7D5F9133B2593F4AB70B099928BA955EE7D_RuntimeMethod_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&GameObject_GetComponent_TisRectTransform_t6C5DA5E41A89E0F488B001E45E58963480E543A5_m1592DCB5AA07291F73A76006F0913A64DFB8A9C4_RuntimeMethod_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&GameObject_t76FEDD663AB33C991A9C9A23129337651094216F_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Image_tBC1D03F63BF71132E9A5E472B8742F172A011E7E_0_0_0_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&RectTransform_t6C5DA5E41A89E0F488B001E45E58963480E543A5_0_0_0_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&RectTransform_t6C5DA5E41A89E0F488B001E45E58963480E543A5_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&TypeU5BU5D_t97234E1129B564EB38B8D85CAC2AD8B5B9522FFB_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteralE9C276987A94F49F88F906ABFDB3F1BE940DF8AC);
+		s_Il2CppMethodInitialized = true;
+	}
+	Image_tBC1D03F63BF71132E9A5E472B8742F172A011E7E* V_0 = NULL;
+	Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* V_1 = NULL;
+	GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* V_2 = NULL;
+	{
+		//<source_info:C:/Users/harry/Touhou Sanctuary ios/Assets/_Project/Scripts/UI/Ommyou.cs:143>
+		Image_tBC1D03F63BF71132E9A5E472B8742F172A011E7E* L_0;
+		L_0 = Component_GetComponent_TisImage_tBC1D03F63BF71132E9A5E472B8742F172A011E7E_mE74EE63C85A63FC34DCFC631BC229207B420BC79(__this, Component_GetComponent_TisImage_tBC1D03F63BF71132E9A5E472B8742F172A011E7E_mE74EE63C85A63FC34DCFC631BC229207B420BC79_RuntimeMethod_var);
+		V_0 = L_0;
+		//<source_info:C:/Users/harry/Touhou Sanctuary ios/Assets/_Project/Scripts/UI/Ommyou.cs:144>
+		RectTransform_t6C5DA5E41A89E0F488B001E45E58963480E543A5* L_1;
+		L_1 = Component_GetComponent_TisRectTransform_t6C5DA5E41A89E0F488B001E45E58963480E543A5_m0640480E7E38BB88B0D1F6AD59E697C8EE6AAFA4(__this, Component_GetComponent_TisRectTransform_t6C5DA5E41A89E0F488B001E45E58963480E543A5_m0640480E7E38BB88B0D1F6AD59E697C8EE6AAFA4_RuntimeMethod_var);
+		//<source_info:C:/Users/harry/Touhou Sanctuary ios/Assets/_Project/Scripts/UI/Ommyou.cs:147>
+		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_2;
+		L_2 = Component_get_transform_m2919A1D81931E6932C7F06D4C2F0AB8DDA9A5371(__this, NULL);
+		NullCheck(L_2);
+		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_3;
+		L_3 = Transform_Find_m3087032B0E1C5B96A2D2C27020BAEAE2DA08F932(L_2, _stringLiteralE9C276987A94F49F88F906ABFDB3F1BE940DF8AC, NULL);
+		V_1 = L_3;
+		//<source_info:C:/Users/harry/Touhou Sanctuary ios/Assets/_Project/Scripts/UI/Ommyou.cs:148>
+		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_4 = V_1;
+		il2cpp_codegen_runtime_class_init_inline(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
+		bool L_5;
+		L_5 = Object_op_Inequality_mD0BE578448EAA61948F25C32F8DD55AB1F778602(L_4, (Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C*)NULL, NULL);
+		if (!L_5)
+		{
+			goto IL_0041;
+		}
+	}
+	{
+		//<source_info:C:/Users/harry/Touhou Sanctuary ios/Assets/_Project/Scripts/UI/Ommyou.cs:150>
+		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_6 = V_1;
+		__this->____visualRT = ((RectTransform_t6C5DA5E41A89E0F488B001E45E58963480E543A5*)IsInstSealed((RuntimeObject*)L_6, RectTransform_t6C5DA5E41A89E0F488B001E45E58963480E543A5_il2cpp_TypeInfo_var));
+		Il2CppCodeGenWriteBarrier((void**)(&__this->____visualRT), (void*)((RectTransform_t6C5DA5E41A89E0F488B001E45E58963480E543A5*)IsInstSealed((RuntimeObject*)L_6, RectTransform_t6C5DA5E41A89E0F488B001E45E58963480E543A5_il2cpp_TypeInfo_var)));
+		//<source_info:C:/Users/harry/Touhou Sanctuary ios/Assets/_Project/Scripts/UI/Ommyou.cs:151>
+		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_7 = V_1;
+		NullCheck(L_7);
+		Image_tBC1D03F63BF71132E9A5E472B8742F172A011E7E* L_8;
+		L_8 = Component_GetComponent_TisImage_tBC1D03F63BF71132E9A5E472B8742F172A011E7E_mE74EE63C85A63FC34DCFC631BC229207B420BC79(L_7, Component_GetComponent_TisImage_tBC1D03F63BF71132E9A5E472B8742F172A011E7E_mE74EE63C85A63FC34DCFC631BC229207B420BC79_RuntimeMethod_var);
+		__this->____visualImage = L_8;
+		Il2CppCodeGenWriteBarrier((void**)(&__this->____visualImage), (void*)L_8);
+		//<source_info:C:/Users/harry/Touhou Sanctuary ios/Assets/_Project/Scripts/UI/Ommyou.cs:152>
+		return;
+	}
+
+IL_0041:
+	{
+		//<source_info:C:/Users/harry/Touhou Sanctuary ios/Assets/_Project/Scripts/UI/Ommyou.cs:156>
+		TypeU5BU5D_t97234E1129B564EB38B8D85CAC2AD8B5B9522FFB* L_9 = (TypeU5BU5D_t97234E1129B564EB38B8D85CAC2AD8B5B9522FFB*)(TypeU5BU5D_t97234E1129B564EB38B8D85CAC2AD8B5B9522FFB*)SZArrayNew(TypeU5BU5D_t97234E1129B564EB38B8D85CAC2AD8B5B9522FFB_il2cpp_TypeInfo_var, (uint32_t)2);
+		TypeU5BU5D_t97234E1129B564EB38B8D85CAC2AD8B5B9522FFB* L_10 = L_9;
+		RuntimeTypeHandle_t332A452B8B6179E4469B69525D0FE82A88030F7B L_11 = { reinterpret_cast<intptr_t> (RectTransform_t6C5DA5E41A89E0F488B001E45E58963480E543A5_0_0_0_var) };
+		il2cpp_codegen_runtime_class_init_inline(il2cpp_defaults.systemtype_class);
+		Type_t* L_12;
+		L_12 = Type_GetTypeFromHandle_m6062B81682F79A4D6DF2640692EE6D9987858C57(L_11, NULL);
+		NullCheck(L_10);
+		ArrayElementTypeCheck (L_10, L_12);
+		(L_10)->SetAt(static_cast<il2cpp_array_size_t>(0), (Type_t*)L_12);
+		TypeU5BU5D_t97234E1129B564EB38B8D85CAC2AD8B5B9522FFB* L_13 = L_10;
+		RuntimeTypeHandle_t332A452B8B6179E4469B69525D0FE82A88030F7B L_14 = { reinterpret_cast<intptr_t> (Image_tBC1D03F63BF71132E9A5E472B8742F172A011E7E_0_0_0_var) };
+		Type_t* L_15;
+		L_15 = Type_GetTypeFromHandle_m6062B81682F79A4D6DF2640692EE6D9987858C57(L_14, NULL);
+		NullCheck(L_13);
+		ArrayElementTypeCheck (L_13, L_15);
+		(L_13)->SetAt(static_cast<il2cpp_array_size_t>(1), (Type_t*)L_15);
+		GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* L_16 = (GameObject_t76FEDD663AB33C991A9C9A23129337651094216F*)il2cpp_codegen_object_new(GameObject_t76FEDD663AB33C991A9C9A23129337651094216F_il2cpp_TypeInfo_var);
+		GameObject__ctor_m721D643351E55308EA4F5F41B67D5446D11C61F0(L_16, _stringLiteralE9C276987A94F49F88F906ABFDB3F1BE940DF8AC, L_13, NULL);
+		V_2 = L_16;
+		//<source_info:C:/Users/harry/Touhou Sanctuary ios/Assets/_Project/Scripts/UI/Ommyou.cs:157>
+		GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* L_17 = V_2;
+		NullCheck(L_17);
+		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_18;
+		L_18 = GameObject_get_transform_m0BC10ADFA1632166AE5544BDF9038A2650C2AE56(L_17, NULL);
+		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_19;
+		L_19 = Component_get_transform_m2919A1D81931E6932C7F06D4C2F0AB8DDA9A5371(__this, NULL);
+		NullCheck(L_18);
+		Transform_SetParent_m9BDD7B7476714B2D7919B10BDC22CE75C0A0A195(L_18, L_19, (bool)0, NULL);
+		//<source_info:C:/Users/harry/Touhou Sanctuary ios/Assets/_Project/Scripts/UI/Ommyou.cs:159>
+		GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* L_20 = V_2;
+		NullCheck(L_20);
+		RectTransform_t6C5DA5E41A89E0F488B001E45E58963480E543A5* L_21;
+		L_21 = GameObject_GetComponent_TisRectTransform_t6C5DA5E41A89E0F488B001E45E58963480E543A5_m1592DCB5AA07291F73A76006F0913A64DFB8A9C4(L_20, GameObject_GetComponent_TisRectTransform_t6C5DA5E41A89E0F488B001E45E58963480E543A5_m1592DCB5AA07291F73A76006F0913A64DFB8A9C4_RuntimeMethod_var);
+		__this->____visualRT = L_21;
+		Il2CppCodeGenWriteBarrier((void**)(&__this->____visualRT), (void*)L_21);
+		//<source_info:C:/Users/harry/Touhou Sanctuary ios/Assets/_Project/Scripts/UI/Ommyou.cs:160>
+		GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* L_22 = V_2;
+		NullCheck(L_22);
+		Image_tBC1D03F63BF71132E9A5E472B8742F172A011E7E* L_23;
+		L_23 = GameObject_GetComponent_TisImage_tBC1D03F63BF71132E9A5E472B8742F172A011E7E_mA59EA7D5F9133B2593F4AB70B099928BA955EE7D(L_22, GameObject_GetComponent_TisImage_tBC1D03F63BF71132E9A5E472B8742F172A011E7E_mA59EA7D5F9133B2593F4AB70B099928BA955EE7D_RuntimeMethod_var);
+		__this->____visualImage = L_23;
+		Il2CppCodeGenWriteBarrier((void**)(&__this->____visualImage), (void*)L_23);
+		//<source_info:C:/Users/harry/Touhou Sanctuary ios/Assets/_Project/Scripts/UI/Ommyou.cs:163>
+		RectTransform_t6C5DA5E41A89E0F488B001E45E58963480E543A5* L_24 = __this->____visualRT;
+		Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 L_25;
+		L_25 = Vector2_get_zero_m32506C40EC2EE7D5D4410BF40D3EE683A3D5F32C_inline(NULL);
+		NullCheck(L_24);
+		RectTransform_set_anchorMin_m931442ABE3368D6D4309F43DF1D64AB64B0F52E3(L_24, L_25, NULL);
+		//<source_info:C:/Users/harry/Touhou Sanctuary ios/Assets/_Project/Scripts/UI/Ommyou.cs:164>
+		RectTransform_t6C5DA5E41A89E0F488B001E45E58963480E543A5* L_26 = __this->____visualRT;
+		Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 L_27;
+		L_27 = Vector2_get_one_m9097EB8DC23C26118A591AF16702796C3EF51DFB_inline(NULL);
+		NullCheck(L_26);
+		RectTransform_set_anchorMax_m52829ABEDD229ABD3DA20BCA676FA1DCA4A39B7D(L_26, L_27, NULL);
+		//<source_info:C:/Users/harry/Touhou Sanctuary ios/Assets/_Project/Scripts/UI/Ommyou.cs:165>
+		RectTransform_t6C5DA5E41A89E0F488B001E45E58963480E543A5* L_28 = __this->____visualRT;
+		Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 L_29;
+		L_29 = Vector2_get_zero_m32506C40EC2EE7D5D4410BF40D3EE683A3D5F32C_inline(NULL);
+		NullCheck(L_28);
+		RectTransform_set_anchoredPosition_mF903ACE04F6959B1CD67E2B94FABC0263068F965(L_28, L_29, NULL);
+		//<source_info:C:/Users/harry/Touhou Sanctuary ios/Assets/_Project/Scripts/UI/Ommyou.cs:166>
+		RectTransform_t6C5DA5E41A89E0F488B001E45E58963480E543A5* L_30 = __this->____visualRT;
+		Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 L_31;
+		L_31 = Vector2_get_zero_m32506C40EC2EE7D5D4410BF40D3EE683A3D5F32C_inline(NULL);
+		NullCheck(L_30);
+		RectTransform_set_sizeDelta_mC9A980EA6036E6725EF24CEDF3EE80A9B2B50EE5(L_30, L_31, NULL);
+		//<source_info:C:/Users/harry/Touhou Sanctuary ios/Assets/_Project/Scripts/UI/Ommyou.cs:167>
+		RectTransform_t6C5DA5E41A89E0F488B001E45E58963480E543A5* L_32 = __this->____visualRT;
+		Quaternion_tDA59F214EF07D7700B26E40E562F267AF7306974 L_33;
+		L_33 = Quaternion_get_identity_m7E701AE095ED10FD5EA0B50ABCFDE2EEFF2173A5_inline(NULL);
+		NullCheck(L_32);
+		Transform_set_localRotation_mAB4A011D134BA58AB780BECC0025CA65F16185FA(L_32, L_33, NULL);
+		//<source_info:C:/Users/harry/Touhou Sanctuary ios/Assets/_Project/Scripts/UI/Ommyou.cs:168>
+		RectTransform_t6C5DA5E41A89E0F488B001E45E58963480E543A5* L_34 = __this->____visualRT;
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_35;
+		L_35 = Vector3_get_one_mC9B289F1E15C42C597180C9FE6FB492495B51D02_inline(NULL);
+		NullCheck(L_34);
+		Transform_set_localScale_mBA79E811BAF6C47B80FF76414C12B47B3CD03633(L_34, L_35, NULL);
+		//<source_info:C:/Users/harry/Touhou Sanctuary ios/Assets/_Project/Scripts/UI/Ommyou.cs:171>
+		Image_tBC1D03F63BF71132E9A5E472B8742F172A011E7E* L_36 = V_0;
+		il2cpp_codegen_runtime_class_init_inline(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
+		bool L_37;
+		L_37 = Object_op_Inequality_mD0BE578448EAA61948F25C32F8DD55AB1F778602(L_36, (Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C*)NULL, NULL);
+		if (!L_37)
+		{
+			goto IL_0168;
+		}
+	}
+	{
+		//<source_info:C:/Users/harry/Touhou Sanctuary ios/Assets/_Project/Scripts/UI/Ommyou.cs:173>
+		Image_tBC1D03F63BF71132E9A5E472B8742F172A011E7E* L_38 = __this->____visualImage;
+		Image_tBC1D03F63BF71132E9A5E472B8742F172A011E7E* L_39 = V_0;
+		NullCheck(L_39);
+		Sprite_tAFF74BC83CD68037494CB0B4F28CBDF8971CAB99* L_40;
+		L_40 = Image_get_sprite_mB2AA377708722E100574F6F75BC102513BB3BCB1_inline(L_39, NULL);
+		NullCheck(L_38);
+		Image_set_sprite_mC0C248340BA27AAEE56855A3FAFA0D8CA12956DE(L_38, L_40, NULL);
+		//<source_info:C:/Users/harry/Touhou Sanctuary ios/Assets/_Project/Scripts/UI/Ommyou.cs:174>
+		Image_tBC1D03F63BF71132E9A5E472B8742F172A011E7E* L_41 = __this->____visualImage;
+		Image_tBC1D03F63BF71132E9A5E472B8742F172A011E7E* L_42 = V_0;
+		NullCheck(L_42);
+		int32_t L_43;
+		L_43 = Image_get_type_m7CE3AA14B38E1C50AC8362176AE842992DA8C639_inline(L_42, NULL);
+		NullCheck(L_41);
+		Image_set_type_mECB8D34772AA393FFBC867B03D18EA0F1A8546BF(L_41, L_43, NULL);
+		//<source_info:C:/Users/harry/Touhou Sanctuary ios/Assets/_Project/Scripts/UI/Ommyou.cs:175>
+		Image_tBC1D03F63BF71132E9A5E472B8742F172A011E7E* L_44 = __this->____visualImage;
+		Image_tBC1D03F63BF71132E9A5E472B8742F172A011E7E* L_45 = V_0;
+		NullCheck(L_45);
+		bool L_46;
+		L_46 = Image_get_preserveAspect_mCF10199F127659628F58CDC7C91E686816B34B5F_inline(L_45, NULL);
+		NullCheck(L_44);
+		Image_set_preserveAspect_mF465AFD1313C0F002B37C8B86C75F98CB72A4098(L_44, L_46, NULL);
+		//<source_info:C:/Users/harry/Touhou Sanctuary ios/Assets/_Project/Scripts/UI/Ommyou.cs:176>
+		Image_tBC1D03F63BF71132E9A5E472B8742F172A011E7E* L_47 = __this->____visualImage;
+		Image_tBC1D03F63BF71132E9A5E472B8742F172A011E7E* L_48 = V_0;
+		NullCheck(L_48);
+		Material_t18053F08F347D0DCA5E1140EC7EC4533DD8A14E3* L_49;
+		L_49 = VirtualFuncInvoker0< Material_t18053F08F347D0DCA5E1140EC7EC4533DD8A14E3* >::Invoke(32, L_48);
+		NullCheck(L_47);
+		VirtualActionInvoker1< Material_t18053F08F347D0DCA5E1140EC7EC4533DD8A14E3* >::Invoke(33, L_47, L_49);
+		//<source_info:C:/Users/harry/Touhou Sanctuary ios/Assets/_Project/Scripts/UI/Ommyou.cs:177>
+		Image_tBC1D03F63BF71132E9A5E472B8742F172A011E7E* L_50 = __this->____visualImage;
+		Image_tBC1D03F63BF71132E9A5E472B8742F172A011E7E* L_51 = V_0;
+		NullCheck(L_51);
+		Color_tD001788D726C3A7F1379BEED0260B9591F440C1F L_52;
+		L_52 = VirtualFuncInvoker0< Color_tD001788D726C3A7F1379BEED0260B9591F440C1F >::Invoke(22, L_51);
+		NullCheck(L_50);
+		VirtualActionInvoker1< Color_tD001788D726C3A7F1379BEED0260B9591F440C1F >::Invoke(23, L_50, L_52);
+		//<source_info:C:/Users/harry/Touhou Sanctuary ios/Assets/_Project/Scripts/UI/Ommyou.cs:178>
+		Image_tBC1D03F63BF71132E9A5E472B8742F172A011E7E* L_53 = __this->____visualImage;
+		NullCheck(L_53);
+		VirtualActionInvoker1< bool >::Invoke(25, L_53, (bool)0);
+		//<source_info:C:/Users/harry/Touhou Sanctuary ios/Assets/_Project/Scripts/UI/Ommyou.cs:181>
+		Image_tBC1D03F63BF71132E9A5E472B8742F172A011E7E* L_54 = V_0;
+		NullCheck(L_54);
+		Behaviour_set_enabled_mF1DCFE60EB09E0529FE9476CA804A3AA2D72B16A(L_54, (bool)0, NULL);
+		return;
+	}
+
+IL_0168:
+	{
+		//<source_info:C:/Users/harry/Touhou Sanctuary ios/Assets/_Project/Scripts/UI/Ommyou.cs:186>
+		Image_tBC1D03F63BF71132E9A5E472B8742F172A011E7E* L_55 = __this->____visualImage;
+		NullCheck(L_55);
+		VirtualActionInvoker1< bool >::Invoke(25, L_55, (bool)0);
+		//<source_info:C:/Users/harry/Touhou Sanctuary ios/Assets/_Project/Scripts/UI/Ommyou.cs:188>
+		return;
+	}
+}
+// Method Definition Index: 87810
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void SakuraRain_ApplyCounterScale_m5E1163D0C275AD64DC6D72520FE6D991963FC6ED (SakuraRain_t86C379C655E2FF26F6787258B75218CC607D4AFD* __this, const RuntimeMethod* method) 
+{
+	Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 V_0;
+	memset((&V_0), 0, sizeof(V_0));
+	float V_1 = 0.0f;
+	Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 V_2;
+	memset((&V_2), 0, sizeof(V_2));
+	{
+		//<source_info:C:/Users/harry/Touhou Sanctuary ios/Assets/_Project/Scripts/UI/Ommyou.cs:198>
+		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_0;
+		L_0 = Component_get_transform_m2919A1D81931E6932C7F06D4C2F0AB8DDA9A5371(__this, NULL);
+		NullCheck(L_0);
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_1;
+		L_1 = Transform_get_lossyScale_mFF740DA4BE1489C6882CD2F3A37B7321176E5D07(L_0, NULL);
+		V_0 = L_1;
+		//<source_info:C:/Users/harry/Touhou Sanctuary ios/Assets/_Project/Scripts/UI/Ommyou.cs:201>
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_2 = V_0;
+		float L_3 = L_2.___x;
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_4 = V_0;
+		float L_5 = L_4.___y;
+		bool L_6;
+		L_6 = Mathf_Approximately_m1DADD012A8FC82E11FB282501AE2EBBF9A77150B_inline(L_3, L_5, NULL);
+		if (L_6)
+		{
+			goto IL_0039;
+		}
+	}
+	{
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_7 = V_0;
+		float L_8 = L_7.___x;
+		if ((((float)L_8) == ((float)(0.0f))))
+		{
+			goto IL_0039;
+		}
+	}
+	{
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_9 = V_0;
+		float L_10 = L_9.___y;
+		if ((!(((float)L_10) == ((float)(0.0f)))))
+		{
+			goto IL_004b;
+		}
+	}
+
+IL_0039:
+	{
+		//<source_info:C:/Users/harry/Touhou Sanctuary ios/Assets/_Project/Scripts/UI/Ommyou.cs:203>
+		RectTransform_t6C5DA5E41A89E0F488B001E45E58963480E543A5* L_11 = __this->____visualRT;
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_12 = __this->____visualBaseLocalScale;
+		NullCheck(L_11);
+		Transform_set_localScale_mBA79E811BAF6C47B80FF76414C12B47B3CD03633(L_11, L_12, NULL);
+		//<source_info:C:/Users/harry/Touhou Sanctuary ios/Assets/_Project/Scripts/UI/Ommyou.cs:204>
+		return;
+	}
+
+IL_004b:
+	{
+		//<source_info:C:/Users/harry/Touhou Sanctuary ios/Assets/_Project/Scripts/UI/Ommyou.cs:213>
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_13 = V_0;
+		float L_14 = L_13.___y;
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_15 = V_0;
+		float L_16 = L_15.___x;
+		V_1 = ((float)(L_14/L_16));
+		//<source_info:C:/Users/harry/Touhou Sanctuary ios/Assets/_Project/Scripts/UI/Ommyou.cs:216>
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_17 = __this->____visualBaseLocalScale;
+		V_2 = L_17;
+		//<source_info:C:/Users/harry/Touhou Sanctuary ios/Assets/_Project/Scripts/UI/Ommyou.cs:217>
+		float* L_18 = (float*)(&(&V_2)->___x);
+		float* L_19 = L_18;
+		float L_20 = *((float*)L_19);
+		float L_21 = V_1;
+		*((float*)L_19) = (float)((float)il2cpp_codegen_multiply(L_20, L_21));
+		//<source_info:C:/Users/harry/Touhou Sanctuary ios/Assets/_Project/Scripts/UI/Ommyou.cs:218>
+		RectTransform_t6C5DA5E41A89E0F488B001E45E58963480E543A5* L_22 = __this->____visualRT;
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_23 = V_2;
+		NullCheck(L_22);
+		Transform_set_localScale_mBA79E811BAF6C47B80FF76414C12B47B3CD03633(L_22, L_23, NULL);
+		//<source_info:C:/Users/harry/Touhou Sanctuary ios/Assets/_Project/Scripts/UI/Ommyou.cs:219>
+		return;
+	}
+}
+// Method Definition Index: 87811
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void SakuraRain_Fade_mCF72194A52DA3B9C267246A59B4DEC8645A9D063 (SakuraRain_t86C379C655E2FF26F6787258B75218CC607D4AFD* __this, float ___0_from, float ___1_to, float ___2_duration, int32_t ___3_next, const RuntimeMethod* method) 
+{
+	float V_0 = 0.0f;
+	float V_1 = 0.0f;
+	{
+		//<source_info:C:/Users/harry/Touhou Sanctuary ios/Assets/_Project/Scripts/UI/Ommyou.cs:223>
+		float L_0 = ___2_duration;
+		if ((!(((float)L_0) <= ((float)(0.0f)))))
+		{
+			goto IL_0018;
+		}
+	}
+	{
+		//<source_info:C:/Users/harry/Touhou Sanctuary ios/Assets/_Project/Scripts/UI/Ommyou.cs:225>
+		float L_1 = ___1_to;
+		SakuraRain_SetAlpha_m8509ACCB09D72324A2BB638A33F18C1DD8FB3CC5(__this, L_1, NULL);
+		//<source_info:C:/Users/harry/Touhou Sanctuary ios/Assets/_Project/Scripts/UI/Ommyou.cs:226>
+		int32_t L_2 = ___3_next;
+		SakuraRain_NextPhase_mA8D3B2E3A4A71FD6DC80371B76181DCD27074398(__this, L_2, NULL);
+		//<source_info:C:/Users/harry/Touhou Sanctuary ios/Assets/_Project/Scripts/UI/Ommyou.cs:227>
+		return;
+	}
+
+IL_0018:
+	{
+		//<source_info:C:/Users/harry/Touhou Sanctuary ios/Assets/_Project/Scripts/UI/Ommyou.cs:230>
+		float L_3 = __this->____timer;
+		float L_4 = ___2_duration;
+		float L_5;
+		L_5 = Mathf_Clamp01_mA7E048DBDA832D399A581BE4D6DED9FA44CE0F14_inline(((float)(L_3/L_4)), NULL);
+		V_0 = L_5;
+		//<source_info:C:/Users/harry/Touhou Sanctuary ios/Assets/_Project/Scripts/UI/Ommyou.cs:231>
+		float L_6 = ___0_from;
+		float L_7 = ___1_to;
+		float L_8 = V_0;
+		float L_9;
+		L_9 = Mathf_Lerp_m47EF2FFB7647BD0A1FDC26DC03E28B19812139B5_inline(L_6, L_7, L_8, NULL);
+		V_1 = L_9;
+		//<source_info:C:/Users/harry/Touhou Sanctuary ios/Assets/_Project/Scripts/UI/Ommyou.cs:232>
+		float L_10 = V_1;
+		SakuraRain_SetAlpha_m8509ACCB09D72324A2BB638A33F18C1DD8FB3CC5(__this, L_10, NULL);
+		//<source_info:C:/Users/harry/Touhou Sanctuary ios/Assets/_Project/Scripts/UI/Ommyou.cs:234>
+		float L_11 = V_0;
+		if ((!(((float)L_11) >= ((float)(1.0f)))))
+		{
+			goto IL_0046;
+		}
+	}
+	{
+		//<source_info:C:/Users/harry/Touhou Sanctuary ios/Assets/_Project/Scripts/UI/Ommyou.cs:235>
+		int32_t L_12 = ___3_next;
+		SakuraRain_NextPhase_mA8D3B2E3A4A71FD6DC80371B76181DCD27074398(__this, L_12, NULL);
+	}
+
+IL_0046:
+	{
+		//<source_info:C:/Users/harry/Touhou Sanctuary ios/Assets/_Project/Scripts/UI/Ommyou.cs:236>
+		return;
+	}
+}
+// Method Definition Index: 87812
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void SakuraRain_NextPhase_mA8D3B2E3A4A71FD6DC80371B76181DCD27074398 (SakuraRain_t86C379C655E2FF26F6787258B75218CC607D4AFD* __this, int32_t ___0_next, const RuntimeMethod* method) 
+{
+	{
+		//<source_info:C:/Users/harry/Touhou Sanctuary ios/Assets/_Project/Scripts/UI/Ommyou.cs:240>
+		int32_t L_0 = ___0_next;
+		__this->____phase = L_0;
+		//<source_info:C:/Users/harry/Touhou Sanctuary ios/Assets/_Project/Scripts/UI/Ommyou.cs:241>
+		__this->____timer = (0.0f);
+		//<source_info:C:/Users/harry/Touhou Sanctuary ios/Assets/_Project/Scripts/UI/Ommyou.cs:242>
+		return;
+	}
+}
+// Method Definition Index: 87813
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void SakuraRain_SetAlpha_m8509ACCB09D72324A2BB638A33F18C1DD8FB3CC5 (SakuraRain_t86C379C655E2FF26F6787258B75218CC607D4AFD* __this, float ___0_a, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	Color_tD001788D726C3A7F1379BEED0260B9591F440C1F V_0;
+	memset((&V_0), 0, sizeof(V_0));
+	{
+		//<source_info:C:/Users/harry/Touhou Sanctuary ios/Assets/_Project/Scripts/UI/Ommyou.cs:246>
+		Image_tBC1D03F63BF71132E9A5E472B8742F172A011E7E* L_0 = __this->____visualImage;
+		il2cpp_codegen_runtime_class_init_inline(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
+		bool L_1;
+		L_1 = Object_op_Equality_mB6120F782D83091EF56A198FCEBCF066DB4A9605(L_0, (Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C*)NULL, NULL);
+		if (!L_1)
+		{
+			goto IL_000f;
+		}
+	}
+	{
+		//<source_info:C:/Users/harry/Touhou Sanctuary ios/Assets/_Project/Scripts/UI/Ommyou.cs:246>
+		return;
+	}
+
+IL_000f:
+	{
+		//<source_info:C:/Users/harry/Touhou Sanctuary ios/Assets/_Project/Scripts/UI/Ommyou.cs:248>
+		Image_tBC1D03F63BF71132E9A5E472B8742F172A011E7E* L_2 = __this->____visualImage;
+		NullCheck(L_2);
+		Color_tD001788D726C3A7F1379BEED0260B9591F440C1F L_3;
+		L_3 = VirtualFuncInvoker0< Color_tD001788D726C3A7F1379BEED0260B9591F440C1F >::Invoke(22, L_2);
+		V_0 = L_3;
+		//<source_info:C:/Users/harry/Touhou Sanctuary ios/Assets/_Project/Scripts/UI/Ommyou.cs:249>
+		float L_4 = ___0_a;
+		float L_5;
+		L_5 = Mathf_Clamp01_mA7E048DBDA832D399A581BE4D6DED9FA44CE0F14_inline(L_4, NULL);
+		(&V_0)->___a = L_5;
+		//<source_info:C:/Users/harry/Touhou Sanctuary ios/Assets/_Project/Scripts/UI/Ommyou.cs:250>
+		Image_tBC1D03F63BF71132E9A5E472B8742F172A011E7E* L_6 = __this->____visualImage;
+		Color_tD001788D726C3A7F1379BEED0260B9591F440C1F L_7 = V_0;
+		NullCheck(L_6);
+		VirtualActionInvoker1< Color_tD001788D726C3A7F1379BEED0260B9591F440C1F >::Invoke(23, L_6, L_7);
+		//<source_info:C:/Users/harry/Touhou Sanctuary ios/Assets/_Project/Scripts/UI/Ommyou.cs:251>
+		return;
+	}
+}
+// Method Definition Index: 87814
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void SakuraRain__ctor_mC7C84087FBFFF59749A9EA230EF8D398F3427E91 (SakuraRain_t86C379C655E2FF26F6787258B75218CC607D4AFD* __this, const RuntimeMethod* method) 
+{
+	{
+		//<source_info:C:/Users/harry/Touhou Sanctuary ios/Assets/_Project/Scripts/UI/Ommyou.cs:38>
+		__this->___rotationSpeed = (30.0f);
+		//<source_info:C:/Users/harry/Touhou Sanctuary ios/Assets/_Project/Scripts/UI/Ommyou.cs:41>
+		__this->___fadeInTime = (1.20000005f);
+		//<source_info:C:/Users/harry/Touhou Sanctuary ios/Assets/_Project/Scripts/UI/Ommyou.cs:42>
+		__this->___visibleHoldTime = (0.5f);
+		//<source_info:C:/Users/harry/Touhou Sanctuary ios/Assets/_Project/Scripts/UI/Ommyou.cs:43>
+		__this->___fadeOutTime = (1.20000005f);
+		//<source_info:C:/Users/harry/Touhou Sanctuary ios/Assets/_Project/Scripts/UI/Ommyou.cs:44>
+		__this->___invisibleHoldTime = (0.300000012f);
+		//<source_info:C:/Users/harry/Touhou Sanctuary ios/Assets/_Project/Scripts/UI/Ommyou.cs:48>
+		__this->___maxAlpha = (1.0f);
+		//<source_info:C:/Users/harry/Touhou Sanctuary ios/Assets/_Project/Scripts/UI/Ommyou.cs:52>
+		__this->___compensateNonUniformScale = (bool)1;
+		//<source_info:C:/Users/harry/Touhou Sanctuary ios/Assets/_Project/Scripts/UI/Ommyou.cs:55>
+		__this->___forcePreserveAspect = (bool)1;
+		//<source_info:C:/Users/harry/Touhou Sanctuary ios/Assets/_Project/Scripts/UI/Ommyou.cs:65>
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_0;
+		L_0 = Vector3_get_one_mC9B289F1E15C42C597180C9FE6FB492495B51D02_inline(NULL);
+		__this->____visualBaseLocalScale = L_0;
+		MonoBehaviour__ctor_m592DB0105CA0BC97AA1C5F4AD27B12D68A3B7C1E(__this, NULL);
+		return;
+	}
+}
+#ifdef __clang__
+#pragma clang diagnostic pop
+#endif
+#ifdef __clang__
+#pragma clang diagnostic push
+#pragma clang diagnostic ignored "-Winvalid-offsetof"
+#pragma clang diagnostic ignored "-Wunused-variable"
+#endif
+#ifdef __clang__
+#pragma clang diagnostic pop
+#endif
+#ifdef __clang__
+#pragma clang diagnostic push
+#pragma clang diagnostic ignored "-Winvalid-offsetof"
+#pragma clang diagnostic ignored "-Wunused-variable"
+#endif
+// Method Definition Index: 87815
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void SceneFader_Awake_m8C837018CFCD220DD6013167A8E011FF53B0013D (SceneFader_t41A0B4278C6BCDB89DEB66C032DF3623F7693E70* __this, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Component_GetComponent_TisImage_tBC1D03F63BF71132E9A5E472B8742F172A011E7E_mE74EE63C85A63FC34DCFC631BC229207B420BC79_RuntimeMethod_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	{
+		//<source_info:C:/Users/harry/Touhou Sanctuary ios/Assets/_Project/Scripts/UI/SceneFader.cs:21>
+		Image_tBC1D03F63BF71132E9A5E472B8742F172A011E7E* L_0;
+		L_0 = Component_GetComponent_TisImage_tBC1D03F63BF71132E9A5E472B8742F172A011E7E_mE74EE63C85A63FC34DCFC631BC229207B420BC79(__this, Component_GetComponent_TisImage_tBC1D03F63BF71132E9A5E472B8742F172A011E7E_mE74EE63C85A63FC34DCFC631BC229207B420BC79_RuntimeMethod_var);
+		__this->___img = L_0;
+		Il2CppCodeGenWriteBarrier((void**)(&__this->___img), (void*)L_0);
+		//<source_info:C:/Users/harry/Touhou Sanctuary ios/Assets/_Project/Scripts/UI/SceneFader.cs:21>
+		Image_tBC1D03F63BF71132E9A5E472B8742F172A011E7E* L_1 = __this->___img;
+		NullCheck(L_1);
+		VirtualActionInvoker1< bool >::Invoke(25, L_1, (bool)1);
+		//<source_info:C:/Users/harry/Touhou Sanctuary ios/Assets/_Project/Scripts/UI/SceneFader.cs:21>
+		return;
+	}
+}
+// Method Definition Index: 87816
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* SceneFader_Fade_mE05B7F1E1A6A8D88EB0798136F7DA0ADD615DC1B (SceneFader_t41A0B4278C6BCDB89DEB66C032DF3623F7693E70* __this, float ___0_from, float ___1_to, float ___2_dur, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&U3CFadeU3Ed__3_t822934C392FBDAEB17B32E932496868DF24A0645_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	{
+		U3CFadeU3Ed__3_t822934C392FBDAEB17B32E932496868DF24A0645* L_0 = (U3CFadeU3Ed__3_t822934C392FBDAEB17B32E932496868DF24A0645*)il2cpp_codegen_object_new(U3CFadeU3Ed__3_t822934C392FBDAEB17B32E932496868DF24A0645_il2cpp_TypeInfo_var);
+		U3CFadeU3Ed__3__ctor_m20561127554DFE9CE601AF8B9216CFC7AFA21629(L_0, 0, NULL);
+		U3CFadeU3Ed__3_t822934C392FBDAEB17B32E932496868DF24A0645* L_1 = L_0;
+		NullCheck(L_1);
+		L_1->___U3CU3E4__this = __this;
+		Il2CppCodeGenWriteBarrier((void**)(&L_1->___U3CU3E4__this), (void*)__this);
+		U3CFadeU3Ed__3_t822934C392FBDAEB17B32E932496868DF24A0645* L_2 = L_1;
+		float L_3 = ___0_from;
+		NullCheck(L_2);
+		L_2->___from = L_3;
+		U3CFadeU3Ed__3_t822934C392FBDAEB17B32E932496868DF24A0645* L_4 = L_2;
+		float L_5 = ___1_to;
+		NullCheck(L_4);
+		L_4->___to = L_5;
+		U3CFadeU3Ed__3_t822934C392FBDAEB17B32E932496868DF24A0645* L_6 = L_4;
+		float L_7 = ___2_dur;
+		NullCheck(L_6);
+		L_6->___dur = L_7;
+		return L_6;
+	}
+}
+// Method Definition Index: 87817
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void SceneFader__ctor_mCC6BCE1C905C8CC749B0926F01785DF175AD1E0C (SceneFader_t41A0B4278C6BCDB89DEB66C032DF3623F7693E70* __this, const RuntimeMethod* method) 
+{
+	{
+		//<source_info:C:/Users/harry/Touhou Sanctuary ios/Assets/_Project/Scripts/UI/SceneFader.cs:19>
+		AnimationCurve_tCBFFAAD05CEBB35EF8D8631BD99914BE1A6BB354* L_0;
+		L_0 = AnimationCurve_EaseInOut_m01DD06E6C8962F8F62F293C9EAE491C3D3F2CAF3((0.0f), (0.0f), (1.0f), (1.0f), NULL);
+		__this->___curve = L_0;
+		Il2CppCodeGenWriteBarrier((void**)(&__this->___curve), (void*)L_0);
+		MonoBehaviour__ctor_m592DB0105CA0BC97AA1C5F4AD27B12D68A3B7C1E(__this, NULL);
+		return;
+	}
+}
+#ifdef __clang__
+#pragma clang diagnostic pop
+#endif
+#ifdef __clang__
+#pragma clang diagnostic push
+#pragma clang diagnostic ignored "-Winvalid-offsetof"
+#pragma clang diagnostic ignored "-Wunused-variable"
+#endif
+// Method Definition Index: 87818
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CFadeU3Ed__3__ctor_m20561127554DFE9CE601AF8B9216CFC7AFA21629 (U3CFadeU3Ed__3_t822934C392FBDAEB17B32E932496868DF24A0645* __this, int32_t ___0_U3CU3E1__state, const RuntimeMethod* method) 
+{
+	{
+		Object__ctor_mE837C6B9FA8C6D5D109F4B2EC885D79919AC0EA2(__this, NULL);
+		int32_t L_0 = ___0_U3CU3E1__state;
+		__this->___U3CU3E1__state = L_0;
+		return;
+	}
+}
+// Method Definition Index: 87819
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CFadeU3Ed__3_System_IDisposable_Dispose_mDE6BFF3AE2CDEED4819BA791C3030B1C227EE4B2 (U3CFadeU3Ed__3_t822934C392FBDAEB17B32E932496868DF24A0645* __this, const RuntimeMethod* method) 
+{
+	{
+		return;
+	}
+}
+// Method Definition Index: 87820
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool U3CFadeU3Ed__3_MoveNext_mAD22C51FFF9A4396B8FB8BBBBDF0AB37E612CF67 (U3CFadeU3Ed__3_t822934C392FBDAEB17B32E932496868DF24A0645* __this, const RuntimeMethod* method) 
+{
+	int32_t V_0 = 0;
+	SceneFader_t41A0B4278C6BCDB89DEB66C032DF3623F7693E70* V_1 = NULL;
+	float V_2 = 0.0f;
+	{
+		int32_t L_0 = __this->___U3CU3E1__state;
+		V_0 = L_0;
+		SceneFader_t41A0B4278C6BCDB89DEB66C032DF3623F7693E70* L_1 = __this->___U3CU3E4__this;
+		V_1 = L_1;
+		int32_t L_2 = V_0;
+		if (!L_2)
+		{
+			goto IL_001a;
+		}
+	}
+	{
+		int32_t L_3 = V_0;
+		if ((((int32_t)L_3) == ((int32_t)1)))
+		{
+			goto IL_009f;
+		}
+	}
+	{
+		return (bool)0;
+	}
+
+IL_001a:
+	{
+		__this->___U3CU3E1__state = (-1);
+		//<source_info:C:/Users/harry/Touhou Sanctuary ios/Assets/_Project/Scripts/UI/SceneFader.cs:25>
+		__this->___U3CtU3E5__2 = (0.0f);
+		goto IL_00a6;
+	}
+
+IL_002e:
+	{
+		//<source_info:C:/Users/harry/Touhou Sanctuary ios/Assets/_Project/Scripts/UI/SceneFader.cs:27>
+		float L_4 = __this->___U3CtU3E5__2;
+		float L_5;
+		L_5 = Time_get_unscaledDeltaTime_mF057EECA857E5C0F90A3F910D26D3EE59F27C4B5(NULL);
+		__this->___U3CtU3E5__2 = ((float)il2cpp_codegen_add(L_4, L_5));
+		//<source_info:C:/Users/harry/Touhou Sanctuary ios/Assets/_Project/Scripts/UI/SceneFader.cs:28>
+		float L_6 = __this->___from;
+		float L_7 = __this->___to;
+		SceneFader_t41A0B4278C6BCDB89DEB66C032DF3623F7693E70* L_8 = V_1;
+		NullCheck(L_8);
+		AnimationCurve_tCBFFAAD05CEBB35EF8D8631BD99914BE1A6BB354* L_9 = L_8->___curve;
+		float L_10 = __this->___U3CtU3E5__2;
+		float L_11 = __this->___dur;
+		float L_12;
+		L_12 = Mathf_Clamp01_mA7E048DBDA832D399A581BE4D6DED9FA44CE0F14_inline(((float)(L_10/L_11)), NULL);
+		NullCheck(L_9);
+		float L_13;
+		L_13 = AnimationCurve_Evaluate_m50B857043DE251A186032ADBCBB4CEF817F4EE3C(L_9, L_12, NULL);
+		float L_14;
+		L_14 = Mathf_Lerp_m47EF2FFB7647BD0A1FDC26DC03E28B19812139B5_inline(L_6, L_7, L_13, NULL);
+		V_2 = L_14;
+		//<source_info:C:/Users/harry/Touhou Sanctuary ios/Assets/_Project/Scripts/UI/SceneFader.cs:29>
+		SceneFader_t41A0B4278C6BCDB89DEB66C032DF3623F7693E70* L_15 = V_1;
+		NullCheck(L_15);
+		Image_tBC1D03F63BF71132E9A5E472B8742F172A011E7E* L_16 = L_15->___img;
+		float L_17 = V_2;
+		Color_tD001788D726C3A7F1379BEED0260B9591F440C1F L_18;
+		memset((&L_18), 0, sizeof(L_18));
+		Color__ctor_m3786F0D6E510D9CFA544523A955870BD2A514C8C_inline((&L_18), (0.0f), (0.0f), (0.0f), L_17, NULL);
+		NullCheck(L_16);
+		VirtualActionInvoker1< Color_tD001788D726C3A7F1379BEED0260B9591F440C1F >::Invoke(23, L_16, L_18);
+		//<source_info:C:/Users/harry/Touhou Sanctuary ios/Assets/_Project/Scripts/UI/SceneFader.cs:30>
+		__this->___U3CU3E2__current = NULL;
+		Il2CppCodeGenWriteBarrier((void**)(&__this->___U3CU3E2__current), (void*)NULL);
+		__this->___U3CU3E1__state = 1;
+		return (bool)1;
+	}
+
+IL_009f:
+	{
+		__this->___U3CU3E1__state = (-1);
+	}
+
+IL_00a6:
+	{
+		//<source_info:C:/Users/harry/Touhou Sanctuary ios/Assets/_Project/Scripts/UI/SceneFader.cs:26>
+		float L_19 = __this->___U3CtU3E5__2;
+		float L_20 = __this->___dur;
+		if ((((float)L_19) < ((float)L_20)))
+		{
+			goto IL_002e;
+		}
+	}
+	{
+		//<source_info:C:/Users/harry/Touhou Sanctuary ios/Assets/_Project/Scripts/UI/SceneFader.cs:32>
+		SceneFader_t41A0B4278C6BCDB89DEB66C032DF3623F7693E70* L_21 = V_1;
+		NullCheck(L_21);
+		Image_tBC1D03F63BF71132E9A5E472B8742F172A011E7E* L_22 = L_21->___img;
+		float L_23 = __this->___to;
+		Color_tD001788D726C3A7F1379BEED0260B9591F440C1F L_24;
+		memset((&L_24), 0, sizeof(L_24));
+		Color__ctor_m3786F0D6E510D9CFA544523A955870BD2A514C8C_inline((&L_24), (0.0f), (0.0f), (0.0f), L_23, NULL);
+		NullCheck(L_22);
+		VirtualActionInvoker1< Color_tD001788D726C3A7F1379BEED0260B9591F440C1F >::Invoke(23, L_22, L_24);
+		//<source_info:C:/Users/harry/Touhou Sanctuary ios/Assets/_Project/Scripts/UI/SceneFader.cs:33>
+		SceneFader_t41A0B4278C6BCDB89DEB66C032DF3623F7693E70* L_25 = V_1;
+		NullCheck(L_25);
+		Image_tBC1D03F63BF71132E9A5E472B8742F172A011E7E* L_26 = L_25->___img;
+		float L_27 = __this->___to;
+		NullCheck(L_26);
+		VirtualActionInvoker1< bool >::Invoke(25, L_26, (bool)((((float)L_27) > ((float)(0.00100000005f)))? 1 : 0));
+		//<source_info:C:/Users/harry/Touhou Sanctuary ios/Assets/_Project/Scripts/UI/SceneFader.cs:34>
+		return (bool)0;
+	}
+}
+// Method Definition Index: 87821
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* U3CFadeU3Ed__3_System_Collections_Generic_IEnumeratorU3CSystem_ObjectU3E_get_Current_mF039496B233E26A4E7DFC1C95EB4CFA506201819 (U3CFadeU3Ed__3_t822934C392FBDAEB17B32E932496868DF24A0645* __this, const RuntimeMethod* method) 
+{
+	{
+		RuntimeObject* L_0 = __this->___U3CU3E2__current;
+		return L_0;
+	}
+}
+// Method Definition Index: 87822
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CFadeU3Ed__3_System_Collections_IEnumerator_Reset_m9B685866570198F6252CFFE50DC67139D82F8D95 (U3CFadeU3Ed__3_t822934C392FBDAEB17B32E932496868DF24A0645* __this, const RuntimeMethod* method) 
+{
+	{
+		NotSupportedException_t1429765983D409BD2986508963C98D214E4EBF4A* L_0 = (NotSupportedException_t1429765983D409BD2986508963C98D214E4EBF4A*)il2cpp_codegen_object_new(((RuntimeClass*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&NotSupportedException_t1429765983D409BD2986508963C98D214E4EBF4A_il2cpp_TypeInfo_var)));
+		NotSupportedException__ctor_m1398D0CDE19B36AA3DE9392879738C1EA2439CDF(L_0, NULL);
+		IL2CPP_RAISE_MANAGED_EXCEPTION(L_0, ((RuntimeMethod*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&U3CFadeU3Ed__3_System_Collections_IEnumerator_Reset_m9B685866570198F6252CFFE50DC67139D82F8D95_RuntimeMethod_var)));
+	}
+}
+// Method Definition Index: 87823
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* U3CFadeU3Ed__3_System_Collections_IEnumerator_get_Current_mE6AF9E93383DA267ACAAA11C84F57267A4C0A588 (U3CFadeU3Ed__3_t822934C392FBDAEB17B32E932496868DF24A0645* __this, const RuntimeMethod* method) 
+{
+	{
+		RuntimeObject* L_0 = __this->___U3CU3E2__current;
+		return L_0;
+	}
+}
+#ifdef __clang__
+#pragma clang diagnostic pop
+#endif
+#ifdef __clang__
+#pragma clang diagnostic push
+#pragma clang diagnostic ignored "-Winvalid-offsetof"
+#pragma clang diagnostic ignored "-Wunused-variable"
+#endif
+// Method Definition Index: 87824
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void StartFlow_Awake_m7B6F7D071239D9308501C5C5FE0521693B966281 (StartFlow_tBA90E79E8709679D2C9E43AAA76501B6E2D382A8* __this, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Component_GetComponent_TisButton_t6786514A57F7AFDEE5431112FEA0CAB24F5AE098_mFF8BA4CA5D7158D1D6249559A3289E7A6DF0A2BB_RuntimeMethod_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Component_GetComponent_TisImage_tBC1D03F63BF71132E9A5E472B8742F172A011E7E_mE74EE63C85A63FC34DCFC631BC229207B420BC79_RuntimeMethod_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Component_GetComponent_TisSceneFader_t41A0B4278C6BCDB89DEB66C032DF3623F7693E70_mC4B07762AE35F4D407A5C353400E132C8CFCEE35_RuntimeMethod_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&RectTransform_t6C5DA5E41A89E0F488B001E45E58963480E543A5_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteral0958A18190FA3B0288FB96F0799FD154A0632631);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteral507A2DF9FE4D354CB5335FDCD7A08B99B20E2438);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteral53A826C5CB1AA9FCCD2A1F87FE7808D95367F836);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteral563C809AEC3C7538484C78CC2059166A907C3BB6);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteral6A064A399C5D5C0D4BC8CC07A7311B215D79FD89);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteral7646E3A8241CC2CA0526A0F4CC3A56CD12232A4E);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteral8C6D7D9FD0C9F36B2F19C2B2CED036116618A0E4);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteralA654CCEDEE30881B709A7040E9D889E00CEA6E97);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteralAFC2C7A52A20F92146D510EB0882BC8A63F21BB7);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteralC3EE9D2BFFB8243F976A5D5EF889C43EBDF7CD94);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteralD00138D7CC29EAAFD79E94F08D74ACC43BC7303F);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteralE66D0127F406086C5A40D1A453613CB9DF255C40);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteralE7F3A56D98C3FF92F8A9A18EA627907ABD7A8DAB);
+		s_Il2CppMethodInitialized = true;
+	}
+	Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* V_0 = NULL;
+	Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* V_1 = NULL;
+	RectTransform_t6C5DA5E41A89E0F488B001E45E58963480E543A5* G_B3_0 = NULL;
+	StartFlow_tBA90E79E8709679D2C9E43AAA76501B6E2D382A8* G_B3_1 = NULL;
+	RectTransform_t6C5DA5E41A89E0F488B001E45E58963480E543A5* G_B2_0 = NULL;
+	StartFlow_tBA90E79E8709679D2C9E43AAA76501B6E2D382A8* G_B2_1 = NULL;
+	RectTransform_t6C5DA5E41A89E0F488B001E45E58963480E543A5* G_B7_0 = NULL;
+	StartFlow_tBA90E79E8709679D2C9E43AAA76501B6E2D382A8* G_B7_1 = NULL;
+	RectTransform_t6C5DA5E41A89E0F488B001E45E58963480E543A5* G_B6_0 = NULL;
+	StartFlow_tBA90E79E8709679D2C9E43AAA76501B6E2D382A8* G_B6_1 = NULL;
+	RectTransform_t6C5DA5E41A89E0F488B001E45E58963480E543A5* G_B11_0 = NULL;
+	StartFlow_tBA90E79E8709679D2C9E43AAA76501B6E2D382A8* G_B11_1 = NULL;
+	RectTransform_t6C5DA5E41A89E0F488B001E45E58963480E543A5* G_B10_0 = NULL;
+	StartFlow_tBA90E79E8709679D2C9E43AAA76501B6E2D382A8* G_B10_1 = NULL;
+	Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* G_B16_0 = NULL;
+	StartFlow_tBA90E79E8709679D2C9E43AAA76501B6E2D382A8* G_B16_1 = NULL;
+	Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* G_B15_0 = NULL;
+	StartFlow_tBA90E79E8709679D2C9E43AAA76501B6E2D382A8* G_B15_1 = NULL;
+	Image_tBC1D03F63BF71132E9A5E472B8742F172A011E7E* G_B17_0 = NULL;
+	StartFlow_tBA90E79E8709679D2C9E43AAA76501B6E2D382A8* G_B17_1 = NULL;
+	Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* G_B22_0 = NULL;
+	StartFlow_tBA90E79E8709679D2C9E43AAA76501B6E2D382A8* G_B22_1 = NULL;
+	Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* G_B21_0 = NULL;
+	StartFlow_tBA90E79E8709679D2C9E43AAA76501B6E2D382A8* G_B21_1 = NULL;
+	Image_tBC1D03F63BF71132E9A5E472B8742F172A011E7E* G_B23_0 = NULL;
+	StartFlow_tBA90E79E8709679D2C9E43AAA76501B6E2D382A8* G_B23_1 = NULL;
+	Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* G_B28_0 = NULL;
+	StartFlow_tBA90E79E8709679D2C9E43AAA76501B6E2D382A8* G_B28_1 = NULL;
+	Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* G_B27_0 = NULL;
+	StartFlow_tBA90E79E8709679D2C9E43AAA76501B6E2D382A8* G_B27_1 = NULL;
+	Button_t6786514A57F7AFDEE5431112FEA0CAB24F5AE098* G_B29_0 = NULL;
+	StartFlow_tBA90E79E8709679D2C9E43AAA76501B6E2D382A8* G_B29_1 = NULL;
+	Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* G_B34_0 = NULL;
+	StartFlow_tBA90E79E8709679D2C9E43AAA76501B6E2D382A8* G_B34_1 = NULL;
+	Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* G_B33_0 = NULL;
+	StartFlow_tBA90E79E8709679D2C9E43AAA76501B6E2D382A8* G_B33_1 = NULL;
+	Button_t6786514A57F7AFDEE5431112FEA0CAB24F5AE098* G_B35_0 = NULL;
+	StartFlow_tBA90E79E8709679D2C9E43AAA76501B6E2D382A8* G_B35_1 = NULL;
+	Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* G_B40_0 = NULL;
+	StartFlow_tBA90E79E8709679D2C9E43AAA76501B6E2D382A8* G_B40_1 = NULL;
+	Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* G_B39_0 = NULL;
+	StartFlow_tBA90E79E8709679D2C9E43AAA76501B6E2D382A8* G_B39_1 = NULL;
+	Button_t6786514A57F7AFDEE5431112FEA0CAB24F5AE098* G_B41_0 = NULL;
+	StartFlow_tBA90E79E8709679D2C9E43AAA76501B6E2D382A8* G_B41_1 = NULL;
+	Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* G_B45_0 = NULL;
+	Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* G_B44_0 = NULL;
+	{
+		//<source_info:C:/Users/harry/Touhou Sanctuary ios/Assets/_Project/Scripts/UI/StartFlow.cs:59>
+		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_0;
+		L_0 = Component_get_transform_m2919A1D81931E6932C7F06D4C2F0AB8DDA9A5371(__this, NULL);
+		V_0 = L_0;
+		//<source_info:C:/Users/harry/Touhou Sanctuary ios/Assets/_Project/Scripts/UI/StartFlow.cs:61>
+		RectTransform_t6C5DA5E41A89E0F488B001E45E58963480E543A5* L_1 = __this->___splashRoot;
+		il2cpp_codegen_runtime_class_init_inline(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
+		bool L_2;
+		L_2 = Object_op_Implicit_m93896EF7D68FA113C42D3FE2BC6F661FC7EF514A(L_1, NULL);
+		if (L_2)
+		{
+			goto IL_003e;
+		}
+	}
+	{
+		//<source_info:C:/Users/harry/Touhou Sanctuary ios/Assets/_Project/Scripts/UI/StartFlow.cs:61>
+		//<source_info:C:/Users/harry/Touhou Sanctuary ios/Assets/_Project/Scripts/UI/StartFlow.cs:62>
+		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_3 = V_0;
+		NullCheck(L_3);
+		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_4;
+		L_4 = Transform_Find_m3087032B0E1C5B96A2D2C27020BAEAE2DA08F932(L_3, _stringLiteralE66D0127F406086C5A40D1A453613CB9DF255C40, NULL);
+		RectTransform_t6C5DA5E41A89E0F488B001E45E58963480E543A5* L_5 = ((RectTransform_t6C5DA5E41A89E0F488B001E45E58963480E543A5*)IsInstSealed((RuntimeObject*)L_4, RectTransform_t6C5DA5E41A89E0F488B001E45E58963480E543A5_il2cpp_TypeInfo_var));
+		if (L_5)
+		{
+			G_B3_0 = L_5;
+			G_B3_1 = __this;
+			goto IL_0039;
+		}
+		G_B2_0 = L_5;
+		G_B2_1 = __this;
+	}
+	{
+		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_6 = V_0;
+		NullCheck(L_6);
+		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_7;
+		L_7 = Transform_Find_m3087032B0E1C5B96A2D2C27020BAEAE2DA08F932(L_6, _stringLiteral507A2DF9FE4D354CB5335FDCD7A08B99B20E2438, NULL);
+		G_B3_0 = ((RectTransform_t6C5DA5E41A89E0F488B001E45E58963480E543A5*)IsInstSealed((RuntimeObject*)L_7, RectTransform_t6C5DA5E41A89E0F488B001E45E58963480E543A5_il2cpp_TypeInfo_var));
+		G_B3_1 = G_B2_1;
+	}
+
+IL_0039:
+	{
+		NullCheck(G_B3_1);
+		G_B3_1->___splashRoot = G_B3_0;
+		Il2CppCodeGenWriteBarrier((void**)(&G_B3_1->___splashRoot), (void*)G_B3_0);
+	}
+
+IL_003e:
+	{
+		//<source_info:C:/Users/harry/Touhou Sanctuary ios/Assets/_Project/Scripts/UI/StartFlow.cs:63>
+		RectTransform_t6C5DA5E41A89E0F488B001E45E58963480E543A5* L_8 = __this->___startRoot;
+		il2cpp_codegen_runtime_class_init_inline(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
+		bool L_9;
+		L_9 = Object_op_Implicit_m93896EF7D68FA113C42D3FE2BC6F661FC7EF514A(L_8, NULL);
+		if (L_9)
+		{
+			goto IL_0075;
+		}
+	}
+	{
+		//<source_info:C:/Users/harry/Touhou Sanctuary ios/Assets/_Project/Scripts/UI/StartFlow.cs:63>
+		//<source_info:C:/Users/harry/Touhou Sanctuary ios/Assets/_Project/Scripts/UI/StartFlow.cs:64>
+		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_10 = V_0;
+		NullCheck(L_10);
+		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_11;
+		L_11 = Transform_Find_m3087032B0E1C5B96A2D2C27020BAEAE2DA08F932(L_10, _stringLiteral563C809AEC3C7538484C78CC2059166A907C3BB6, NULL);
+		RectTransform_t6C5DA5E41A89E0F488B001E45E58963480E543A5* L_12 = ((RectTransform_t6C5DA5E41A89E0F488B001E45E58963480E543A5*)IsInstSealed((RuntimeObject*)L_11, RectTransform_t6C5DA5E41A89E0F488B001E45E58963480E543A5_il2cpp_TypeInfo_var));
+		if (L_12)
+		{
+			G_B7_0 = L_12;
+			G_B7_1 = __this;
+			goto IL_0070;
+		}
+		G_B6_0 = L_12;
+		G_B6_1 = __this;
+	}
+	{
+		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_13 = V_0;
+		NullCheck(L_13);
+		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_14;
+		L_14 = Transform_Find_m3087032B0E1C5B96A2D2C27020BAEAE2DA08F932(L_13, _stringLiteralE7F3A56D98C3FF92F8A9A18EA627907ABD7A8DAB, NULL);
+		G_B7_0 = ((RectTransform_t6C5DA5E41A89E0F488B001E45E58963480E543A5*)IsInstSealed((RuntimeObject*)L_14, RectTransform_t6C5DA5E41A89E0F488B001E45E58963480E543A5_il2cpp_TypeInfo_var));
+		G_B7_1 = G_B6_1;
+	}
+
+IL_0070:
+	{
+		NullCheck(G_B7_1);
+		G_B7_1->___startRoot = G_B7_0;
+		Il2CppCodeGenWriteBarrier((void**)(&G_B7_1->___startRoot), (void*)G_B7_0);
+	}
+
+IL_0075:
+	{
+		//<source_info:C:/Users/harry/Touhou Sanctuary ios/Assets/_Project/Scripts/UI/StartFlow.cs:65>
+		RectTransform_t6C5DA5E41A89E0F488B001E45E58963480E543A5* L_15 = __this->___loadingRoot;
+		il2cpp_codegen_runtime_class_init_inline(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
+		bool L_16;
+		L_16 = Object_op_Implicit_m93896EF7D68FA113C42D3FE2BC6F661FC7EF514A(L_15, NULL);
+		if (L_16)
+		{
+			goto IL_00ac;
+		}
+	}
+	{
+		//<source_info:C:/Users/harry/Touhou Sanctuary ios/Assets/_Project/Scripts/UI/StartFlow.cs:65>
+		//<source_info:C:/Users/harry/Touhou Sanctuary ios/Assets/_Project/Scripts/UI/StartFlow.cs:66>
+		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_17 = V_0;
+		NullCheck(L_17);
+		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_18;
+		L_18 = Transform_Find_m3087032B0E1C5B96A2D2C27020BAEAE2DA08F932(L_17, _stringLiteralD00138D7CC29EAAFD79E94F08D74ACC43BC7303F, NULL);
+		RectTransform_t6C5DA5E41A89E0F488B001E45E58963480E543A5* L_19 = ((RectTransform_t6C5DA5E41A89E0F488B001E45E58963480E543A5*)IsInstSealed((RuntimeObject*)L_18, RectTransform_t6C5DA5E41A89E0F488B001E45E58963480E543A5_il2cpp_TypeInfo_var));
+		if (L_19)
+		{
+			G_B11_0 = L_19;
+			G_B11_1 = __this;
+			goto IL_00a7;
+		}
+		G_B10_0 = L_19;
+		G_B10_1 = __this;
+	}
+	{
+		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_20 = V_0;
+		NullCheck(L_20);
+		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_21;
+		L_21 = Transform_Find_m3087032B0E1C5B96A2D2C27020BAEAE2DA08F932(L_20, _stringLiteral6A064A399C5D5C0D4BC8CC07A7311B215D79FD89, NULL);
+		G_B11_0 = ((RectTransform_t6C5DA5E41A89E0F488B001E45E58963480E543A5*)IsInstSealed((RuntimeObject*)L_21, RectTransform_t6C5DA5E41A89E0F488B001E45E58963480E543A5_il2cpp_TypeInfo_var));
+		G_B11_1 = G_B10_1;
+	}
+
+IL_00a7:
+	{
+		NullCheck(G_B11_1);
+		G_B11_1->___loadingRoot = G_B11_0;
+		Il2CppCodeGenWriteBarrier((void**)(&G_B11_1->___loadingRoot), (void*)G_B11_0);
+	}
+
+IL_00ac:
+	{
+		//<source_info:C:/Users/harry/Touhou Sanctuary ios/Assets/_Project/Scripts/UI/StartFlow.cs:68>
+		Image_tBC1D03F63BF71132E9A5E472B8742F172A011E7E* L_22 = __this->___splash01;
+		il2cpp_codegen_runtime_class_init_inline(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
+		bool L_23;
+		L_23 = Object_op_Implicit_m93896EF7D68FA113C42D3FE2BC6F661FC7EF514A(L_22, NULL);
+		if (L_23)
+		{
+			goto IL_00e8;
+		}
+	}
+	{
+		RectTransform_t6C5DA5E41A89E0F488B001E45E58963480E543A5* L_24 = __this->___splashRoot;
+		il2cpp_codegen_runtime_class_init_inline(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
+		bool L_25;
+		L_25 = Object_op_Implicit_m93896EF7D68FA113C42D3FE2BC6F661FC7EF514A(L_24, NULL);
+		if (!L_25)
+		{
+			goto IL_00e8;
+		}
+	}
+	{
+		//<source_info:C:/Users/harry/Touhou Sanctuary ios/Assets/_Project/Scripts/UI/StartFlow.cs:68>
+		RectTransform_t6C5DA5E41A89E0F488B001E45E58963480E543A5* L_26 = __this->___splashRoot;
+		NullCheck(L_26);
+		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_27;
+		L_27 = Transform_Find_m3087032B0E1C5B96A2D2C27020BAEAE2DA08F932(L_26, _stringLiteral0958A18190FA3B0288FB96F0799FD154A0632631, NULL);
+		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_28 = L_27;
+		if (L_28)
+		{
+			G_B16_0 = L_28;
+			G_B16_1 = __this;
+			goto IL_00de;
+		}
+		G_B15_0 = L_28;
+		G_B15_1 = __this;
+	}
+	{
+		G_B17_0 = ((Image_tBC1D03F63BF71132E9A5E472B8742F172A011E7E*)(NULL));
+		G_B17_1 = G_B15_1;
+		goto IL_00e3;
+	}
+
+IL_00de:
+	{
+		NullCheck(G_B16_0);
+		Image_tBC1D03F63BF71132E9A5E472B8742F172A011E7E* L_29;
+		L_29 = Component_GetComponent_TisImage_tBC1D03F63BF71132E9A5E472B8742F172A011E7E_mE74EE63C85A63FC34DCFC631BC229207B420BC79(G_B16_0, Component_GetComponent_TisImage_tBC1D03F63BF71132E9A5E472B8742F172A011E7E_mE74EE63C85A63FC34DCFC631BC229207B420BC79_RuntimeMethod_var);
+		G_B17_0 = L_29;
+		G_B17_1 = G_B16_1;
+	}
+
+IL_00e3:
+	{
+		NullCheck(G_B17_1);
+		G_B17_1->___splash01 = G_B17_0;
+		Il2CppCodeGenWriteBarrier((void**)(&G_B17_1->___splash01), (void*)G_B17_0);
+	}
+
+IL_00e8:
+	{
+		//<source_info:C:/Users/harry/Touhou Sanctuary ios/Assets/_Project/Scripts/UI/StartFlow.cs:69>
+		Image_tBC1D03F63BF71132E9A5E472B8742F172A011E7E* L_30 = __this->___splash02;
+		il2cpp_codegen_runtime_class_init_inline(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
+		bool L_31;
+		L_31 = Object_op_Implicit_m93896EF7D68FA113C42D3FE2BC6F661FC7EF514A(L_30, NULL);
+		if (L_31)
+		{
+			goto IL_0124;
+		}
+	}
+	{
+		RectTransform_t6C5DA5E41A89E0F488B001E45E58963480E543A5* L_32 = __this->___splashRoot;
+		il2cpp_codegen_runtime_class_init_inline(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
+		bool L_33;
+		L_33 = Object_op_Implicit_m93896EF7D68FA113C42D3FE2BC6F661FC7EF514A(L_32, NULL);
+		if (!L_33)
+		{
+			goto IL_0124;
+		}
+	}
+	{
+		//<source_info:C:/Users/harry/Touhou Sanctuary ios/Assets/_Project/Scripts/UI/StartFlow.cs:69>
+		RectTransform_t6C5DA5E41A89E0F488B001E45E58963480E543A5* L_34 = __this->___splashRoot;
+		NullCheck(L_34);
+		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_35;
+		L_35 = Transform_Find_m3087032B0E1C5B96A2D2C27020BAEAE2DA08F932(L_34, _stringLiteralA654CCEDEE30881B709A7040E9D889E00CEA6E97, NULL);
+		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_36 = L_35;
+		if (L_36)
+		{
+			G_B22_0 = L_36;
+			G_B22_1 = __this;
+			goto IL_011a;
+		}
+		G_B21_0 = L_36;
+		G_B21_1 = __this;
+	}
+	{
+		G_B23_0 = ((Image_tBC1D03F63BF71132E9A5E472B8742F172A011E7E*)(NULL));
+		G_B23_1 = G_B21_1;
+		goto IL_011f;
+	}
+
+IL_011a:
+	{
+		NullCheck(G_B22_0);
+		Image_tBC1D03F63BF71132E9A5E472B8742F172A011E7E* L_37;
+		L_37 = Component_GetComponent_TisImage_tBC1D03F63BF71132E9A5E472B8742F172A011E7E_mE74EE63C85A63FC34DCFC631BC229207B420BC79(G_B22_0, Component_GetComponent_TisImage_tBC1D03F63BF71132E9A5E472B8742F172A011E7E_mE74EE63C85A63FC34DCFC631BC229207B420BC79_RuntimeMethod_var);
+		G_B23_0 = L_37;
+		G_B23_1 = G_B22_1;
+	}
+
+IL_011f:
+	{
+		NullCheck(G_B23_1);
+		G_B23_1->___splash02 = G_B23_0;
+		Il2CppCodeGenWriteBarrier((void**)(&G_B23_1->___splash02), (void*)G_B23_0);
+	}
+
+IL_0124:
+	{
+		//<source_info:C:/Users/harry/Touhou Sanctuary ios/Assets/_Project/Scripts/UI/StartFlow.cs:71>
+		Button_t6786514A57F7AFDEE5431112FEA0CAB24F5AE098* L_38 = __this->___btnStart;
+		il2cpp_codegen_runtime_class_init_inline(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
+		bool L_39;
+		L_39 = Object_op_Implicit_m93896EF7D68FA113C42D3FE2BC6F661FC7EF514A(L_38, NULL);
+		if (L_39)
+		{
+			goto IL_0160;
+		}
+	}
+	{
+		RectTransform_t6C5DA5E41A89E0F488B001E45E58963480E543A5* L_40 = __this->___startRoot;
+		il2cpp_codegen_runtime_class_init_inline(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
+		bool L_41;
+		L_41 = Object_op_Implicit_m93896EF7D68FA113C42D3FE2BC6F661FC7EF514A(L_40, NULL);
+		if (!L_41)
+		{
+			goto IL_0160;
+		}
+	}
+	{
+		//<source_info:C:/Users/harry/Touhou Sanctuary ios/Assets/_Project/Scripts/UI/StartFlow.cs:72>
+		RectTransform_t6C5DA5E41A89E0F488B001E45E58963480E543A5* L_42 = __this->___startRoot;
+		NullCheck(L_42);
+		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_43;
+		L_43 = Transform_Find_m3087032B0E1C5B96A2D2C27020BAEAE2DA08F932(L_42, _stringLiteral8C6D7D9FD0C9F36B2F19C2B2CED036116618A0E4, NULL);
+		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_44 = L_43;
+		if (L_44)
+		{
+			G_B28_0 = L_44;
+			G_B28_1 = __this;
+			goto IL_0156;
+		}
+		G_B27_0 = L_44;
+		G_B27_1 = __this;
+	}
+	{
+		G_B29_0 = ((Button_t6786514A57F7AFDEE5431112FEA0CAB24F5AE098*)(NULL));
+		G_B29_1 = G_B27_1;
+		goto IL_015b;
+	}
+
+IL_0156:
+	{
+		NullCheck(G_B28_0);
+		Button_t6786514A57F7AFDEE5431112FEA0CAB24F5AE098* L_45;
+		L_45 = Component_GetComponent_TisButton_t6786514A57F7AFDEE5431112FEA0CAB24F5AE098_mFF8BA4CA5D7158D1D6249559A3289E7A6DF0A2BB(G_B28_0, Component_GetComponent_TisButton_t6786514A57F7AFDEE5431112FEA0CAB24F5AE098_mFF8BA4CA5D7158D1D6249559A3289E7A6DF0A2BB_RuntimeMethod_var);
+		G_B29_0 = L_45;
+		G_B29_1 = G_B28_1;
+	}
+
+IL_015b:
+	{
+		NullCheck(G_B29_1);
+		G_B29_1->___btnStart = G_B29_0;
+		Il2CppCodeGenWriteBarrier((void**)(&G_B29_1->___btnStart), (void*)G_B29_0);
+	}
+
+IL_0160:
+	{
+		//<source_info:C:/Users/harry/Touhou Sanctuary ios/Assets/_Project/Scripts/UI/StartFlow.cs:73>
+		Button_t6786514A57F7AFDEE5431112FEA0CAB24F5AE098* L_46 = __this->___btnSettings;
+		il2cpp_codegen_runtime_class_init_inline(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
+		bool L_47;
+		L_47 = Object_op_Implicit_m93896EF7D68FA113C42D3FE2BC6F661FC7EF514A(L_46, NULL);
+		if (L_47)
+		{
+			goto IL_019c;
+		}
+	}
+	{
+		RectTransform_t6C5DA5E41A89E0F488B001E45E58963480E543A5* L_48 = __this->___startRoot;
+		il2cpp_codegen_runtime_class_init_inline(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
+		bool L_49;
+		L_49 = Object_op_Implicit_m93896EF7D68FA113C42D3FE2BC6F661FC7EF514A(L_48, NULL);
+		if (!L_49)
+		{
+			goto IL_019c;
+		}
+	}
+	{
+		//<source_info:C:/Users/harry/Touhou Sanctuary ios/Assets/_Project/Scripts/UI/StartFlow.cs:74>
+		RectTransform_t6C5DA5E41A89E0F488B001E45E58963480E543A5* L_50 = __this->___startRoot;
+		NullCheck(L_50);
+		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_51;
+		L_51 = Transform_Find_m3087032B0E1C5B96A2D2C27020BAEAE2DA08F932(L_50, _stringLiteralAFC2C7A52A20F92146D510EB0882BC8A63F21BB7, NULL);
+		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_52 = L_51;
+		if (L_52)
+		{
+			G_B34_0 = L_52;
+			G_B34_1 = __this;
+			goto IL_0192;
+		}
+		G_B33_0 = L_52;
+		G_B33_1 = __this;
+	}
+	{
+		G_B35_0 = ((Button_t6786514A57F7AFDEE5431112FEA0CAB24F5AE098*)(NULL));
+		G_B35_1 = G_B33_1;
+		goto IL_0197;
+	}
+
+IL_0192:
+	{
+		NullCheck(G_B34_0);
+		Button_t6786514A57F7AFDEE5431112FEA0CAB24F5AE098* L_53;
+		L_53 = Component_GetComponent_TisButton_t6786514A57F7AFDEE5431112FEA0CAB24F5AE098_mFF8BA4CA5D7158D1D6249559A3289E7A6DF0A2BB(G_B34_0, Component_GetComponent_TisButton_t6786514A57F7AFDEE5431112FEA0CAB24F5AE098_mFF8BA4CA5D7158D1D6249559A3289E7A6DF0A2BB_RuntimeMethod_var);
+		G_B35_0 = L_53;
+		G_B35_1 = G_B34_1;
+	}
+
+IL_0197:
+	{
+		NullCheck(G_B35_1);
+		G_B35_1->___btnSettings = G_B35_0;
+		Il2CppCodeGenWriteBarrier((void**)(&G_B35_1->___btnSettings), (void*)G_B35_0);
+	}
+
+IL_019c:
+	{
+		//<source_info:C:/Users/harry/Touhou Sanctuary ios/Assets/_Project/Scripts/UI/StartFlow.cs:75>
+		Button_t6786514A57F7AFDEE5431112FEA0CAB24F5AE098* L_54 = __this->___btnExit;
+		il2cpp_codegen_runtime_class_init_inline(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
+		bool L_55;
+		L_55 = Object_op_Implicit_m93896EF7D68FA113C42D3FE2BC6F661FC7EF514A(L_54, NULL);
+		if (L_55)
+		{
+			goto IL_01d8;
+		}
+	}
+	{
+		RectTransform_t6C5DA5E41A89E0F488B001E45E58963480E543A5* L_56 = __this->___startRoot;
+		il2cpp_codegen_runtime_class_init_inline(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
+		bool L_57;
+		L_57 = Object_op_Implicit_m93896EF7D68FA113C42D3FE2BC6F661FC7EF514A(L_56, NULL);
+		if (!L_57)
+		{
+			goto IL_01d8;
+		}
+	}
+	{
+		//<source_info:C:/Users/harry/Touhou Sanctuary ios/Assets/_Project/Scripts/UI/StartFlow.cs:76>
+		RectTransform_t6C5DA5E41A89E0F488B001E45E58963480E543A5* L_58 = __this->___startRoot;
+		NullCheck(L_58);
+		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_59;
+		L_59 = Transform_Find_m3087032B0E1C5B96A2D2C27020BAEAE2DA08F932(L_58, _stringLiteralC3EE9D2BFFB8243F976A5D5EF889C43EBDF7CD94, NULL);
+		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_60 = L_59;
+		if (L_60)
+		{
+			G_B40_0 = L_60;
+			G_B40_1 = __this;
+			goto IL_01ce;
+		}
+		G_B39_0 = L_60;
+		G_B39_1 = __this;
+	}
+	{
+		G_B41_0 = ((Button_t6786514A57F7AFDEE5431112FEA0CAB24F5AE098*)(NULL));
+		G_B41_1 = G_B39_1;
+		goto IL_01d3;
+	}
+
+IL_01ce:
+	{
+		NullCheck(G_B40_0);
+		Button_t6786514A57F7AFDEE5431112FEA0CAB24F5AE098* L_61;
+		L_61 = Component_GetComponent_TisButton_t6786514A57F7AFDEE5431112FEA0CAB24F5AE098_mFF8BA4CA5D7158D1D6249559A3289E7A6DF0A2BB(G_B40_0, Component_GetComponent_TisButton_t6786514A57F7AFDEE5431112FEA0CAB24F5AE098_mFF8BA4CA5D7158D1D6249559A3289E7A6DF0A2BB_RuntimeMethod_var);
+		G_B41_0 = L_61;
+		G_B41_1 = G_B40_1;
+	}
+
+IL_01d3:
+	{
+		NullCheck(G_B41_1);
+		G_B41_1->___btnExit = G_B41_0;
+		Il2CppCodeGenWriteBarrier((void**)(&G_B41_1->___btnExit), (void*)G_B41_0);
+	}
+
+IL_01d8:
+	{
+		//<source_info:C:/Users/harry/Touhou Sanctuary ios/Assets/_Project/Scripts/UI/StartFlow.cs:78>
+		SceneFader_t41A0B4278C6BCDB89DEB66C032DF3623F7693E70* L_62 = __this->___fader;
+		il2cpp_codegen_runtime_class_init_inline(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
+		bool L_63;
+		L_63 = Object_op_Implicit_m93896EF7D68FA113C42D3FE2BC6F661FC7EF514A(L_62, NULL);
+		if (L_63)
+		{
+			goto IL_0214;
+		}
+	}
+	{
+		//<source_info:C:/Users/harry/Touhou Sanctuary ios/Assets/_Project/Scripts/UI/StartFlow.cs:80>
+		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_64 = V_0;
+		NullCheck(L_64);
+		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_65;
+		L_65 = Transform_Find_m3087032B0E1C5B96A2D2C27020BAEAE2DA08F932(L_64, _stringLiteral7646E3A8241CC2CA0526A0F4CC3A56CD12232A4E, NULL);
+		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_66 = L_65;
+		if (L_66)
+		{
+			G_B45_0 = L_66;
+			goto IL_01ff;
+		}
+		G_B44_0 = L_66;
+	}
+	{
+		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_67 = V_0;
+		NullCheck(L_67);
+		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_68;
+		L_68 = Transform_Find_m3087032B0E1C5B96A2D2C27020BAEAE2DA08F932(L_67, _stringLiteral53A826C5CB1AA9FCCD2A1F87FE7808D95367F836, NULL);
+		G_B45_0 = L_68;
+	}
+
+IL_01ff:
+	{
+		V_1 = G_B45_0;
+		//<source_info:C:/Users/harry/Touhou Sanctuary ios/Assets/_Project/Scripts/UI/StartFlow.cs:81>
+		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_69 = V_1;
+		il2cpp_codegen_runtime_class_init_inline(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
+		bool L_70;
+		L_70 = Object_op_Implicit_m93896EF7D68FA113C42D3FE2BC6F661FC7EF514A(L_69, NULL);
+		if (!L_70)
+		{
+			goto IL_0214;
+		}
+	}
+	{
+		//<source_info:C:/Users/harry/Touhou Sanctuary ios/Assets/_Project/Scripts/UI/StartFlow.cs:81>
+		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_71 = V_1;
+		NullCheck(L_71);
+		SceneFader_t41A0B4278C6BCDB89DEB66C032DF3623F7693E70* L_72;
+		L_72 = Component_GetComponent_TisSceneFader_t41A0B4278C6BCDB89DEB66C032DF3623F7693E70_mC4B07762AE35F4D407A5C353400E132C8CFCEE35(L_71, Component_GetComponent_TisSceneFader_t41A0B4278C6BCDB89DEB66C032DF3623F7693E70_mC4B07762AE35F4D407A5C353400E132C8CFCEE35_RuntimeMethod_var);
+		__this->___fader = L_72;
+		Il2CppCodeGenWriteBarrier((void**)(&__this->___fader), (void*)L_72);
+	}
+
+IL_0214:
+	{
+		//<source_info:C:/Users/harry/Touhou Sanctuary ios/Assets/_Project/Scripts/UI/StartFlow.cs:83>
+		return;
+	}
+}
+// Method Definition Index: 87825
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void StartFlow_Start_mF84053DCEE6010AD8DA00EC335AD79893A478E38 (StartFlow_tBA90E79E8709679D2C9E43AAA76501B6E2D382A8* __this, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Component_GetComponent_TisImage_tBC1D03F63BF71132E9A5E472B8742F172A011E7E_mE74EE63C85A63FC34DCFC631BC229207B420BC79_RuntimeMethod_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&StartFlow_OnClickStart_mF0DB4B57131DE09F518A116F709F4F0AE56CF7D3_RuntimeMethod_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&U3CU3Ec_U3CStartU3Eb__19_0_m3C52B610024BEB3DDC245D8B9317A3070D16BA2D_RuntimeMethod_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&U3CU3Ec_t28280F07374B152ED6C8F4473910E70F493FD9B6_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&UnityAction_t11A1F3B953B365C072A5DCC32677EE1796A962A7_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	Image_tBC1D03F63BF71132E9A5E472B8742F172A011E7E* V_0 = NULL;
+	UnityAction_t11A1F3B953B365C072A5DCC32677EE1796A962A7* G_B16_0 = NULL;
+	ButtonClickedEvent_t8EA72E90B3BD1392FB3B3EF167D5121C23569E4C* G_B16_1 = NULL;
+	UnityAction_t11A1F3B953B365C072A5DCC32677EE1796A962A7* G_B15_0 = NULL;
+	ButtonClickedEvent_t8EA72E90B3BD1392FB3B3EF167D5121C23569E4C* G_B15_1 = NULL;
+	{
+		//<source_info:C:/Users/harry/Touhou Sanctuary ios/Assets/_Project/Scripts/UI/StartFlow.cs:88>
+		RectTransform_t6C5DA5E41A89E0F488B001E45E58963480E543A5* L_0 = __this->___splashRoot;
+		il2cpp_codegen_runtime_class_init_inline(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
+		bool L_1;
+		L_1 = Object_op_Implicit_m93896EF7D68FA113C42D3FE2BC6F661FC7EF514A(L_0, NULL);
+		if (!L_1)
+		{
+			goto IL_001e;
+		}
+	}
+	{
+		//<source_info:C:/Users/harry/Touhou Sanctuary ios/Assets/_Project/Scripts/UI/StartFlow.cs:88>
+		RectTransform_t6C5DA5E41A89E0F488B001E45E58963480E543A5* L_2 = __this->___splashRoot;
+		NullCheck(L_2);
+		GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* L_3;
+		L_3 = Component_get_gameObject_m57AEFBB14DB39EC476F740BA000E170355DE691B(L_2, NULL);
+		NullCheck(L_3);
+		GameObject_SetActive_m638E92E1E75E519E5B24CF150B08CA8E0CDFAB92(L_3, (bool)1, NULL);
+	}
+
+IL_001e:
+	{
+		//<source_info:C:/Users/harry/Touhou Sanctuary ios/Assets/_Project/Scripts/UI/StartFlow.cs:89>
+		RectTransform_t6C5DA5E41A89E0F488B001E45E58963480E543A5* L_4 = __this->___startRoot;
+		il2cpp_codegen_runtime_class_init_inline(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
+		bool L_5;
+		L_5 = Object_op_Implicit_m93896EF7D68FA113C42D3FE2BC6F661FC7EF514A(L_4, NULL);
+		if (!L_5)
+		{
+			goto IL_003c;
+		}
+	}
+	{
+		//<source_info:C:/Users/harry/Touhou Sanctuary ios/Assets/_Project/Scripts/UI/StartFlow.cs:89>
+		RectTransform_t6C5DA5E41A89E0F488B001E45E58963480E543A5* L_6 = __this->___startRoot;
+		NullCheck(L_6);
+		GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* L_7;
+		L_7 = Component_get_gameObject_m57AEFBB14DB39EC476F740BA000E170355DE691B(L_6, NULL);
+		NullCheck(L_7);
+		GameObject_SetActive_m638E92E1E75E519E5B24CF150B08CA8E0CDFAB92(L_7, (bool)0, NULL);
+	}
+
+IL_003c:
+	{
+		//<source_info:C:/Users/harry/Touhou Sanctuary ios/Assets/_Project/Scripts/UI/StartFlow.cs:90>
+		RectTransform_t6C5DA5E41A89E0F488B001E45E58963480E543A5* L_8 = __this->___loadingRoot;
+		il2cpp_codegen_runtime_class_init_inline(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
+		bool L_9;
+		L_9 = Object_op_Implicit_m93896EF7D68FA113C42D3FE2BC6F661FC7EF514A(L_8, NULL);
+		if (!L_9)
+		{
+			goto IL_005a;
+		}
+	}
+	{
+		//<source_info:C:/Users/harry/Touhou Sanctuary ios/Assets/_Project/Scripts/UI/StartFlow.cs:90>
+		RectTransform_t6C5DA5E41A89E0F488B001E45E58963480E543A5* L_10 = __this->___loadingRoot;
+		NullCheck(L_10);
+		GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* L_11;
+		L_11 = Component_get_gameObject_m57AEFBB14DB39EC476F740BA000E170355DE691B(L_10, NULL);
+		NullCheck(L_11);
+		GameObject_SetActive_m638E92E1E75E519E5B24CF150B08CA8E0CDFAB92(L_11, (bool)0, NULL);
+	}
+
+IL_005a:
+	{
+		//<source_info:C:/Users/harry/Touhou Sanctuary ios/Assets/_Project/Scripts/UI/StartFlow.cs:92>
+		SceneFader_t41A0B4278C6BCDB89DEB66C032DF3623F7693E70* L_12 = __this->___fader;
+		il2cpp_codegen_runtime_class_init_inline(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
+		bool L_13;
+		L_13 = Object_op_Implicit_m93896EF7D68FA113C42D3FE2BC6F661FC7EF514A(L_12, NULL);
+		if (!L_13)
+		{
+			goto IL_009b;
+		}
+	}
+	{
+		//<source_info:C:/Users/harry/Touhou Sanctuary ios/Assets/_Project/Scripts/UI/StartFlow.cs:94>
+		SceneFader_t41A0B4278C6BCDB89DEB66C032DF3623F7693E70* L_14 = __this->___fader;
+		NullCheck(L_14);
+		Image_tBC1D03F63BF71132E9A5E472B8742F172A011E7E* L_15;
+		L_15 = Component_GetComponent_TisImage_tBC1D03F63BF71132E9A5E472B8742F172A011E7E_mE74EE63C85A63FC34DCFC631BC229207B420BC79(L_14, Component_GetComponent_TisImage_tBC1D03F63BF71132E9A5E472B8742F172A011E7E_mE74EE63C85A63FC34DCFC631BC229207B420BC79_RuntimeMethod_var);
+		V_0 = L_15;
+		//<source_info:C:/Users/harry/Touhou Sanctuary ios/Assets/_Project/Scripts/UI/StartFlow.cs:95>
+		Image_tBC1D03F63BF71132E9A5E472B8742F172A011E7E* L_16 = V_0;
+		il2cpp_codegen_runtime_class_init_inline(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
+		bool L_17;
+		L_17 = Object_op_Inequality_mD0BE578448EAA61948F25C32F8DD55AB1F778602(L_16, (Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C*)NULL, NULL);
+		if (!L_17)
+		{
+			goto IL_009b;
+		}
+	}
+	{
+		//<source_info:C:/Users/harry/Touhou Sanctuary ios/Assets/_Project/Scripts/UI/StartFlow.cs:95>
+		Image_tBC1D03F63BF71132E9A5E472B8742F172A011E7E* L_18 = V_0;
+		Color_tD001788D726C3A7F1379BEED0260B9591F440C1F L_19;
+		memset((&L_19), 0, sizeof(L_19));
+		Color__ctor_m3786F0D6E510D9CFA544523A955870BD2A514C8C_inline((&L_19), (0.0f), (0.0f), (0.0f), (1.0f), NULL);
+		NullCheck(L_18);
+		VirtualActionInvoker1< Color_tD001788D726C3A7F1379BEED0260B9591F440C1F >::Invoke(23, L_18, L_19);
+	}
+
+IL_009b:
+	{
+		//<source_info:C:/Users/harry/Touhou Sanctuary ios/Assets/_Project/Scripts/UI/StartFlow.cs:99>
+		Button_t6786514A57F7AFDEE5431112FEA0CAB24F5AE098* L_20 = __this->___btnExit;
+		il2cpp_codegen_runtime_class_init_inline(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
+		bool L_21;
+		L_21 = Object_op_Implicit_m93896EF7D68FA113C42D3FE2BC6F661FC7EF514A(L_20, NULL);
+		if (!L_21)
+		{
+			goto IL_00b9;
+		}
+	}
+	{
+		//<source_info:C:/Users/harry/Touhou Sanctuary ios/Assets/_Project/Scripts/UI/StartFlow.cs:99>
+		Button_t6786514A57F7AFDEE5431112FEA0CAB24F5AE098* L_22 = __this->___btnExit;
+		NullCheck(L_22);
+		GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* L_23;
+		L_23 = Component_get_gameObject_m57AEFBB14DB39EC476F740BA000E170355DE691B(L_22, NULL);
+		NullCheck(L_23);
+		GameObject_SetActive_m638E92E1E75E519E5B24CF150B08CA8E0CDFAB92(L_23, (bool)0, NULL);
+	}
+
+IL_00b9:
+	{
+		//<source_info:C:/Users/harry/Touhou Sanctuary ios/Assets/_Project/Scripts/UI/StartFlow.cs:104>
+		Button_t6786514A57F7AFDEE5431112FEA0CAB24F5AE098* L_24 = __this->___btnStart;
+		il2cpp_codegen_runtime_class_init_inline(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
+		bool L_25;
+		L_25 = Object_op_Implicit_m93896EF7D68FA113C42D3FE2BC6F661FC7EF514A(L_24, NULL);
+		if (!L_25)
+		{
+			goto IL_00e2;
+		}
+	}
+	{
+		//<source_info:C:/Users/harry/Touhou Sanctuary ios/Assets/_Project/Scripts/UI/StartFlow.cs:104>
+		Button_t6786514A57F7AFDEE5431112FEA0CAB24F5AE098* L_26 = __this->___btnStart;
+		NullCheck(L_26);
+		ButtonClickedEvent_t8EA72E90B3BD1392FB3B3EF167D5121C23569E4C* L_27;
+		L_27 = Button_get_onClick_m701712A7F7F000CC80D517C4510697E15722C35C_inline(L_26, NULL);
+		UnityAction_t11A1F3B953B365C072A5DCC32677EE1796A962A7* L_28 = (UnityAction_t11A1F3B953B365C072A5DCC32677EE1796A962A7*)il2cpp_codegen_object_new(UnityAction_t11A1F3B953B365C072A5DCC32677EE1796A962A7_il2cpp_TypeInfo_var);
+		UnityAction__ctor_mC53E20D6B66E0D5688CD81B88DBB34F5A58B7131(L_28, __this, (intptr_t)((void*)StartFlow_OnClickStart_mF0DB4B57131DE09F518A116F709F4F0AE56CF7D3_RuntimeMethod_var), NULL);
+		NullCheck(L_27);
+		UnityEvent_AddListener_m8AA4287C16628486B41DA41CA5E7A856A706D302(L_27, L_28, NULL);
+	}
+
+IL_00e2:
+	{
+		//<source_info:C:/Users/harry/Touhou Sanctuary ios/Assets/_Project/Scripts/UI/StartFlow.cs:105>
+		Button_t6786514A57F7AFDEE5431112FEA0CAB24F5AE098* L_29 = __this->___btnSettings;
+		il2cpp_codegen_runtime_class_init_inline(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
+		bool L_30;
+		L_30 = Object_op_Implicit_m93896EF7D68FA113C42D3FE2BC6F661FC7EF514A(L_29, NULL);
+		if (!L_30)
+		{
+			goto IL_011e;
+		}
+	}
+	{
+		//<source_info:C:/Users/harry/Touhou Sanctuary ios/Assets/_Project/Scripts/UI/StartFlow.cs:105>
+		Button_t6786514A57F7AFDEE5431112FEA0CAB24F5AE098* L_31 = __this->___btnSettings;
+		NullCheck(L_31);
+		ButtonClickedEvent_t8EA72E90B3BD1392FB3B3EF167D5121C23569E4C* L_32;
+		L_32 = Button_get_onClick_m701712A7F7F000CC80D517C4510697E15722C35C_inline(L_31, NULL);
+		il2cpp_codegen_runtime_class_init_inline(U3CU3Ec_t28280F07374B152ED6C8F4473910E70F493FD9B6_il2cpp_TypeInfo_var);
+		UnityAction_t11A1F3B953B365C072A5DCC32677EE1796A962A7* L_33 = ((U3CU3Ec_t28280F07374B152ED6C8F4473910E70F493FD9B6_StaticFields*)il2cpp_codegen_static_fields_for(U3CU3Ec_t28280F07374B152ED6C8F4473910E70F493FD9B6_il2cpp_TypeInfo_var))->___U3CU3E9__19_0;
+		UnityAction_t11A1F3B953B365C072A5DCC32677EE1796A962A7* L_34 = L_33;
+		if (L_34)
+		{
+			G_B16_0 = L_34;
+			G_B16_1 = L_32;
+			goto IL_0119;
+		}
+		G_B15_0 = L_34;
+		G_B15_1 = L_32;
+	}
+	{
+		il2cpp_codegen_runtime_class_init_inline(U3CU3Ec_t28280F07374B152ED6C8F4473910E70F493FD9B6_il2cpp_TypeInfo_var);
+		U3CU3Ec_t28280F07374B152ED6C8F4473910E70F493FD9B6* L_35 = ((U3CU3Ec_t28280F07374B152ED6C8F4473910E70F493FD9B6_StaticFields*)il2cpp_codegen_static_fields_for(U3CU3Ec_t28280F07374B152ED6C8F4473910E70F493FD9B6_il2cpp_TypeInfo_var))->___U3CU3E9;
+		UnityAction_t11A1F3B953B365C072A5DCC32677EE1796A962A7* L_36 = (UnityAction_t11A1F3B953B365C072A5DCC32677EE1796A962A7*)il2cpp_codegen_object_new(UnityAction_t11A1F3B953B365C072A5DCC32677EE1796A962A7_il2cpp_TypeInfo_var);
+		UnityAction__ctor_mC53E20D6B66E0D5688CD81B88DBB34F5A58B7131(L_36, L_35, (intptr_t)((void*)U3CU3Ec_U3CStartU3Eb__19_0_m3C52B610024BEB3DDC245D8B9317A3070D16BA2D_RuntimeMethod_var), NULL);
+		UnityAction_t11A1F3B953B365C072A5DCC32677EE1796A962A7* L_37 = L_36;
+		((U3CU3Ec_t28280F07374B152ED6C8F4473910E70F493FD9B6_StaticFields*)il2cpp_codegen_static_fields_for(U3CU3Ec_t28280F07374B152ED6C8F4473910E70F493FD9B6_il2cpp_TypeInfo_var))->___U3CU3E9__19_0 = L_37;
+		Il2CppCodeGenWriteBarrier((void**)(&((U3CU3Ec_t28280F07374B152ED6C8F4473910E70F493FD9B6_StaticFields*)il2cpp_codegen_static_fields_for(U3CU3Ec_t28280F07374B152ED6C8F4473910E70F493FD9B6_il2cpp_TypeInfo_var))->___U3CU3E9__19_0), (void*)L_37);
+		G_B16_0 = L_37;
+		G_B16_1 = G_B15_1;
+	}
+
+IL_0119:
+	{
+		NullCheck(G_B16_1);
+		UnityEvent_AddListener_m8AA4287C16628486B41DA41CA5E7A856A706D302(G_B16_1, G_B16_0, NULL);
+	}
+
+IL_011e:
+	{
+		//<source_info:C:/Users/harry/Touhou Sanctuary ios/Assets/_Project/Scripts/UI/StartFlow.cs:107>
+		RuntimeObject* L_38;
+		L_38 = StartFlow_RunSplashFlow_mC42520519BA8D551C09C450A48B2CCB9925AE219(__this, NULL);
+		Coroutine_t85EA685566A254C23F3FD77AB5BDFFFF8799596B* L_39;
+		L_39 = MonoBehaviour_StartCoroutine_m4CAFF732AA28CD3BDC5363B44A863575530EC812(__this, L_38, NULL);
+		//<source_info:C:/Users/harry/Touhou Sanctuary ios/Assets/_Project/Scripts/UI/StartFlow.cs:108>
+		return;
+	}
+}
+// Method Definition Index: 87826
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void StartFlow_OnClickStart_mF0DB4B57131DE09F518A116F709F4F0AE56CF7D3 (StartFlow_tBA90E79E8709679D2C9E43AAA76501B6E2D382A8* __this, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	{
+		//<source_info:C:/Users/harry/Touhou Sanctuary ios/Assets/_Project/Scripts/UI/StartFlow.cs:112>
+		Button_t6786514A57F7AFDEE5431112FEA0CAB24F5AE098* L_0 = __this->___btnStart;
+		il2cpp_codegen_runtime_class_init_inline(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
+		bool L_1;
+		L_1 = Object_op_Implicit_m93896EF7D68FA113C42D3FE2BC6F661FC7EF514A(L_0, NULL);
+		if (!L_1)
+		{
+			goto IL_0019;
+		}
+	}
+	{
+		//<source_info:C:/Users/harry/Touhou Sanctuary ios/Assets/_Project/Scripts/UI/StartFlow.cs:112>
+		Button_t6786514A57F7AFDEE5431112FEA0CAB24F5AE098* L_2 = __this->___btnStart;
+		NullCheck(L_2);
+		Selectable_set_interactable_m8DD581C1AD99B2EFA8B3EE9AF69EDDF26688B492(L_2, (bool)0, NULL);
+	}
+
+IL_0019:
+	{
+		//<source_info:C:/Users/harry/Touhou Sanctuary ios/Assets/_Project/Scripts/UI/StartFlow.cs:113>
+		RuntimeObject* L_3;
+		L_3 = StartFlow_GoNext_mE5FF105C689C25ED7FEBB5BEEB23382D90B7343B(__this, NULL);
+		Coroutine_t85EA685566A254C23F3FD77AB5BDFFFF8799596B* L_4;
+		L_4 = MonoBehaviour_StartCoroutine_m4CAFF732AA28CD3BDC5363B44A863575530EC812(__this, L_3, NULL);
+		//<source_info:C:/Users/harry/Touhou Sanctuary ios/Assets/_Project/Scripts/UI/StartFlow.cs:114>
+		return;
+	}
+}
+// Method Definition Index: 87827
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* StartFlow_RunSplashFlow_mC42520519BA8D551C09C450A48B2CCB9925AE219 (StartFlow_tBA90E79E8709679D2C9E43AAA76501B6E2D382A8* __this, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&U3CRunSplashFlowU3Ed__21_t3F2A046A51C3E0975FFD681C210861E26EB003EC_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	{
+		U3CRunSplashFlowU3Ed__21_t3F2A046A51C3E0975FFD681C210861E26EB003EC* L_0 = (U3CRunSplashFlowU3Ed__21_t3F2A046A51C3E0975FFD681C210861E26EB003EC*)il2cpp_codegen_object_new(U3CRunSplashFlowU3Ed__21_t3F2A046A51C3E0975FFD681C210861E26EB003EC_il2cpp_TypeInfo_var);
+		U3CRunSplashFlowU3Ed__21__ctor_m6FD5DC6E218DFDBBA5C296BE5F072E26F72D66E2(L_0, 0, NULL);
+		U3CRunSplashFlowU3Ed__21_t3F2A046A51C3E0975FFD681C210861E26EB003EC* L_1 = L_0;
+		NullCheck(L_1);
+		L_1->___U3CU3E4__this = __this;
+		Il2CppCodeGenWriteBarrier((void**)(&L_1->___U3CU3E4__this), (void*)__this);
+		return L_1;
+	}
+}
+// Method Definition Index: 87828
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* StartFlow_GoNext_mE5FF105C689C25ED7FEBB5BEEB23382D90B7343B (StartFlow_tBA90E79E8709679D2C9E43AAA76501B6E2D382A8* __this, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&U3CGoNextU3Ed__22_t7319DA8DECC04745C584A5B2DCA591FAE8B8A27C_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	{
+		U3CGoNextU3Ed__22_t7319DA8DECC04745C584A5B2DCA591FAE8B8A27C* L_0 = (U3CGoNextU3Ed__22_t7319DA8DECC04745C584A5B2DCA591FAE8B8A27C*)il2cpp_codegen_object_new(U3CGoNextU3Ed__22_t7319DA8DECC04745C584A5B2DCA591FAE8B8A27C_il2cpp_TypeInfo_var);
+		U3CGoNextU3Ed__22__ctor_m5234A6319186EFB16E510EEB0A37DB99B6A99AF1(L_0, 0, NULL);
+		U3CGoNextU3Ed__22_t7319DA8DECC04745C584A5B2DCA591FAE8B8A27C* L_1 = L_0;
+		NullCheck(L_1);
+		L_1->___U3CU3E4__this = __this;
+		Il2CppCodeGenWriteBarrier((void**)(&L_1->___U3CU3E4__this), (void*)__this);
+		return L_1;
+	}
+}
+// Method Definition Index: 87829
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* StartFlow_BlinkPrayText_m2D65478EB3EF36DBBAB3069473931BAB10EF6666 (StartFlow_tBA90E79E8709679D2C9E43AAA76501B6E2D382A8* __this, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&U3CBlinkPrayTextU3Ed__23_tF2D391E5869EF710A88112142034B0D72DAC38A8_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	{
+		U3CBlinkPrayTextU3Ed__23_tF2D391E5869EF710A88112142034B0D72DAC38A8* L_0 = (U3CBlinkPrayTextU3Ed__23_tF2D391E5869EF710A88112142034B0D72DAC38A8*)il2cpp_codegen_object_new(U3CBlinkPrayTextU3Ed__23_tF2D391E5869EF710A88112142034B0D72DAC38A8_il2cpp_TypeInfo_var);
+		U3CBlinkPrayTextU3Ed__23__ctor_mB19BE70EB0668E2F174E35CCE31119731B334CA0(L_0, 0, NULL);
+		U3CBlinkPrayTextU3Ed__23_tF2D391E5869EF710A88112142034B0D72DAC38A8* L_1 = L_0;
+		NullCheck(L_1);
+		L_1->___U3CU3E4__this = __this;
+		Il2CppCodeGenWriteBarrier((void**)(&L_1->___U3CU3E4__this), (void*)__this);
+		return L_1;
+	}
+}
+// Method Definition Index: 87830
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void StartFlow__ctor_mDFEA52E4BDBBE9058C7BE575C3988537FCED6769 (StartFlow_tBA90E79E8709679D2C9E43AAA76501B6E2D382A8* __this, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteral758E1223E37DB498BF4E25C1DC407152FAF71C71);
+		s_Il2CppMethodInitialized = true;
+	}
+	{
+		//<source_info:C:/Users/harry/Touhou Sanctuary ios/Assets/_Project/Scripts/UI/StartFlow.cs:41>
+		__this->___fadeIn = (0.800000012f);
+		//<source_info:C:/Users/harry/Touhou Sanctuary ios/Assets/_Project/Scripts/UI/StartFlow.cs:42>
+		__this->___interval = (0.899999976f);
+		//<source_info:C:/Users/harry/Touhou Sanctuary ios/Assets/_Project/Scripts/UI/StartFlow.cs:43>
+		__this->___between = (0.300000012f);
+		//<source_info:C:/Users/harry/Touhou Sanctuary ios/Assets/_Project/Scripts/UI/StartFlow.cs:44>
+		__this->___startIn = (0.800000012f);
+		//<source_info:C:/Users/harry/Touhou Sanctuary ios/Assets/_Project/Scripts/UI/StartFlow.cs:45>
+		__this->___startOut = (0.5f);
+		//<source_info:C:/Users/harry/Touhou Sanctuary ios/Assets/_Project/Scripts/UI/StartFlow.cs:48>
+		__this->___nextSceneName = _stringLiteral758E1223E37DB498BF4E25C1DC407152FAF71C71;
+		Il2CppCodeGenWriteBarrier((void**)(&__this->___nextSceneName), (void*)_stringLiteral758E1223E37DB498BF4E25C1DC407152FAF71C71);
+		MonoBehaviour__ctor_m592DB0105CA0BC97AA1C5F4AD27B12D68A3B7C1E(__this, NULL);
+		return;
+	}
+}
+#ifdef __clang__
+#pragma clang diagnostic pop
+#endif
+#ifdef __clang__
+#pragma clang diagnostic push
+#pragma clang diagnostic ignored "-Winvalid-offsetof"
+#pragma clang diagnostic ignored "-Wunused-variable"
+#endif
+// Method Definition Index: 87831
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CU3Ec__cctor_m1E949266E7317C334A723A7D3B20C4004F6D6C17 (const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&U3CU3Ec_t28280F07374B152ED6C8F4473910E70F493FD9B6_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	{
+		U3CU3Ec_t28280F07374B152ED6C8F4473910E70F493FD9B6* L_0 = (U3CU3Ec_t28280F07374B152ED6C8F4473910E70F493FD9B6*)il2cpp_codegen_object_new(U3CU3Ec_t28280F07374B152ED6C8F4473910E70F493FD9B6_il2cpp_TypeInfo_var);
+		U3CU3Ec__ctor_m5DDE78D64E5902396627DF3BCAEE014420888060(L_0, NULL);
+		((U3CU3Ec_t28280F07374B152ED6C8F4473910E70F493FD9B6_StaticFields*)il2cpp_codegen_static_fields_for(U3CU3Ec_t28280F07374B152ED6C8F4473910E70F493FD9B6_il2cpp_TypeInfo_var))->___U3CU3E9 = L_0;
+		Il2CppCodeGenWriteBarrier((void**)(&((U3CU3Ec_t28280F07374B152ED6C8F4473910E70F493FD9B6_StaticFields*)il2cpp_codegen_static_fields_for(U3CU3Ec_t28280F07374B152ED6C8F4473910E70F493FD9B6_il2cpp_TypeInfo_var))->___U3CU3E9), (void*)L_0);
+		return;
+	}
+}
+// Method Definition Index: 87832
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CU3Ec__ctor_m5DDE78D64E5902396627DF3BCAEE014420888060 (U3CU3Ec_t28280F07374B152ED6C8F4473910E70F493FD9B6* __this, const RuntimeMethod* method) 
+{
+	{
+		Object__ctor_mE837C6B9FA8C6D5D109F4B2EC885D79919AC0EA2(__this, NULL);
+		return;
+	}
+}
+// Method Definition Index: 87833
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CU3Ec_U3CStartU3Eb__19_0_m3C52B610024BEB3DDC245D8B9317A3070D16BA2D (U3CU3Ec_t28280F07374B152ED6C8F4473910E70F493FD9B6* __this, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Debug_t8394C7EEAECA3689C2C9B9DE9C7166D73596276F_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteralB0F9AF4E157B4A52112A318C154349928C0DACF7);
+		s_Il2CppMethodInitialized = true;
+	}
+	{
+		//<source_info:C:/Users/harry/Touhou Sanctuary ios/Assets/_Project/Scripts/UI/StartFlow.cs:105>
+		il2cpp_codegen_runtime_class_init_inline(Debug_t8394C7EEAECA3689C2C9B9DE9C7166D73596276F_il2cpp_TypeInfo_var);
+		Debug_Log_m87A9A3C761FF5C43ED8A53B16190A53D08F818BB(_stringLiteralB0F9AF4E157B4A52112A318C154349928C0DACF7, NULL);
+		return;
+	}
+}
+#ifdef __clang__
+#pragma clang diagnostic pop
+#endif
+#ifdef __clang__
+#pragma clang diagnostic push
+#pragma clang diagnostic ignored "-Winvalid-offsetof"
+#pragma clang diagnostic ignored "-Wunused-variable"
+#endif
+// Method Definition Index: 87834
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CBlinkPrayTextU3Ed__23__ctor_mB19BE70EB0668E2F174E35CCE31119731B334CA0 (U3CBlinkPrayTextU3Ed__23_tF2D391E5869EF710A88112142034B0D72DAC38A8* __this, int32_t ___0_U3CU3E1__state, const RuntimeMethod* method) 
+{
+	{
+		Object__ctor_mE837C6B9FA8C6D5D109F4B2EC885D79919AC0EA2(__this, NULL);
+		int32_t L_0 = ___0_U3CU3E1__state;
+		__this->___U3CU3E1__state = L_0;
+		return;
+	}
+}
+// Method Definition Index: 87835
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CBlinkPrayTextU3Ed__23_System_IDisposable_Dispose_m18EA0EAF668C2A17B63AB4314EFE6CA1953F1DF8 (U3CBlinkPrayTextU3Ed__23_tF2D391E5869EF710A88112142034B0D72DAC38A8* __this, const RuntimeMethod* method) 
+{
+	{
+		return;
+	}
+}
+// Method Definition Index: 87836
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool U3CBlinkPrayTextU3Ed__23_MoveNext_m4D2924B5304913F16E1CCE3D90FF92F69C2C36D6 (U3CBlinkPrayTextU3Ed__23_tF2D391E5869EF710A88112142034B0D72DAC38A8* __this, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	int32_t V_0 = 0;
+	StartFlow_tBA90E79E8709679D2C9E43AAA76501B6E2D382A8* V_1 = NULL;
+	float V_2 = 0.0f;
+	float V_3 = 0.0f;
+	{
+		int32_t L_0 = __this->___U3CU3E1__state;
+		V_0 = L_0;
+		StartFlow_tBA90E79E8709679D2C9E43AAA76501B6E2D382A8* L_1 = __this->___U3CU3E4__this;
+		V_1 = L_1;
+		int32_t L_2 = V_0;
+		switch (L_2)
+		{
+			case 0:
+			{
+				goto IL_0022;
+			}
+			case 1:
+			{
+				goto IL_00eb;
+			}
+			case 2:
+			{
+				goto IL_0183;
+			}
+		}
+	}
+	{
+		return (bool)0;
+	}
+
+IL_0022:
+	{
+		__this->___U3CU3E1__state = (-1);
+		//<source_info:C:/Users/harry/Touhou Sanctuary ios/Assets/_Project/Scripts/UI/StartFlow.cs:191>
+		StartFlow_tBA90E79E8709679D2C9E43AAA76501B6E2D382A8* L_3 = V_1;
+		NullCheck(L_3);
+		Text_tD60B2346DAA6666BF0D822FF607F0B220C2B9E62* L_4 = L_3->___prayText;
+		il2cpp_codegen_runtime_class_init_inline(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
+		bool L_5;
+		L_5 = Object_op_Equality_mB6120F782D83091EF56A198FCEBCF066DB4A9605(L_4, (Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C*)NULL, NULL);
+		if (!L_5)
+		{
+			goto IL_0039;
+		}
+	}
+	{
+		//<source_info:C:/Users/harry/Touhou Sanctuary ios/Assets/_Project/Scripts/UI/StartFlow.cs:191>
+		return (bool)0;
+	}
+
+IL_0039:
+	{
+		//<source_info:C:/Users/harry/Touhou Sanctuary ios/Assets/_Project/Scripts/UI/StartFlow.cs:193>
+		StartFlow_tBA90E79E8709679D2C9E43AAA76501B6E2D382A8* L_6 = V_1;
+		NullCheck(L_6);
+		Text_tD60B2346DAA6666BF0D822FF607F0B220C2B9E62* L_7 = L_6->___prayText;
+		NullCheck(L_7);
+		Color_tD001788D726C3A7F1379BEED0260B9591F440C1F L_8;
+		L_8 = VirtualFuncInvoker0< Color_tD001788D726C3A7F1379BEED0260B9591F440C1F >::Invoke(22, L_7);
+		__this->___U3CbaseColU3E5__2 = L_8;
+		//<source_info:C:/Users/harry/Touhou Sanctuary ios/Assets/_Project/Scripts/UI/StartFlow.cs:194>
+		__this->___U3ChighAU3E5__3 = (1.0f);
+		//<source_info:C:/Users/harry/Touhou Sanctuary ios/Assets/_Project/Scripts/UI/StartFlow.cs:195>
+		__this->___U3ClowAU3E5__4 = (0.25f);
+		//<source_info:C:/Users/harry/Touhou Sanctuary ios/Assets/_Project/Scripts/UI/StartFlow.cs:196>
+		__this->___U3CdurU3E5__5 = (0.600000024f);
+	}
+
+IL_006b:
+	{
+		//<source_info:C:/Users/harry/Touhou Sanctuary ios/Assets/_Project/Scripts/UI/StartFlow.cs:201>
+		__this->___U3CtU3E5__6 = (0.0f);
+		goto IL_00f2;
+	}
+
+IL_0078:
+	{
+		//<source_info:C:/Users/harry/Touhou Sanctuary ios/Assets/_Project/Scripts/UI/StartFlow.cs:204>
+		float L_9 = __this->___U3CtU3E5__6;
+		float L_10;
+		L_10 = Time_get_unscaledDeltaTime_mF057EECA857E5C0F90A3F910D26D3EE59F27C4B5(NULL);
+		__this->___U3CtU3E5__6 = ((float)il2cpp_codegen_add(L_9, L_10));
+		//<source_info:C:/Users/harry/Touhou Sanctuary ios/Assets/_Project/Scripts/UI/StartFlow.cs:205>
+		float L_11 = __this->___U3ChighAU3E5__3;
+		float L_12 = __this->___U3ClowAU3E5__4;
+		float L_13 = __this->___U3CtU3E5__6;
+		float L_14 = __this->___U3CdurU3E5__5;
+		float L_15;
+		L_15 = Mathf_Lerp_m47EF2FFB7647BD0A1FDC26DC03E28B19812139B5_inline(L_11, L_12, ((float)(L_13/L_14)), NULL);
+		V_2 = L_15;
+		//<source_info:C:/Users/harry/Touhou Sanctuary ios/Assets/_Project/Scripts/UI/StartFlow.cs:206>
+		StartFlow_tBA90E79E8709679D2C9E43AAA76501B6E2D382A8* L_16 = V_1;
+		NullCheck(L_16);
+		Text_tD60B2346DAA6666BF0D822FF607F0B220C2B9E62* L_17 = L_16->___prayText;
+		Color_tD001788D726C3A7F1379BEED0260B9591F440C1F* L_18 = (Color_tD001788D726C3A7F1379BEED0260B9591F440C1F*)(&__this->___U3CbaseColU3E5__2);
+		float L_19 = L_18->___r;
+		Color_tD001788D726C3A7F1379BEED0260B9591F440C1F* L_20 = (Color_tD001788D726C3A7F1379BEED0260B9591F440C1F*)(&__this->___U3CbaseColU3E5__2);
+		float L_21 = L_20->___g;
+		Color_tD001788D726C3A7F1379BEED0260B9591F440C1F* L_22 = (Color_tD001788D726C3A7F1379BEED0260B9591F440C1F*)(&__this->___U3CbaseColU3E5__2);
+		float L_23 = L_22->___b;
+		float L_24 = V_2;
+		Color_tD001788D726C3A7F1379BEED0260B9591F440C1F L_25;
+		memset((&L_25), 0, sizeof(L_25));
+		Color__ctor_m3786F0D6E510D9CFA544523A955870BD2A514C8C_inline((&L_25), L_19, L_21, L_23, L_24, NULL);
+		NullCheck(L_17);
+		VirtualActionInvoker1< Color_tD001788D726C3A7F1379BEED0260B9591F440C1F >::Invoke(23, L_17, L_25);
+		//<source_info:C:/Users/harry/Touhou Sanctuary ios/Assets/_Project/Scripts/UI/StartFlow.cs:207>
+		__this->___U3CU3E2__current = NULL;
+		Il2CppCodeGenWriteBarrier((void**)(&__this->___U3CU3E2__current), (void*)NULL);
+		__this->___U3CU3E1__state = 1;
+		return (bool)1;
+	}
+
+IL_00eb:
+	{
+		__this->___U3CU3E1__state = (-1);
+	}
+
+IL_00f2:
+	{
+		//<source_info:C:/Users/harry/Touhou Sanctuary ios/Assets/_Project/Scripts/UI/StartFlow.cs:202>
+		float L_26 = __this->___U3CtU3E5__6;
+		float L_27 = __this->___U3CdurU3E5__5;
+		if ((((float)L_26) < ((float)L_27)))
+		{
+			goto IL_0078;
+		}
+	}
+	{
+		//<source_info:C:/Users/harry/Touhou Sanctuary ios/Assets/_Project/Scripts/UI/StartFlow.cs:211>
+		__this->___U3CtU3E5__6 = (0.0f);
+		goto IL_018a;
+	}
+
+IL_0110:
+	{
+		//<source_info:C:/Users/harry/Touhou Sanctuary ios/Assets/_Project/Scripts/UI/StartFlow.cs:214>
+		float L_28 = __this->___U3CtU3E5__6;
+		float L_29;
+		L_29 = Time_get_unscaledDeltaTime_mF057EECA857E5C0F90A3F910D26D3EE59F27C4B5(NULL);
+		__this->___U3CtU3E5__6 = ((float)il2cpp_codegen_add(L_28, L_29));
+		//<source_info:C:/Users/harry/Touhou Sanctuary ios/Assets/_Project/Scripts/UI/StartFlow.cs:215>
+		float L_30 = __this->___U3ClowAU3E5__4;
+		float L_31 = __this->___U3ChighAU3E5__3;
+		float L_32 = __this->___U3CtU3E5__6;
+		float L_33 = __this->___U3CdurU3E5__5;
+		float L_34;
+		L_34 = Mathf_Lerp_m47EF2FFB7647BD0A1FDC26DC03E28B19812139B5_inline(L_30, L_31, ((float)(L_32/L_33)), NULL);
+		V_3 = L_34;
+		//<source_info:C:/Users/harry/Touhou Sanctuary ios/Assets/_Project/Scripts/UI/StartFlow.cs:216>
+		StartFlow_tBA90E79E8709679D2C9E43AAA76501B6E2D382A8* L_35 = V_1;
+		NullCheck(L_35);
+		Text_tD60B2346DAA6666BF0D822FF607F0B220C2B9E62* L_36 = L_35->___prayText;
+		Color_tD001788D726C3A7F1379BEED0260B9591F440C1F* L_37 = (Color_tD001788D726C3A7F1379BEED0260B9591F440C1F*)(&__this->___U3CbaseColU3E5__2);
+		float L_38 = L_37->___r;
+		Color_tD001788D726C3A7F1379BEED0260B9591F440C1F* L_39 = (Color_tD001788D726C3A7F1379BEED0260B9591F440C1F*)(&__this->___U3CbaseColU3E5__2);
+		float L_40 = L_39->___g;
+		Color_tD001788D726C3A7F1379BEED0260B9591F440C1F* L_41 = (Color_tD001788D726C3A7F1379BEED0260B9591F440C1F*)(&__this->___U3CbaseColU3E5__2);
+		float L_42 = L_41->___b;
+		float L_43 = V_3;
+		Color_tD001788D726C3A7F1379BEED0260B9591F440C1F L_44;
+		memset((&L_44), 0, sizeof(L_44));
+		Color__ctor_m3786F0D6E510D9CFA544523A955870BD2A514C8C_inline((&L_44), L_38, L_40, L_42, L_43, NULL);
+		NullCheck(L_36);
+		VirtualActionInvoker1< Color_tD001788D726C3A7F1379BEED0260B9591F440C1F >::Invoke(23, L_36, L_44);
+		//<source_info:C:/Users/harry/Touhou Sanctuary ios/Assets/_Project/Scripts/UI/StartFlow.cs:217>
+		__this->___U3CU3E2__current = NULL;
+		Il2CppCodeGenWriteBarrier((void**)(&__this->___U3CU3E2__current), (void*)NULL);
+		__this->___U3CU3E1__state = 2;
+		return (bool)1;
+	}
+
+IL_0183:
+	{
+		__this->___U3CU3E1__state = (-1);
+	}
+
+IL_018a:
+	{
+		//<source_info:C:/Users/harry/Touhou Sanctuary ios/Assets/_Project/Scripts/UI/StartFlow.cs:212>
+		float L_45 = __this->___U3CtU3E5__6;
+		float L_46 = __this->___U3CdurU3E5__5;
+		if ((((float)L_45) < ((float)L_46)))
+		{
+			goto IL_0110;
+		}
+	}
+	{
+		//<source_info:C:/Users/harry/Touhou Sanctuary ios/Assets/_Project/Scripts/UI/StartFlow.cs:198>
+		goto IL_006b;
+	}
+}
+// Method Definition Index: 87837
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* U3CBlinkPrayTextU3Ed__23_System_Collections_Generic_IEnumeratorU3CSystem_ObjectU3E_get_Current_m5B27464008778F37CF8771EE6BAEFF931E1865F5 (U3CBlinkPrayTextU3Ed__23_tF2D391E5869EF710A88112142034B0D72DAC38A8* __this, const RuntimeMethod* method) 
+{
+	{
+		RuntimeObject* L_0 = __this->___U3CU3E2__current;
+		return L_0;
+	}
+}
+// Method Definition Index: 87838
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CBlinkPrayTextU3Ed__23_System_Collections_IEnumerator_Reset_m077E94D7D1B89AC37848400D0ED903D997B0EBB4 (U3CBlinkPrayTextU3Ed__23_tF2D391E5869EF710A88112142034B0D72DAC38A8* __this, const RuntimeMethod* method) 
+{
+	{
+		NotSupportedException_t1429765983D409BD2986508963C98D214E4EBF4A* L_0 = (NotSupportedException_t1429765983D409BD2986508963C98D214E4EBF4A*)il2cpp_codegen_object_new(((RuntimeClass*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&NotSupportedException_t1429765983D409BD2986508963C98D214E4EBF4A_il2cpp_TypeInfo_var)));
+		NotSupportedException__ctor_m1398D0CDE19B36AA3DE9392879738C1EA2439CDF(L_0, NULL);
+		IL2CPP_RAISE_MANAGED_EXCEPTION(L_0, ((RuntimeMethod*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&U3CBlinkPrayTextU3Ed__23_System_Collections_IEnumerator_Reset_m077E94D7D1B89AC37848400D0ED903D997B0EBB4_RuntimeMethod_var)));
+	}
+}
+// Method Definition Index: 87839
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* U3CBlinkPrayTextU3Ed__23_System_Collections_IEnumerator_get_Current_m1294B7ED0E94D4DF34A8FF6567DED64AA939C80A (U3CBlinkPrayTextU3Ed__23_tF2D391E5869EF710A88112142034B0D72DAC38A8* __this, const RuntimeMethod* method) 
+{
+	{
+		RuntimeObject* L_0 = __this->___U3CU3E2__current;
+		return L_0;
+	}
+}
+#ifdef __clang__
+#pragma clang diagnostic pop
+#endif
+#ifdef __clang__
+#pragma clang diagnostic push
+#pragma clang diagnostic ignored "-Winvalid-offsetof"
+#pragma clang diagnostic ignored "-Wunused-variable"
+#endif
+// Method Definition Index: 87840
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CGoNextU3Ed__22__ctor_m5234A6319186EFB16E510EEB0A37DB99B6A99AF1 (U3CGoNextU3Ed__22_t7319DA8DECC04745C584A5B2DCA591FAE8B8A27C* __this, int32_t ___0_U3CU3E1__state, const RuntimeMethod* method) 
+{
+	{
+		Object__ctor_mE837C6B9FA8C6D5D109F4B2EC885D79919AC0EA2(__this, NULL);
+		int32_t L_0 = ___0_U3CU3E1__state;
+		__this->___U3CU3E1__state = L_0;
+		return;
+	}
+}
+// Method Definition Index: 87841
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CGoNextU3Ed__22_System_IDisposable_Dispose_mA7737DD912FE073F45A137E95272E6CEF984B970 (U3CGoNextU3Ed__22_t7319DA8DECC04745C584A5B2DCA591FAE8B8A27C* __this, const RuntimeMethod* method) 
+{
+	{
+		return;
+	}
+}
+// Method Definition Index: 87842
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool U3CGoNextU3Ed__22_MoveNext_mD00D90259BC2776167EB56DE13D61F043B31DF90 (U3CGoNextU3Ed__22_t7319DA8DECC04745C584A5B2DCA591FAE8B8A27C* __this, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Debug_t8394C7EEAECA3689C2C9B9DE9C7166D73596276F_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&SceneManager_tA0EF56A88ACA4A15731AF7FDC10A869FA4C698FA_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&WaitForSecondsRealtime_tA8CE0AAB4B0C872B843E7973637037D17682BA01_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteral1842B8834D4E94A708E63A0CB7E30300FC6532D1);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteral8EDCCD053F8C4404E95F77A802694B17C187F4EA);
+		s_Il2CppMethodInitialized = true;
+	}
+	int32_t V_0 = 0;
+	StartFlow_tBA90E79E8709679D2C9E43AAA76501B6E2D382A8* V_1 = NULL;
+	float V_2 = 0.0f;
+	{
+		int32_t L_0 = __this->___U3CU3E1__state;
+		V_0 = L_0;
+		StartFlow_tBA90E79E8709679D2C9E43AAA76501B6E2D382A8* L_1 = __this->___U3CU3E4__this;
+		V_1 = L_1;
+		int32_t L_2 = V_0;
+		switch (L_2)
+		{
+			case 0:
+			{
+				goto IL_002e;
+			}
+			case 1:
+			{
+				goto IL_0081;
+			}
+			case 2:
+			{
+				goto IL_016c;
+			}
+			case 3:
+			{
+				goto IL_01d3;
+			}
+			case 4:
+			{
+				goto IL_0222;
+			}
+			case 5:
+			{
+				goto IL_025f;
+			}
+		}
+	}
+	{
+		return (bool)0;
+	}
+
+IL_002e:
+	{
+		__this->___U3CU3E1__state = (-1);
+		//<source_info:C:/Users/harry/Touhou Sanctuary ios/Assets/_Project/Scripts/UI/StartFlow.cs:144>
+		StartFlow_tBA90E79E8709679D2C9E43AAA76501B6E2D382A8* L_3 = V_1;
+		NullCheck(L_3);
+		String_t* L_4 = L_3->___nextSceneName;
+		String_t* L_5;
+		L_5 = String_Concat_m9E3155FB84015C823606188F53B47CB44C444991(_stringLiteral1842B8834D4E94A708E63A0CB7E30300FC6532D1, L_4, NULL);
+		il2cpp_codegen_runtime_class_init_inline(Debug_t8394C7EEAECA3689C2C9B9DE9C7166D73596276F_il2cpp_TypeInfo_var);
+		Debug_Log_m87A9A3C761FF5C43ED8A53B16190A53D08F818BB(L_5, NULL);
+		//<source_info:C:/Users/harry/Touhou Sanctuary ios/Assets/_Project/Scripts/UI/StartFlow.cs:147>
+		StartFlow_tBA90E79E8709679D2C9E43AAA76501B6E2D382A8* L_6 = V_1;
+		NullCheck(L_6);
+		SceneFader_t41A0B4278C6BCDB89DEB66C032DF3623F7693E70* L_7 = L_6->___fader;
+		il2cpp_codegen_runtime_class_init_inline(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
+		bool L_8;
+		L_8 = Object_op_Implicit_m93896EF7D68FA113C42D3FE2BC6F661FC7EF514A(L_7, NULL);
+		if (!L_8)
+		{
+			goto IL_0088;
+		}
+	}
+	{
+		//<source_info:C:/Users/harry/Touhou Sanctuary ios/Assets/_Project/Scripts/UI/StartFlow.cs:147>
+		StartFlow_tBA90E79E8709679D2C9E43AAA76501B6E2D382A8* L_9 = V_1;
+		NullCheck(L_9);
+		SceneFader_t41A0B4278C6BCDB89DEB66C032DF3623F7693E70* L_10 = L_9->___fader;
+		StartFlow_tBA90E79E8709679D2C9E43AAA76501B6E2D382A8* L_11 = V_1;
+		NullCheck(L_11);
+		float L_12 = L_11->___startOut;
+		NullCheck(L_10);
+		RuntimeObject* L_13;
+		L_13 = SceneFader_Fade_mE05B7F1E1A6A8D88EB0798136F7DA0ADD615DC1B(L_10, (0.0f), (1.0f), L_12, NULL);
+		__this->___U3CU3E2__current = L_13;
+		Il2CppCodeGenWriteBarrier((void**)(&__this->___U3CU3E2__current), (void*)L_13);
+		__this->___U3CU3E1__state = 1;
+		return (bool)1;
+	}
+
+IL_0081:
+	{
+		__this->___U3CU3E1__state = (-1);
+	}
+
+IL_0088:
+	{
+		//<source_info:C:/Users/harry/Touhou Sanctuary ios/Assets/_Project/Scripts/UI/StartFlow.cs:150>
+		StartFlow_tBA90E79E8709679D2C9E43AAA76501B6E2D382A8* L_14 = V_1;
+		NullCheck(L_14);
+		RectTransform_t6C5DA5E41A89E0F488B001E45E58963480E543A5* L_15 = L_14->___startRoot;
+		il2cpp_codegen_runtime_class_init_inline(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
+		bool L_16;
+		L_16 = Object_op_Implicit_m93896EF7D68FA113C42D3FE2BC6F661FC7EF514A(L_15, NULL);
+		if (!L_16)
+		{
+			goto IL_00a6;
+		}
+	}
+	{
+		//<source_info:C:/Users/harry/Touhou Sanctuary ios/Assets/_Project/Scripts/UI/StartFlow.cs:150>
+		StartFlow_tBA90E79E8709679D2C9E43AAA76501B6E2D382A8* L_17 = V_1;
+		NullCheck(L_17);
+		RectTransform_t6C5DA5E41A89E0F488B001E45E58963480E543A5* L_18 = L_17->___startRoot;
+		NullCheck(L_18);
+		GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* L_19;
+		L_19 = Component_get_gameObject_m57AEFBB14DB39EC476F740BA000E170355DE691B(L_18, NULL);
+		NullCheck(L_19);
+		GameObject_SetActive_m638E92E1E75E519E5B24CF150B08CA8E0CDFAB92(L_19, (bool)0, NULL);
+	}
+
+IL_00a6:
+	{
+		//<source_info:C:/Users/harry/Touhou Sanctuary ios/Assets/_Project/Scripts/UI/StartFlow.cs:151>
+		StartFlow_tBA90E79E8709679D2C9E43AAA76501B6E2D382A8* L_20 = V_1;
+		NullCheck(L_20);
+		RectTransform_t6C5DA5E41A89E0F488B001E45E58963480E543A5* L_21 = L_20->___loadingRoot;
+		il2cpp_codegen_runtime_class_init_inline(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
+		bool L_22;
+		L_22 = Object_op_Implicit_m93896EF7D68FA113C42D3FE2BC6F661FC7EF514A(L_21, NULL);
+		if (!L_22)
+		{
+			goto IL_00c4;
+		}
+	}
+	{
+		//<source_info:C:/Users/harry/Touhou Sanctuary ios/Assets/_Project/Scripts/UI/StartFlow.cs:151>
+		StartFlow_tBA90E79E8709679D2C9E43AAA76501B6E2D382A8* L_23 = V_1;
+		NullCheck(L_23);
+		RectTransform_t6C5DA5E41A89E0F488B001E45E58963480E543A5* L_24 = L_23->___loadingRoot;
+		NullCheck(L_24);
+		GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* L_25;
+		L_25 = Component_get_gameObject_m57AEFBB14DB39EC476F740BA000E170355DE691B(L_24, NULL);
+		NullCheck(L_25);
+		GameObject_SetActive_m638E92E1E75E519E5B24CF150B08CA8E0CDFAB92(L_25, (bool)1, NULL);
+	}
+
+IL_00c4:
+	{
+		//<source_info:C:/Users/harry/Touhou Sanctuary ios/Assets/_Project/Scripts/UI/StartFlow.cs:153>
+		StartFlow_tBA90E79E8709679D2C9E43AAA76501B6E2D382A8* L_26 = V_1;
+		NullCheck(L_26);
+		Slider_t87EA570E3D6556CABF57456C2F3873FFD86E652F* L_27 = L_26->___loadingBar;
+		il2cpp_codegen_runtime_class_init_inline(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
+		bool L_28;
+		L_28 = Object_op_Implicit_m93896EF7D68FA113C42D3FE2BC6F661FC7EF514A(L_27, NULL);
+		if (!L_28)
+		{
+			goto IL_00e1;
+		}
+	}
+	{
+		//<source_info:C:/Users/harry/Touhou Sanctuary ios/Assets/_Project/Scripts/UI/StartFlow.cs:153>
+		StartFlow_tBA90E79E8709679D2C9E43AAA76501B6E2D382A8* L_29 = V_1;
+		NullCheck(L_29);
+		Slider_t87EA570E3D6556CABF57456C2F3873FFD86E652F* L_30 = L_29->___loadingBar;
+		NullCheck(L_30);
+		VirtualActionInvoker1< float >::Invoke(47, L_30, (0.0f));
+	}
+
+IL_00e1:
+	{
+		//<source_info:C:/Users/harry/Touhou Sanctuary ios/Assets/_Project/Scripts/UI/StartFlow.cs:154>
+		StartFlow_tBA90E79E8709679D2C9E43AAA76501B6E2D382A8* L_31 = V_1;
+		NullCheck(L_31);
+		Text_tD60B2346DAA6666BF0D822FF607F0B220C2B9E62* L_32 = L_31->___prayText;
+		il2cpp_codegen_runtime_class_init_inline(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
+		bool L_33;
+		L_33 = Object_op_Implicit_m93896EF7D68FA113C42D3FE2BC6F661FC7EF514A(L_32, NULL);
+		if (!L_33)
+		{
+			goto IL_0110;
+		}
+	}
+	{
+		StartFlow_tBA90E79E8709679D2C9E43AAA76501B6E2D382A8* L_34 = V_1;
+		NullCheck(L_34);
+		Text_tD60B2346DAA6666BF0D822FF607F0B220C2B9E62* L_35 = L_34->___prayText;
+		NullCheck(L_35);
+		String_t* L_36;
+		L_36 = VirtualFuncInvoker0< String_t* >::Invoke(74, L_35);
+		bool L_37;
+		L_37 = String_IsNullOrEmpty_mEA9E3FB005AC28FE02E69FCF95A7B8456192B478(L_36, NULL);
+		if (!L_37)
+		{
+			goto IL_0110;
+		}
+	}
+	{
+		//<source_info:C:/Users/harry/Touhou Sanctuary ios/Assets/_Project/Scripts/UI/StartFlow.cs:155>
+		StartFlow_tBA90E79E8709679D2C9E43AAA76501B6E2D382A8* L_38 = V_1;
+		NullCheck(L_38);
+		Text_tD60B2346DAA6666BF0D822FF607F0B220C2B9E62* L_39 = L_38->___prayText;
+		NullCheck(L_39);
+		VirtualActionInvoker1< String_t* >::Invoke(75, L_39, _stringLiteral8EDCCD053F8C4404E95F77A802694B17C187F4EA);
+	}
+
+IL_0110:
+	{
+		//<source_info:C:/Users/harry/Touhou Sanctuary ios/Assets/_Project/Scripts/UI/StartFlow.cs:158>
+		StartFlow_tBA90E79E8709679D2C9E43AAA76501B6E2D382A8* L_40 = V_1;
+		NullCheck(L_40);
+		Coroutine_t85EA685566A254C23F3FD77AB5BDFFFF8799596B* L_41 = L_40->___prayBlinkRoutine;
+		if (!L_41)
+		{
+			goto IL_0124;
+		}
+	}
+	{
+		//<source_info:C:/Users/harry/Touhou Sanctuary ios/Assets/_Project/Scripts/UI/StartFlow.cs:158>
+		StartFlow_tBA90E79E8709679D2C9E43AAA76501B6E2D382A8* L_42 = V_1;
+		StartFlow_tBA90E79E8709679D2C9E43AAA76501B6E2D382A8* L_43 = V_1;
+		NullCheck(L_43);
+		Coroutine_t85EA685566A254C23F3FD77AB5BDFFFF8799596B* L_44 = L_43->___prayBlinkRoutine;
+		NullCheck(L_42);
+		MonoBehaviour_StopCoroutine_mB0FC91BE84203BD8E360B3FBAE5B958B4C5ED22A(L_42, L_44, NULL);
+	}
+
+IL_0124:
+	{
+		//<source_info:C:/Users/harry/Touhou Sanctuary ios/Assets/_Project/Scripts/UI/StartFlow.cs:159>
+		StartFlow_tBA90E79E8709679D2C9E43AAA76501B6E2D382A8* L_45 = V_1;
+		StartFlow_tBA90E79E8709679D2C9E43AAA76501B6E2D382A8* L_46 = V_1;
+		StartFlow_tBA90E79E8709679D2C9E43AAA76501B6E2D382A8* L_47 = V_1;
+		NullCheck(L_47);
+		RuntimeObject* L_48;
+		L_48 = StartFlow_BlinkPrayText_m2D65478EB3EF36DBBAB3069473931BAB10EF6666(L_47, NULL);
+		NullCheck(L_46);
+		Coroutine_t85EA685566A254C23F3FD77AB5BDFFFF8799596B* L_49;
+		L_49 = MonoBehaviour_StartCoroutine_m4CAFF732AA28CD3BDC5363B44A863575530EC812(L_46, L_48, NULL);
+		NullCheck(L_45);
+		L_45->___prayBlinkRoutine = L_49;
+		Il2CppCodeGenWriteBarrier((void**)(&L_45->___prayBlinkRoutine), (void*)L_49);
+		//<source_info:C:/Users/harry/Touhou Sanctuary ios/Assets/_Project/Scripts/UI/StartFlow.cs:162>
+		StartFlow_tBA90E79E8709679D2C9E43AAA76501B6E2D382A8* L_50 = V_1;
+		NullCheck(L_50);
+		SceneFader_t41A0B4278C6BCDB89DEB66C032DF3623F7693E70* L_51 = L_50->___fader;
+		il2cpp_codegen_runtime_class_init_inline(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
+		bool L_52;
+		L_52 = Object_op_Implicit_m93896EF7D68FA113C42D3FE2BC6F661FC7EF514A(L_51, NULL);
+		if (!L_52)
+		{
+			goto IL_0173;
+		}
+	}
+	{
+		//<source_info:C:/Users/harry/Touhou Sanctuary ios/Assets/_Project/Scripts/UI/StartFlow.cs:162>
+		StartFlow_tBA90E79E8709679D2C9E43AAA76501B6E2D382A8* L_53 = V_1;
+		NullCheck(L_53);
+		SceneFader_t41A0B4278C6BCDB89DEB66C032DF3623F7693E70* L_54 = L_53->___fader;
+		NullCheck(L_54);
+		RuntimeObject* L_55;
+		L_55 = SceneFader_Fade_mE05B7F1E1A6A8D88EB0798136F7DA0ADD615DC1B(L_54, (1.0f), (0.0f), (0.400000006f), NULL);
+		__this->___U3CU3E2__current = L_55;
+		Il2CppCodeGenWriteBarrier((void**)(&__this->___U3CU3E2__current), (void*)L_55);
+		__this->___U3CU3E1__state = 2;
+		return (bool)1;
+	}
+
+IL_016c:
+	{
+		__this->___U3CU3E1__state = (-1);
+	}
+
+IL_0173:
+	{
+		//<source_info:C:/Users/harry/Touhou Sanctuary ios/Assets/_Project/Scripts/UI/StartFlow.cs:165>
+		StartFlow_tBA90E79E8709679D2C9E43AAA76501B6E2D382A8* L_56 = V_1;
+		NullCheck(L_56);
+		String_t* L_57 = L_56->___nextSceneName;
+		il2cpp_codegen_runtime_class_init_inline(SceneManager_tA0EF56A88ACA4A15731AF7FDC10A869FA4C698FA_il2cpp_TypeInfo_var);
+		AsyncOperation_tD2789250E4B098DEDA92B366A577E500A92D2D3C* L_58;
+		L_58 = SceneManager_LoadSceneAsync_m29D55D2C6CB7A019B26DA3F44C0881FF6AC491EC(L_57, 0, NULL);
+		__this->___U3CopU3E5__2 = L_58;
+		Il2CppCodeGenWriteBarrier((void**)(&__this->___U3CopU3E5__2), (void*)L_58);
+		//<source_info:C:/Users/harry/Touhou Sanctuary ios/Assets/_Project/Scripts/UI/StartFlow.cs:166>
+		AsyncOperation_tD2789250E4B098DEDA92B366A577E500A92D2D3C* L_59 = __this->___U3CopU3E5__2;
+		NullCheck(L_59);
+		AsyncOperation_set_allowSceneActivation_mBD94FAB342455508CD7962D3CED490C64AF74522(L_59, (bool)0, NULL);
+		goto IL_01da;
+	}
+
+IL_0193:
+	{
+		//<source_info:C:/Users/harry/Touhou Sanctuary ios/Assets/_Project/Scripts/UI/StartFlow.cs:170>
+		AsyncOperation_tD2789250E4B098DEDA92B366A577E500A92D2D3C* L_60 = __this->___U3CopU3E5__2;
+		NullCheck(L_60);
+		float L_61;
+		L_61 = AsyncOperation_get_progress_mF3B2837C1A5DDF3C2F7A3BA1E449DD4C71C632EE(L_60, NULL);
+		float L_62;
+		L_62 = Mathf_Clamp01_mA7E048DBDA832D399A581BE4D6DED9FA44CE0F14_inline(((float)(L_61/(0.899999976f))), NULL);
+		V_2 = L_62;
+		//<source_info:C:/Users/harry/Touhou Sanctuary ios/Assets/_Project/Scripts/UI/StartFlow.cs:171>
+		StartFlow_tBA90E79E8709679D2C9E43AAA76501B6E2D382A8* L_63 = V_1;
+		NullCheck(L_63);
+		Slider_t87EA570E3D6556CABF57456C2F3873FFD86E652F* L_64 = L_63->___loadingBar;
+		il2cpp_codegen_runtime_class_init_inline(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
+		bool L_65;
+		L_65 = Object_op_Implicit_m93896EF7D68FA113C42D3FE2BC6F661FC7EF514A(L_64, NULL);
+		if (!L_65)
+		{
+			goto IL_01c3;
+		}
+	}
+	{
+		//<source_info:C:/Users/harry/Touhou Sanctuary ios/Assets/_Project/Scripts/UI/StartFlow.cs:171>
+		StartFlow_tBA90E79E8709679D2C9E43AAA76501B6E2D382A8* L_66 = V_1;
+		NullCheck(L_66);
+		Slider_t87EA570E3D6556CABF57456C2F3873FFD86E652F* L_67 = L_66->___loadingBar;
+		float L_68 = V_2;
+		NullCheck(L_67);
+		VirtualActionInvoker1< float >::Invoke(47, L_67, L_68);
+	}
+
+IL_01c3:
+	{
+		//<source_info:C:/Users/harry/Touhou Sanctuary ios/Assets/_Project/Scripts/UI/StartFlow.cs:172>
+		__this->___U3CU3E2__current = NULL;
+		Il2CppCodeGenWriteBarrier((void**)(&__this->___U3CU3E2__current), (void*)NULL);
+		__this->___U3CU3E1__state = 3;
+		return (bool)1;
+	}
+
+IL_01d3:
+	{
+		__this->___U3CU3E1__state = (-1);
+	}
+
+IL_01da:
+	{
+		//<source_info:C:/Users/harry/Touhou Sanctuary ios/Assets/_Project/Scripts/UI/StartFlow.cs:168>
+		AsyncOperation_tD2789250E4B098DEDA92B366A577E500A92D2D3C* L_69 = __this->___U3CopU3E5__2;
+		NullCheck(L_69);
+		float L_70;
+		L_70 = AsyncOperation_get_progress_mF3B2837C1A5DDF3C2F7A3BA1E449DD4C71C632EE(L_69, NULL);
+		if ((((float)L_70) < ((float)(0.899999976f))))
+		{
+			goto IL_0193;
+		}
+	}
+	{
+		//<source_info:C:/Users/harry/Touhou Sanctuary ios/Assets/_Project/Scripts/UI/StartFlow.cs:176>
+		StartFlow_tBA90E79E8709679D2C9E43AAA76501B6E2D382A8* L_71 = V_1;
+		NullCheck(L_71);
+		Slider_t87EA570E3D6556CABF57456C2F3873FFD86E652F* L_72 = L_71->___loadingBar;
+		il2cpp_codegen_runtime_class_init_inline(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
+		bool L_73;
+		L_73 = Object_op_Implicit_m93896EF7D68FA113C42D3FE2BC6F661FC7EF514A(L_72, NULL);
+		if (!L_73)
+		{
+			goto IL_0209;
+		}
+	}
+	{
+		//<source_info:C:/Users/harry/Touhou Sanctuary ios/Assets/_Project/Scripts/UI/StartFlow.cs:176>
+		StartFlow_tBA90E79E8709679D2C9E43AAA76501B6E2D382A8* L_74 = V_1;
+		NullCheck(L_74);
+		Slider_t87EA570E3D6556CABF57456C2F3873FFD86E652F* L_75 = L_74->___loadingBar;
+		NullCheck(L_75);
+		VirtualActionInvoker1< float >::Invoke(47, L_75, (1.0f));
+	}
+
+IL_0209:
+	{
+		//<source_info:C:/Users/harry/Touhou Sanctuary ios/Assets/_Project/Scripts/UI/StartFlow.cs:177>
+		WaitForSecondsRealtime_tA8CE0AAB4B0C872B843E7973637037D17682BA01* L_76 = (WaitForSecondsRealtime_tA8CE0AAB4B0C872B843E7973637037D17682BA01*)il2cpp_codegen_object_new(WaitForSecondsRealtime_tA8CE0AAB4B0C872B843E7973637037D17682BA01_il2cpp_TypeInfo_var);
+		WaitForSecondsRealtime__ctor_mBFC1E4F0E042D5EC6E7EEB211A2FE5193A8F6D6F(L_76, (0.300000012f), NULL);
+		__this->___U3CU3E2__current = L_76;
+		Il2CppCodeGenWriteBarrier((void**)(&__this->___U3CU3E2__current), (void*)L_76);
+		__this->___U3CU3E1__state = 4;
+		return (bool)1;
+	}
+
+IL_0222:
+	{
+		__this->___U3CU3E1__state = (-1);
+		//<source_info:C:/Users/harry/Touhou Sanctuary ios/Assets/_Project/Scripts/UI/StartFlow.cs:180>
+		StartFlow_tBA90E79E8709679D2C9E43AAA76501B6E2D382A8* L_77 = V_1;
+		NullCheck(L_77);
+		SceneFader_t41A0B4278C6BCDB89DEB66C032DF3623F7693E70* L_78 = L_77->___fader;
+		il2cpp_codegen_runtime_class_init_inline(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
+		bool L_79;
+		L_79 = Object_op_Implicit_m93896EF7D68FA113C42D3FE2BC6F661FC7EF514A(L_78, NULL);
+		if (!L_79)
+		{
+			goto IL_0266;
+		}
+	}
+	{
+		//<source_info:C:/Users/harry/Touhou Sanctuary ios/Assets/_Project/Scripts/UI/StartFlow.cs:180>
+		StartFlow_tBA90E79E8709679D2C9E43AAA76501B6E2D382A8* L_80 = V_1;
+		NullCheck(L_80);
+		SceneFader_t41A0B4278C6BCDB89DEB66C032DF3623F7693E70* L_81 = L_80->___fader;
+		NullCheck(L_81);
+		RuntimeObject* L_82;
+		L_82 = SceneFader_Fade_mE05B7F1E1A6A8D88EB0798136F7DA0ADD615DC1B(L_81, (0.0f), (1.0f), (0.400000006f), NULL);
+		__this->___U3CU3E2__current = L_82;
+		Il2CppCodeGenWriteBarrier((void**)(&__this->___U3CU3E2__current), (void*)L_82);
+		__this->___U3CU3E1__state = 5;
+		return (bool)1;
+	}
+
+IL_025f:
+	{
+		__this->___U3CU3E1__state = (-1);
+	}
+
+IL_0266:
+	{
+		//<source_info:C:/Users/harry/Touhou Sanctuary ios/Assets/_Project/Scripts/UI/StartFlow.cs:182>
+		StartFlow_tBA90E79E8709679D2C9E43AAA76501B6E2D382A8* L_83 = V_1;
+		NullCheck(L_83);
+		Coroutine_t85EA685566A254C23F3FD77AB5BDFFFF8799596B* L_84 = L_83->___prayBlinkRoutine;
+		if (!L_84)
+		{
+			goto IL_027a;
+		}
+	}
+	{
+		//<source_info:C:/Users/harry/Touhou Sanctuary ios/Assets/_Project/Scripts/UI/StartFlow.cs:182>
+		StartFlow_tBA90E79E8709679D2C9E43AAA76501B6E2D382A8* L_85 = V_1;
+		StartFlow_tBA90E79E8709679D2C9E43AAA76501B6E2D382A8* L_86 = V_1;
+		NullCheck(L_86);
+		Coroutine_t85EA685566A254C23F3FD77AB5BDFFFF8799596B* L_87 = L_86->___prayBlinkRoutine;
+		NullCheck(L_85);
+		MonoBehaviour_StopCoroutine_mB0FC91BE84203BD8E360B3FBAE5B958B4C5ED22A(L_85, L_87, NULL);
+	}
+
+IL_027a:
+	{
+		//<source_info:C:/Users/harry/Touhou Sanctuary ios/Assets/_Project/Scripts/UI/StartFlow.cs:185>
+		AsyncOperation_tD2789250E4B098DEDA92B366A577E500A92D2D3C* L_88 = __this->___U3CopU3E5__2;
+		NullCheck(L_88);
+		AsyncOperation_set_allowSceneActivation_mBD94FAB342455508CD7962D3CED490C64AF74522(L_88, (bool)1, NULL);
+		//<source_info:C:/Users/harry/Touhou Sanctuary ios/Assets/_Project/Scripts/UI/StartFlow.cs:186>
+		return (bool)0;
+	}
+}
+// Method Definition Index: 87843
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* U3CGoNextU3Ed__22_System_Collections_Generic_IEnumeratorU3CSystem_ObjectU3E_get_Current_mB2C8D853E3FB75B0D5BF8BF7170689A8921B75D2 (U3CGoNextU3Ed__22_t7319DA8DECC04745C584A5B2DCA591FAE8B8A27C* __this, const RuntimeMethod* method) 
+{
+	{
+		RuntimeObject* L_0 = __this->___U3CU3E2__current;
+		return L_0;
+	}
+}
+// Method Definition Index: 87844
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CGoNextU3Ed__22_System_Collections_IEnumerator_Reset_mB8C3195EF0C38494C2D532593A11A2B935BCC1BD (U3CGoNextU3Ed__22_t7319DA8DECC04745C584A5B2DCA591FAE8B8A27C* __this, const RuntimeMethod* method) 
+{
+	{
+		NotSupportedException_t1429765983D409BD2986508963C98D214E4EBF4A* L_0 = (NotSupportedException_t1429765983D409BD2986508963C98D214E4EBF4A*)il2cpp_codegen_object_new(((RuntimeClass*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&NotSupportedException_t1429765983D409BD2986508963C98D214E4EBF4A_il2cpp_TypeInfo_var)));
+		NotSupportedException__ctor_m1398D0CDE19B36AA3DE9392879738C1EA2439CDF(L_0, NULL);
+		IL2CPP_RAISE_MANAGED_EXCEPTION(L_0, ((RuntimeMethod*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&U3CGoNextU3Ed__22_System_Collections_IEnumerator_Reset_mB8C3195EF0C38494C2D532593A11A2B935BCC1BD_RuntimeMethod_var)));
+	}
+}
+// Method Definition Index: 87845
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* U3CGoNextU3Ed__22_System_Collections_IEnumerator_get_Current_mCE85074405A45C46F2CAFB568CE5F31D0C8B9A3B (U3CGoNextU3Ed__22_t7319DA8DECC04745C584A5B2DCA591FAE8B8A27C* __this, const RuntimeMethod* method) 
+{
+	{
+		RuntimeObject* L_0 = __this->___U3CU3E2__current;
+		return L_0;
+	}
+}
+#ifdef __clang__
+#pragma clang diagnostic pop
+#endif
+#ifdef __clang__
+#pragma clang diagnostic push
+#pragma clang diagnostic ignored "-Winvalid-offsetof"
+#pragma clang diagnostic ignored "-Wunused-variable"
+#endif
+// Method Definition Index: 87846
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CRunSplashFlowU3Ed__21__ctor_m6FD5DC6E218DFDBBA5C296BE5F072E26F72D66E2 (U3CRunSplashFlowU3Ed__21_t3F2A046A51C3E0975FFD681C210861E26EB003EC* __this, int32_t ___0_U3CU3E1__state, const RuntimeMethod* method) 
+{
+	{
+		Object__ctor_mE837C6B9FA8C6D5D109F4B2EC885D79919AC0EA2(__this, NULL);
+		int32_t L_0 = ___0_U3CU3E1__state;
+		__this->___U3CU3E1__state = L_0;
+		return;
+	}
+}
+// Method Definition Index: 87847
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CRunSplashFlowU3Ed__21_System_IDisposable_Dispose_mDF4435B7135059AC62B9B267DE62B9DB2D2CCA6A (U3CRunSplashFlowU3Ed__21_t3F2A046A51C3E0975FFD681C210861E26EB003EC* __this, const RuntimeMethod* method) 
+{
+	{
+		return;
+	}
+}
+// Method Definition Index: 87848
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool U3CRunSplashFlowU3Ed__21_MoveNext_m2631645613D6009AB1F6B96E73FA1E87223E9142 (U3CRunSplashFlowU3Ed__21_t3F2A046A51C3E0975FFD681C210861E26EB003EC* __this, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&WaitForSecondsRealtime_tA8CE0AAB4B0C872B843E7973637037D17682BA01_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	int32_t V_0 = 0;
+	StartFlow_tBA90E79E8709679D2C9E43AAA76501B6E2D382A8* V_1 = NULL;
+	{
+		int32_t L_0 = __this->___U3CU3E1__state;
+		V_0 = L_0;
+		StartFlow_tBA90E79E8709679D2C9E43AAA76501B6E2D382A8* L_1 = __this->___U3CU3E4__this;
+		V_1 = L_1;
+		int32_t L_2 = V_0;
+		switch (L_2)
+		{
+			case 0:
+			{
+				goto IL_0036;
+			}
+			case 1:
+			{
+				goto IL_00b0;
+			}
+			case 2:
+			{
+				goto IL_00d1;
+			}
+			case 3:
+			{
+				goto IL_010f;
+			}
+			case 4:
+			{
+				goto IL_0189;
+			}
+			case 5:
+			{
+				goto IL_01aa;
+			}
+			case 6:
+			{
+				goto IL_01e8;
+			}
+			case 7:
+			{
+				goto IL_0262;
+			}
+		}
+	}
+	{
+		return (bool)0;
+	}
+
+IL_0036:
+	{
+		__this->___U3CU3E1__state = (-1);
+		//<source_info:C:/Users/harry/Touhou Sanctuary ios/Assets/_Project/Scripts/UI/StartFlow.cs:119>
+		StartFlow_tBA90E79E8709679D2C9E43AAA76501B6E2D382A8* L_3 = V_1;
+		NullCheck(L_3);
+		Image_tBC1D03F63BF71132E9A5E472B8742F172A011E7E* L_4 = L_3->___splash01;
+		il2cpp_codegen_runtime_class_init_inline(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
+		bool L_5;
+		L_5 = Object_op_Implicit_m93896EF7D68FA113C42D3FE2BC6F661FC7EF514A(L_4, NULL);
+		if (!L_5)
+		{
+			goto IL_005b;
+		}
+	}
+	{
+		//<source_info:C:/Users/harry/Touhou Sanctuary ios/Assets/_Project/Scripts/UI/StartFlow.cs:119>
+		StartFlow_tBA90E79E8709679D2C9E43AAA76501B6E2D382A8* L_6 = V_1;
+		NullCheck(L_6);
+		Image_tBC1D03F63BF71132E9A5E472B8742F172A011E7E* L_7 = L_6->___splash01;
+		NullCheck(L_7);
+		GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* L_8;
+		L_8 = Component_get_gameObject_m57AEFBB14DB39EC476F740BA000E170355DE691B(L_7, NULL);
+		NullCheck(L_8);
+		GameObject_SetActive_m638E92E1E75E519E5B24CF150B08CA8E0CDFAB92(L_8, (bool)1, NULL);
+	}
+
+IL_005b:
+	{
+		//<source_info:C:/Users/harry/Touhou Sanctuary ios/Assets/_Project/Scripts/UI/StartFlow.cs:120>
+		StartFlow_tBA90E79E8709679D2C9E43AAA76501B6E2D382A8* L_9 = V_1;
+		NullCheck(L_9);
+		Image_tBC1D03F63BF71132E9A5E472B8742F172A011E7E* L_10 = L_9->___splash02;
+		il2cpp_codegen_runtime_class_init_inline(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
+		bool L_11;
+		L_11 = Object_op_Implicit_m93896EF7D68FA113C42D3FE2BC6F661FC7EF514A(L_10, NULL);
+		if (!L_11)
+		{
+			goto IL_0079;
+		}
+	}
+	{
+		//<source_info:C:/Users/harry/Touhou Sanctuary ios/Assets/_Project/Scripts/UI/StartFlow.cs:120>
+		StartFlow_tBA90E79E8709679D2C9E43AAA76501B6E2D382A8* L_12 = V_1;
+		NullCheck(L_12);
+		Image_tBC1D03F63BF71132E9A5E472B8742F172A011E7E* L_13 = L_12->___splash02;
+		NullCheck(L_13);
+		GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* L_14;
+		L_14 = Component_get_gameObject_m57AEFBB14DB39EC476F740BA000E170355DE691B(L_13, NULL);
+		NullCheck(L_14);
+		GameObject_SetActive_m638E92E1E75E519E5B24CF150B08CA8E0CDFAB92(L_14, (bool)0, NULL);
+	}
+
+IL_0079:
+	{
+		//<source_info:C:/Users/harry/Touhou Sanctuary ios/Assets/_Project/Scripts/UI/StartFlow.cs:122>
+		StartFlow_tBA90E79E8709679D2C9E43AAA76501B6E2D382A8* L_15 = V_1;
+		NullCheck(L_15);
+		SceneFader_t41A0B4278C6BCDB89DEB66C032DF3623F7693E70* L_16 = L_15->___fader;
+		il2cpp_codegen_runtime_class_init_inline(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
+		bool L_17;
+		L_17 = Object_op_Implicit_m93896EF7D68FA113C42D3FE2BC6F661FC7EF514A(L_16, NULL);
+		if (!L_17)
+		{
+			goto IL_00b7;
+		}
+	}
+	{
+		//<source_info:C:/Users/harry/Touhou Sanctuary ios/Assets/_Project/Scripts/UI/StartFlow.cs:122>
+		StartFlow_tBA90E79E8709679D2C9E43AAA76501B6E2D382A8* L_18 = V_1;
+		NullCheck(L_18);
+		SceneFader_t41A0B4278C6BCDB89DEB66C032DF3623F7693E70* L_19 = L_18->___fader;
+		StartFlow_tBA90E79E8709679D2C9E43AAA76501B6E2D382A8* L_20 = V_1;
+		NullCheck(L_20);
+		float L_21 = L_20->___fadeIn;
+		NullCheck(L_19);
+		RuntimeObject* L_22;
+		L_22 = SceneFader_Fade_mE05B7F1E1A6A8D88EB0798136F7DA0ADD615DC1B(L_19, (1.0f), (0.0f), L_21, NULL);
+		__this->___U3CU3E2__current = L_22;
+		Il2CppCodeGenWriteBarrier((void**)(&__this->___U3CU3E2__current), (void*)L_22);
+		__this->___U3CU3E1__state = 1;
+		return (bool)1;
+	}
+
+IL_00b0:
+	{
+		__this->___U3CU3E1__state = (-1);
+	}
+
+IL_00b7:
+	{
+		//<source_info:C:/Users/harry/Touhou Sanctuary ios/Assets/_Project/Scripts/UI/StartFlow.cs:123>
+		StartFlow_tBA90E79E8709679D2C9E43AAA76501B6E2D382A8* L_23 = V_1;
+		NullCheck(L_23);
+		float L_24 = L_23->___interval;
+		WaitForSecondsRealtime_tA8CE0AAB4B0C872B843E7973637037D17682BA01* L_25 = (WaitForSecondsRealtime_tA8CE0AAB4B0C872B843E7973637037D17682BA01*)il2cpp_codegen_object_new(WaitForSecondsRealtime_tA8CE0AAB4B0C872B843E7973637037D17682BA01_il2cpp_TypeInfo_var);
+		WaitForSecondsRealtime__ctor_mBFC1E4F0E042D5EC6E7EEB211A2FE5193A8F6D6F(L_25, L_24, NULL);
+		__this->___U3CU3E2__current = L_25;
+		Il2CppCodeGenWriteBarrier((void**)(&__this->___U3CU3E2__current), (void*)L_25);
+		__this->___U3CU3E1__state = 2;
+		return (bool)1;
+	}
+
+IL_00d1:
+	{
+		__this->___U3CU3E1__state = (-1);
+		//<source_info:C:/Users/harry/Touhou Sanctuary ios/Assets/_Project/Scripts/UI/StartFlow.cs:125>
+		StartFlow_tBA90E79E8709679D2C9E43AAA76501B6E2D382A8* L_26 = V_1;
+		NullCheck(L_26);
+		SceneFader_t41A0B4278C6BCDB89DEB66C032DF3623F7693E70* L_27 = L_26->___fader;
+		il2cpp_codegen_runtime_class_init_inline(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
+		bool L_28;
+		L_28 = Object_op_Implicit_m93896EF7D68FA113C42D3FE2BC6F661FC7EF514A(L_27, NULL);
+		if (!L_28)
+		{
+			goto IL_0116;
+		}
+	}
+	{
+		//<source_info:C:/Users/harry/Touhou Sanctuary ios/Assets/_Project/Scripts/UI/StartFlow.cs:125>
+		StartFlow_tBA90E79E8709679D2C9E43AAA76501B6E2D382A8* L_29 = V_1;
+		NullCheck(L_29);
+		SceneFader_t41A0B4278C6BCDB89DEB66C032DF3623F7693E70* L_30 = L_29->___fader;
+		StartFlow_tBA90E79E8709679D2C9E43AAA76501B6E2D382A8* L_31 = V_1;
+		NullCheck(L_31);
+		float L_32 = L_31->___between;
+		NullCheck(L_30);
+		RuntimeObject* L_33;
+		L_33 = SceneFader_Fade_mE05B7F1E1A6A8D88EB0798136F7DA0ADD615DC1B(L_30, (0.0f), (1.0f), L_32, NULL);
+		__this->___U3CU3E2__current = L_33;
+		Il2CppCodeGenWriteBarrier((void**)(&__this->___U3CU3E2__current), (void*)L_33);
+		__this->___U3CU3E1__state = 3;
+		return (bool)1;
+	}
+
+IL_010f:
+	{
+		__this->___U3CU3E1__state = (-1);
+	}
+
+IL_0116:
+	{
+		//<source_info:C:/Users/harry/Touhou Sanctuary ios/Assets/_Project/Scripts/UI/StartFlow.cs:127>
+		StartFlow_tBA90E79E8709679D2C9E43AAA76501B6E2D382A8* L_34 = V_1;
+		NullCheck(L_34);
+		Image_tBC1D03F63BF71132E9A5E472B8742F172A011E7E* L_35 = L_34->___splash01;
+		il2cpp_codegen_runtime_class_init_inline(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
+		bool L_36;
+		L_36 = Object_op_Implicit_m93896EF7D68FA113C42D3FE2BC6F661FC7EF514A(L_35, NULL);
+		if (!L_36)
+		{
+			goto IL_0134;
+		}
+	}
+	{
+		//<source_info:C:/Users/harry/Touhou Sanctuary ios/Assets/_Project/Scripts/UI/StartFlow.cs:127>
+		StartFlow_tBA90E79E8709679D2C9E43AAA76501B6E2D382A8* L_37 = V_1;
+		NullCheck(L_37);
+		Image_tBC1D03F63BF71132E9A5E472B8742F172A011E7E* L_38 = L_37->___splash01;
+		NullCheck(L_38);
+		GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* L_39;
+		L_39 = Component_get_gameObject_m57AEFBB14DB39EC476F740BA000E170355DE691B(L_38, NULL);
+		NullCheck(L_39);
+		GameObject_SetActive_m638E92E1E75E519E5B24CF150B08CA8E0CDFAB92(L_39, (bool)0, NULL);
+	}
+
+IL_0134:
+	{
+		//<source_info:C:/Users/harry/Touhou Sanctuary ios/Assets/_Project/Scripts/UI/StartFlow.cs:128>
+		StartFlow_tBA90E79E8709679D2C9E43AAA76501B6E2D382A8* L_40 = V_1;
+		NullCheck(L_40);
+		Image_tBC1D03F63BF71132E9A5E472B8742F172A011E7E* L_41 = L_40->___splash02;
+		il2cpp_codegen_runtime_class_init_inline(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
+		bool L_42;
+		L_42 = Object_op_Implicit_m93896EF7D68FA113C42D3FE2BC6F661FC7EF514A(L_41, NULL);
+		if (!L_42)
+		{
+			goto IL_0152;
+		}
+	}
+	{
+		//<source_info:C:/Users/harry/Touhou Sanctuary ios/Assets/_Project/Scripts/UI/StartFlow.cs:128>
+		StartFlow_tBA90E79E8709679D2C9E43AAA76501B6E2D382A8* L_43 = V_1;
+		NullCheck(L_43);
+		Image_tBC1D03F63BF71132E9A5E472B8742F172A011E7E* L_44 = L_43->___splash02;
+		NullCheck(L_44);
+		GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* L_45;
+		L_45 = Component_get_gameObject_m57AEFBB14DB39EC476F740BA000E170355DE691B(L_44, NULL);
+		NullCheck(L_45);
+		GameObject_SetActive_m638E92E1E75E519E5B24CF150B08CA8E0CDFAB92(L_45, (bool)1, NULL);
+	}
+
+IL_0152:
+	{
+		//<source_info:C:/Users/harry/Touhou Sanctuary ios/Assets/_Project/Scripts/UI/StartFlow.cs:130>
+		StartFlow_tBA90E79E8709679D2C9E43AAA76501B6E2D382A8* L_46 = V_1;
+		NullCheck(L_46);
+		SceneFader_t41A0B4278C6BCDB89DEB66C032DF3623F7693E70* L_47 = L_46->___fader;
+		il2cpp_codegen_runtime_class_init_inline(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
+		bool L_48;
+		L_48 = Object_op_Implicit_m93896EF7D68FA113C42D3FE2BC6F661FC7EF514A(L_47, NULL);
+		if (!L_48)
+		{
+			goto IL_0190;
+		}
+	}
+	{
+		//<source_info:C:/Users/harry/Touhou Sanctuary ios/Assets/_Project/Scripts/UI/StartFlow.cs:130>
+		StartFlow_tBA90E79E8709679D2C9E43AAA76501B6E2D382A8* L_49 = V_1;
+		NullCheck(L_49);
+		SceneFader_t41A0B4278C6BCDB89DEB66C032DF3623F7693E70* L_50 = L_49->___fader;
+		StartFlow_tBA90E79E8709679D2C9E43AAA76501B6E2D382A8* L_51 = V_1;
+		NullCheck(L_51);
+		float L_52 = L_51->___fadeIn;
+		NullCheck(L_50);
+		RuntimeObject* L_53;
+		L_53 = SceneFader_Fade_mE05B7F1E1A6A8D88EB0798136F7DA0ADD615DC1B(L_50, (1.0f), (0.0f), L_52, NULL);
+		__this->___U3CU3E2__current = L_53;
+		Il2CppCodeGenWriteBarrier((void**)(&__this->___U3CU3E2__current), (void*)L_53);
+		__this->___U3CU3E1__state = 4;
+		return (bool)1;
+	}
+
+IL_0189:
+	{
+		__this->___U3CU3E1__state = (-1);
+	}
+
+IL_0190:
+	{
+		//<source_info:C:/Users/harry/Touhou Sanctuary ios/Assets/_Project/Scripts/UI/StartFlow.cs:131>
+		StartFlow_tBA90E79E8709679D2C9E43AAA76501B6E2D382A8* L_54 = V_1;
+		NullCheck(L_54);
+		float L_55 = L_54->___interval;
+		WaitForSecondsRealtime_tA8CE0AAB4B0C872B843E7973637037D17682BA01* L_56 = (WaitForSecondsRealtime_tA8CE0AAB4B0C872B843E7973637037D17682BA01*)il2cpp_codegen_object_new(WaitForSecondsRealtime_tA8CE0AAB4B0C872B843E7973637037D17682BA01_il2cpp_TypeInfo_var);
+		WaitForSecondsRealtime__ctor_mBFC1E4F0E042D5EC6E7EEB211A2FE5193A8F6D6F(L_56, L_55, NULL);
+		__this->___U3CU3E2__current = L_56;
+		Il2CppCodeGenWriteBarrier((void**)(&__this->___U3CU3E2__current), (void*)L_56);
+		__this->___U3CU3E1__state = 5;
+		return (bool)1;
+	}
+
+IL_01aa:
+	{
+		__this->___U3CU3E1__state = (-1);
+		//<source_info:C:/Users/harry/Touhou Sanctuary ios/Assets/_Project/Scripts/UI/StartFlow.cs:133>
+		StartFlow_tBA90E79E8709679D2C9E43AAA76501B6E2D382A8* L_57 = V_1;
+		NullCheck(L_57);
+		SceneFader_t41A0B4278C6BCDB89DEB66C032DF3623F7693E70* L_58 = L_57->___fader;
+		il2cpp_codegen_runtime_class_init_inline(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
+		bool L_59;
+		L_59 = Object_op_Implicit_m93896EF7D68FA113C42D3FE2BC6F661FC7EF514A(L_58, NULL);
+		if (!L_59)
+		{
+			goto IL_01ef;
+		}
+	}
+	{
+		//<source_info:C:/Users/harry/Touhou Sanctuary ios/Assets/_Project/Scripts/UI/StartFlow.cs:133>
+		StartFlow_tBA90E79E8709679D2C9E43AAA76501B6E2D382A8* L_60 = V_1;
+		NullCheck(L_60);
+		SceneFader_t41A0B4278C6BCDB89DEB66C032DF3623F7693E70* L_61 = L_60->___fader;
+		StartFlow_tBA90E79E8709679D2C9E43AAA76501B6E2D382A8* L_62 = V_1;
+		NullCheck(L_62);
+		float L_63 = L_62->___between;
+		NullCheck(L_61);
+		RuntimeObject* L_64;
+		L_64 = SceneFader_Fade_mE05B7F1E1A6A8D88EB0798136F7DA0ADD615DC1B(L_61, (0.0f), (1.0f), L_63, NULL);
+		__this->___U3CU3E2__current = L_64;
+		Il2CppCodeGenWriteBarrier((void**)(&__this->___U3CU3E2__current), (void*)L_64);
+		__this->___U3CU3E1__state = 6;
+		return (bool)1;
+	}
+
+IL_01e8:
+	{
+		__this->___U3CU3E1__state = (-1);
+	}
+
+IL_01ef:
+	{
+		//<source_info:C:/Users/harry/Touhou Sanctuary ios/Assets/_Project/Scripts/UI/StartFlow.cs:135>
+		StartFlow_tBA90E79E8709679D2C9E43AAA76501B6E2D382A8* L_65 = V_1;
+		NullCheck(L_65);
+		RectTransform_t6C5DA5E41A89E0F488B001E45E58963480E543A5* L_66 = L_65->___splashRoot;
+		il2cpp_codegen_runtime_class_init_inline(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
+		bool L_67;
+		L_67 = Object_op_Implicit_m93896EF7D68FA113C42D3FE2BC6F661FC7EF514A(L_66, NULL);
+		if (!L_67)
+		{
+			goto IL_020d;
+		}
+	}
+	{
+		//<source_info:C:/Users/harry/Touhou Sanctuary ios/Assets/_Project/Scripts/UI/StartFlow.cs:135>
+		StartFlow_tBA90E79E8709679D2C9E43AAA76501B6E2D382A8* L_68 = V_1;
+		NullCheck(L_68);
+		RectTransform_t6C5DA5E41A89E0F488B001E45E58963480E543A5* L_69 = L_68->___splashRoot;
+		NullCheck(L_69);
+		GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* L_70;
+		L_70 = Component_get_gameObject_m57AEFBB14DB39EC476F740BA000E170355DE691B(L_69, NULL);
+		NullCheck(L_70);
+		GameObject_SetActive_m638E92E1E75E519E5B24CF150B08CA8E0CDFAB92(L_70, (bool)0, NULL);
+	}
+
+IL_020d:
+	{
+		//<source_info:C:/Users/harry/Touhou Sanctuary ios/Assets/_Project/Scripts/UI/StartFlow.cs:136>
+		StartFlow_tBA90E79E8709679D2C9E43AAA76501B6E2D382A8* L_71 = V_1;
+		NullCheck(L_71);
+		RectTransform_t6C5DA5E41A89E0F488B001E45E58963480E543A5* L_72 = L_71->___startRoot;
+		il2cpp_codegen_runtime_class_init_inline(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
+		bool L_73;
+		L_73 = Object_op_Implicit_m93896EF7D68FA113C42D3FE2BC6F661FC7EF514A(L_72, NULL);
+		if (!L_73)
+		{
+			goto IL_022b;
+		}
+	}
+	{
+		//<source_info:C:/Users/harry/Touhou Sanctuary ios/Assets/_Project/Scripts/UI/StartFlow.cs:136>
+		StartFlow_tBA90E79E8709679D2C9E43AAA76501B6E2D382A8* L_74 = V_1;
+		NullCheck(L_74);
+		RectTransform_t6C5DA5E41A89E0F488B001E45E58963480E543A5* L_75 = L_74->___startRoot;
+		NullCheck(L_75);
+		GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* L_76;
+		L_76 = Component_get_gameObject_m57AEFBB14DB39EC476F740BA000E170355DE691B(L_75, NULL);
+		NullCheck(L_76);
+		GameObject_SetActive_m638E92E1E75E519E5B24CF150B08CA8E0CDFAB92(L_76, (bool)1, NULL);
+	}
+
+IL_022b:
+	{
+		//<source_info:C:/Users/harry/Touhou Sanctuary ios/Assets/_Project/Scripts/UI/StartFlow.cs:138>
+		StartFlow_tBA90E79E8709679D2C9E43AAA76501B6E2D382A8* L_77 = V_1;
+		NullCheck(L_77);
+		SceneFader_t41A0B4278C6BCDB89DEB66C032DF3623F7693E70* L_78 = L_77->___fader;
+		il2cpp_codegen_runtime_class_init_inline(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
+		bool L_79;
+		L_79 = Object_op_Implicit_m93896EF7D68FA113C42D3FE2BC6F661FC7EF514A(L_78, NULL);
+		if (!L_79)
+		{
+			goto IL_0269;
+		}
+	}
+	{
+		//<source_info:C:/Users/harry/Touhou Sanctuary ios/Assets/_Project/Scripts/UI/StartFlow.cs:138>
+		StartFlow_tBA90E79E8709679D2C9E43AAA76501B6E2D382A8* L_80 = V_1;
+		NullCheck(L_80);
+		SceneFader_t41A0B4278C6BCDB89DEB66C032DF3623F7693E70* L_81 = L_80->___fader;
+		StartFlow_tBA90E79E8709679D2C9E43AAA76501B6E2D382A8* L_82 = V_1;
+		NullCheck(L_82);
+		float L_83 = L_82->___startIn;
+		NullCheck(L_81);
+		RuntimeObject* L_84;
+		L_84 = SceneFader_Fade_mE05B7F1E1A6A8D88EB0798136F7DA0ADD615DC1B(L_81, (1.0f), (0.0f), L_83, NULL);
+		__this->___U3CU3E2__current = L_84;
+		Il2CppCodeGenWriteBarrier((void**)(&__this->___U3CU3E2__current), (void*)L_84);
+		__this->___U3CU3E1__state = 7;
+		return (bool)1;
+	}
+
+IL_0262:
+	{
+		__this->___U3CU3E1__state = (-1);
+	}
+
+IL_0269:
+	{
+		//<source_info:C:/Users/harry/Touhou Sanctuary ios/Assets/_Project/Scripts/UI/StartFlow.cs:139>
+		return (bool)0;
+	}
+}
+// Method Definition Index: 87849
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* U3CRunSplashFlowU3Ed__21_System_Collections_Generic_IEnumeratorU3CSystem_ObjectU3E_get_Current_m6B8E143A21ED28A6CA9E0D34A2C0ADE4F6D15CB8 (U3CRunSplashFlowU3Ed__21_t3F2A046A51C3E0975FFD681C210861E26EB003EC* __this, const RuntimeMethod* method) 
+{
+	{
+		RuntimeObject* L_0 = __this->___U3CU3E2__current;
+		return L_0;
+	}
+}
+// Method Definition Index: 87850
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CRunSplashFlowU3Ed__21_System_Collections_IEnumerator_Reset_m128E042FD84599E1B79A052F85479B626BDBF88C (U3CRunSplashFlowU3Ed__21_t3F2A046A51C3E0975FFD681C210861E26EB003EC* __this, const RuntimeMethod* method) 
+{
+	{
+		NotSupportedException_t1429765983D409BD2986508963C98D214E4EBF4A* L_0 = (NotSupportedException_t1429765983D409BD2986508963C98D214E4EBF4A*)il2cpp_codegen_object_new(((RuntimeClass*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&NotSupportedException_t1429765983D409BD2986508963C98D214E4EBF4A_il2cpp_TypeInfo_var)));
+		NotSupportedException__ctor_m1398D0CDE19B36AA3DE9392879738C1EA2439CDF(L_0, NULL);
+		IL2CPP_RAISE_MANAGED_EXCEPTION(L_0, ((RuntimeMethod*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&U3CRunSplashFlowU3Ed__21_System_Collections_IEnumerator_Reset_m128E042FD84599E1B79A052F85479B626BDBF88C_RuntimeMethod_var)));
+	}
+}
+// Method Definition Index: 87851
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* U3CRunSplashFlowU3Ed__21_System_Collections_IEnumerator_get_Current_m3371CDA0D16A62E33672D5DB481AB5312E547800 (U3CRunSplashFlowU3Ed__21_t3F2A046A51C3E0975FFD681C210861E26EB003EC* __this, const RuntimeMethod* method) 
+{
+	{
+		RuntimeObject* L_0 = __this->___U3CU3E2__current;
+		return L_0;
+	}
+}
+#ifdef __clang__
+#pragma clang diagnostic pop
+#endif
+#ifdef __clang__
+#pragma clang diagnostic push
+#pragma clang diagnostic ignored "-Winvalid-offsetof"
+#pragma clang diagnostic ignored "-Wunused-variable"
+#endif
+// Method Definition Index: 87852
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void TapFX_Awake_m76130DFE762002B0D6A64A6860C39118EC3E48C6 (TapFX_t123805582160BE88FC13C2756F1EB7AD79D02673* __this, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Component_GetComponent_TisImage_tBC1D03F63BF71132E9A5E472B8742F172A011E7E_mE74EE63C85A63FC34DCFC631BC229207B420BC79_RuntimeMethod_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Component_GetComponent_TisRectTransform_t6C5DA5E41A89E0F488B001E45E58963480E543A5_m0640480E7E38BB88B0D1F6AD59E697C8EE6AAFA4_RuntimeMethod_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	{
+		//<source_info:C:/Users/harry/Touhou Sanctuary ios/Assets/_Project/Scripts/UI/TapFX.cs:43>
+		Image_tBC1D03F63BF71132E9A5E472B8742F172A011E7E* L_0;
+		L_0 = Component_GetComponent_TisImage_tBC1D03F63BF71132E9A5E472B8742F172A011E7E_mE74EE63C85A63FC34DCFC631BC229207B420BC79(__this, Component_GetComponent_TisImage_tBC1D03F63BF71132E9A5E472B8742F172A011E7E_mE74EE63C85A63FC34DCFC631BC229207B420BC79_RuntimeMethod_var);
+		__this->___img = L_0;
+		Il2CppCodeGenWriteBarrier((void**)(&__this->___img), (void*)L_0);
+		//<source_info:C:/Users/harry/Touhou Sanctuary ios/Assets/_Project/Scripts/UI/TapFX.cs:44>
+		RectTransform_t6C5DA5E41A89E0F488B001E45E58963480E543A5* L_1;
+		L_1 = Component_GetComponent_TisRectTransform_t6C5DA5E41A89E0F488B001E45E58963480E543A5_m0640480E7E38BB88B0D1F6AD59E697C8EE6AAFA4(__this, Component_GetComponent_TisRectTransform_t6C5DA5E41A89E0F488B001E45E58963480E543A5_m0640480E7E38BB88B0D1F6AD59E697C8EE6AAFA4_RuntimeMethod_var);
+		__this->___rt = L_1;
+		Il2CppCodeGenWriteBarrier((void**)(&__this->___rt), (void*)L_1);
+		//<source_info:C:/Users/harry/Touhou Sanctuary ios/Assets/_Project/Scripts/UI/TapFX.cs:46>
+		Image_tBC1D03F63BF71132E9A5E472B8742F172A011E7E* L_2 = __this->___img;
+		il2cpp_codegen_runtime_class_init_inline(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
+		bool L_3;
+		L_3 = Object_op_Inequality_mD0BE578448EAA61948F25C32F8DD55AB1F778602(L_2, (Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C*)NULL, NULL);
+		if (!L_3)
+		{
+			goto IL_0032;
+		}
+	}
+	{
+		//<source_info:C:/Users/harry/Touhou Sanctuary ios/Assets/_Project/Scripts/UI/TapFX.cs:49>
+		Image_tBC1D03F63BF71132E9A5E472B8742F172A011E7E* L_4 = __this->___img;
+		NullCheck(L_4);
+		VirtualActionInvoker1< bool >::Invoke(25, L_4, (bool)0);
+	}
+
+IL_0032:
+	{
+		//<source_info:C:/Users/harry/Touhou Sanctuary ios/Assets/_Project/Scripts/UI/TapFX.cs:51>
+		return;
+	}
+}
+// Method Definition Index: 87853
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void TapFX_Play_mD37072A7C65036310AA34B0FE831132BA592FF41 (TapFX_t123805582160BE88FC13C2756F1EB7AD79D02673* __this, float ___0_life, float ___1_spin, float ___2_startScale, float ___3_endScale, float ___4_minAlpha, float ___5_maxAlpha, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	{
+		//<source_info:C:/Users/harry/Touhou Sanctuary ios/Assets/_Project/Scripts/UI/TapFX.cs:58>
+		float L_0 = ___0_life;
+		float L_1;
+		L_1 = Mathf_Max_mF5379E63D2BBAC76D090748695D833934F8AD051_inline((0.00999999978f), L_0, NULL);
+		__this->___life = L_1;
+		//<source_info:C:/Users/harry/Touhou Sanctuary ios/Assets/_Project/Scripts/UI/TapFX.cs:59>
+		float L_2 = ___1_spin;
+		__this->___spin = L_2;
+		//<source_info:C:/Users/harry/Touhou Sanctuary ios/Assets/_Project/Scripts/UI/TapFX.cs:60>
+		float L_3 = ___2_startScale;
+		__this->___startScale = L_3;
+		//<source_info:C:/Users/harry/Touhou Sanctuary ios/Assets/_Project/Scripts/UI/TapFX.cs:61>
+		float L_4 = ___3_endScale;
+		__this->___endScale = L_4;
+		//<source_info:C:/Users/harry/Touhou Sanctuary ios/Assets/_Project/Scripts/UI/TapFX.cs:64>
+		__this->___minAlpha = (0.0f);
+		//<source_info:C:/Users/harry/Touhou Sanctuary ios/Assets/_Project/Scripts/UI/TapFX.cs:65>
+		float L_5 = ___5_maxAlpha;
+		__this->___maxAlpha = L_5;
+		//<source_info:C:/Users/harry/Touhou Sanctuary ios/Assets/_Project/Scripts/UI/TapFX.cs:67>
+		float L_6 = __this->___life;
+		__this->___timer = L_6;
+		//<source_info:C:/Users/harry/Touhou Sanctuary ios/Assets/_Project/Scripts/UI/TapFX.cs:69>
+		RectTransform_t6C5DA5E41A89E0F488B001E45E58963480E543A5* L_7 = __this->___rt;
+		il2cpp_codegen_runtime_class_init_inline(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
+		bool L_8;
+		L_8 = Object_op_Inequality_mD0BE578448EAA61948F25C32F8DD55AB1F778602(L_7, (Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C*)NULL, NULL);
+		if (!L_8)
+		{
+			goto IL_006a;
+		}
+	}
+	{
+		//<source_info:C:/Users/harry/Touhou Sanctuary ios/Assets/_Project/Scripts/UI/TapFX.cs:69>
+		RectTransform_t6C5DA5E41A89E0F488B001E45E58963480E543A5* L_9 = __this->___rt;
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_10;
+		L_10 = Vector3_get_one_mC9B289F1E15C42C597180C9FE6FB492495B51D02_inline(NULL);
+		float L_11 = ___2_startScale;
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_12;
+		L_12 = Vector3_op_Multiply_m87BA7C578F96C8E49BB07088DAAC4649F83B0353_inline(L_10, L_11, NULL);
+		NullCheck(L_9);
+		Transform_set_localScale_mBA79E811BAF6C47B80FF76414C12B47B3CD03633(L_9, L_12, NULL);
+	}
+
+IL_006a:
+	{
+		//<source_info:C:/Users/harry/Touhou Sanctuary ios/Assets/_Project/Scripts/UI/TapFX.cs:70>
+		float L_13 = ___5_maxAlpha;
+		TapFX_SetAlpha_m954F041CED3FB17008140E77CA3B1E9F0850E033(__this, L_13, NULL);
+		//<source_info:C:/Users/harry/Touhou Sanctuary ios/Assets/_Project/Scripts/UI/TapFX.cs:71>
+		return;
+	}
+}
+// Method Definition Index: 87854
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void TapFX_Update_m582F0DAEFF9C6D4A903BEB27F186049DC3BA1828 (TapFX_t123805582160BE88FC13C2756F1EB7AD79D02673* __this, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	float V_0 = 0.0f;
+	float V_1 = 0.0f;
+	float V_2 = 0.0f;
+	float V_3 = 0.0f;
+	float V_4 = 0.0f;
+	float V_5 = 0.0f;
+	{
+		//<source_info:C:/Users/harry/Touhou Sanctuary ios/Assets/_Project/Scripts/UI/TapFX.cs:76>
+		float L_0;
+		L_0 = Time_get_unscaledDeltaTime_mF057EECA857E5C0F90A3F910D26D3EE59F27C4B5(NULL);
+		V_0 = L_0;
+		//<source_info:C:/Users/harry/Touhou Sanctuary ios/Assets/_Project/Scripts/UI/TapFX.cs:78>
+		float L_1 = __this->___timer;
+		float L_2 = V_0;
+		__this->___timer = ((float)il2cpp_codegen_subtract(L_1, L_2));
+		//<source_info:C:/Users/harry/Touhou Sanctuary ios/Assets/_Project/Scripts/UI/TapFX.cs:80>
+		float L_3 = __this->___timer;
+		if ((!(((float)L_3) <= ((float)(0.0f)))))
+		{
+			goto IL_002d;
+		}
+	}
+	{
+		//<source_info:C:/Users/harry/Touhou Sanctuary ios/Assets/_Project/Scripts/UI/TapFX.cs:82>
+		GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* L_4;
+		L_4 = Component_get_gameObject_m57AEFBB14DB39EC476F740BA000E170355DE691B(__this, NULL);
+		il2cpp_codegen_runtime_class_init_inline(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
+		Object_Destroy_mE97D0A766419A81296E8D4E5C23D01D3FE91ACBB(L_4, NULL);
+		//<source_info:C:/Users/harry/Touhou Sanctuary ios/Assets/_Project/Scripts/UI/TapFX.cs:83>
+		return;
+	}
+
+IL_002d:
+	{
+		//<source_info:C:/Users/harry/Touhou Sanctuary ios/Assets/_Project/Scripts/UI/TapFX.cs:86>
+		float L_5 = __this->___timer;
+		float L_6 = __this->___life;
+		V_1 = ((float)il2cpp_codegen_subtract((1.0f), ((float)(L_5/L_6))));
+		//<source_info:C:/Users/harry/Touhou Sanctuary ios/Assets/_Project/Scripts/UI/TapFX.cs:89>
+		RectTransform_t6C5DA5E41A89E0F488B001E45E58963480E543A5* L_7 = __this->___rt;
+		il2cpp_codegen_runtime_class_init_inline(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
+		bool L_8;
+		L_8 = Object_op_Inequality_mD0BE578448EAA61948F25C32F8DD55AB1F778602(L_7, (Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C*)NULL, NULL);
+		if (!L_8)
+		{
+			goto IL_0070;
+		}
+	}
+	{
+		//<source_info:C:/Users/harry/Touhou Sanctuary ios/Assets/_Project/Scripts/UI/TapFX.cs:89>
+		RectTransform_t6C5DA5E41A89E0F488B001E45E58963480E543A5* L_9 = __this->___rt;
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_10;
+		L_10 = Vector3_get_forward_mAA55A7034304DF8B2152EAD49AE779FC4CA2EB4A_inline(NULL);
+		float L_11 = __this->___spin;
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_12;
+		L_12 = Vector3_op_Multiply_m87BA7C578F96C8E49BB07088DAAC4649F83B0353_inline(L_10, L_11, NULL);
+		float L_13 = V_0;
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_14;
+		L_14 = Vector3_op_Multiply_m87BA7C578F96C8E49BB07088DAAC4649F83B0353_inline(L_12, L_13, NULL);
+		NullCheck(L_9);
+		Transform_Rotate_m2A308205498AFEEA3DF784B1C86E4F7C126CA2EE(L_9, L_14, NULL);
+	}
+
+IL_0070:
+	{
+		//<source_info:C:/Users/harry/Touhou Sanctuary ios/Assets/_Project/Scripts/UI/TapFX.cs:92>
+		float L_15 = __this->___startScale;
+		float L_16 = __this->___endScale;
+		float L_17 = V_1;
+		float L_18;
+		L_18 = Mathf_Lerp_m47EF2FFB7647BD0A1FDC26DC03E28B19812139B5_inline(L_15, L_16, L_17, NULL);
+		V_2 = L_18;
+		//<source_info:C:/Users/harry/Touhou Sanctuary ios/Assets/_Project/Scripts/UI/TapFX.cs:95>
+		float L_19 = __this->___timer;
+		float L_20 = __this->___fadeOutDuration;
+		if ((!(((float)L_19) <= ((float)L_20))))
+		{
+			goto IL_00c1;
+		}
+	}
+	{
+		//<source_info:C:/Users/harry/Touhou Sanctuary ios/Assets/_Project/Scripts/UI/TapFX.cs:97>
+		float L_21 = __this->___timer;
+		float L_22 = __this->___fadeOutDuration;
+		float L_23;
+		L_23 = Mathf_Max_mF5379E63D2BBAC76D090748695D833934F8AD051_inline((9.99999975E-05f), L_22, NULL);
+		V_3 = ((float)(L_21/L_23));
+		//<source_info:C:/Users/harry/Touhou Sanctuary ios/Assets/_Project/Scripts/UI/TapFX.cs:98>
+		float L_24 = __this->___popScaleMultiplier;
+		float L_25 = V_3;
+		float L_26;
+		L_26 = Mathf_Lerp_m47EF2FFB7647BD0A1FDC26DC03E28B19812139B5_inline(L_24, (1.0f), L_25, NULL);
+		V_4 = L_26;
+		//<source_info:C:/Users/harry/Touhou Sanctuary ios/Assets/_Project/Scripts/UI/TapFX.cs:99>
+		float L_27 = V_2;
+		float L_28 = V_4;
+		V_2 = ((float)il2cpp_codegen_multiply(L_27, L_28));
+	}
+
+IL_00c1:
+	{
+		//<source_info:C:/Users/harry/Touhou Sanctuary ios/Assets/_Project/Scripts/UI/TapFX.cs:102>
+		RectTransform_t6C5DA5E41A89E0F488B001E45E58963480E543A5* L_29 = __this->___rt;
+		il2cpp_codegen_runtime_class_init_inline(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
+		bool L_30;
+		L_30 = Object_op_Inequality_mD0BE578448EAA61948F25C32F8DD55AB1F778602(L_29, (Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C*)NULL, NULL);
+		if (!L_30)
+		{
+			goto IL_00e6;
+		}
+	}
+	{
+		//<source_info:C:/Users/harry/Touhou Sanctuary ios/Assets/_Project/Scripts/UI/TapFX.cs:102>
+		RectTransform_t6C5DA5E41A89E0F488B001E45E58963480E543A5* L_31 = __this->___rt;
+		float L_32 = V_2;
+		float L_33 = V_2;
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_34;
+		memset((&L_34), 0, sizeof(L_34));
+		Vector3__ctor_m376936E6B999EF1ECBE57D990A386303E2283DE0_inline((&L_34), L_32, L_33, (1.0f), NULL);
+		NullCheck(L_31);
+		Transform_set_localScale_mBA79E811BAF6C47B80FF76414C12B47B3CD03633(L_31, L_34, NULL);
+	}
+
+IL_00e6:
+	{
+		//<source_info:C:/Users/harry/Touhou Sanctuary ios/Assets/_Project/Scripts/UI/TapFX.cs:105>
+		float L_35 = __this->___timer;
+		float L_36 = __this->___fadeOutDuration;
+		if ((!(((float)L_35) <= ((float)L_36))))
+		{
+			goto IL_011c;
+		}
+	}
+	{
+		//<source_info:C:/Users/harry/Touhou Sanctuary ios/Assets/_Project/Scripts/UI/TapFX.cs:107>
+		float L_37 = __this->___timer;
+		float L_38 = __this->___fadeOutDuration;
+		float L_39;
+		L_39 = Mathf_Max_mF5379E63D2BBAC76D090748695D833934F8AD051_inline((9.99999975E-05f), L_38, NULL);
+		V_5 = ((float)(L_37/L_39));
+		//<source_info:C:/Users/harry/Touhou Sanctuary ios/Assets/_Project/Scripts/UI/TapFX.cs:108>
+		float L_40 = V_5;
+		float L_41 = __this->___maxAlpha;
+		TapFX_SetAlpha_m954F041CED3FB17008140E77CA3B1E9F0850E033(__this, ((float)il2cpp_codegen_multiply(L_40, L_41)), NULL);
+	}
+
+IL_011c:
+	{
+		//<source_info:C:/Users/harry/Touhou Sanctuary ios/Assets/_Project/Scripts/UI/TapFX.cs:110>
+		return;
+	}
+}
+// Method Definition Index: 87855
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void TapFX_SetAlpha_m954F041CED3FB17008140E77CA3B1E9F0850E033 (TapFX_t123805582160BE88FC13C2756F1EB7AD79D02673* __this, float ___0_a, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	Color_tD001788D726C3A7F1379BEED0260B9591F440C1F V_0;
+	memset((&V_0), 0, sizeof(V_0));
+	{
+		//<source_info:C:/Users/harry/Touhou Sanctuary ios/Assets/_Project/Scripts/UI/TapFX.cs:114>
+		Image_tBC1D03F63BF71132E9A5E472B8742F172A011E7E* L_0 = __this->___img;
+		il2cpp_codegen_runtime_class_init_inline(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
+		bool L_1;
+		L_1 = Object_op_Equality_mB6120F782D83091EF56A198FCEBCF066DB4A9605(L_0, (Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C*)NULL, NULL);
+		if (!L_1)
+		{
+			goto IL_000f;
+		}
+	}
+	{
+		//<source_info:C:/Users/harry/Touhou Sanctuary ios/Assets/_Project/Scripts/UI/TapFX.cs:114>
+		return;
+	}
+
+IL_000f:
+	{
+		//<source_info:C:/Users/harry/Touhou Sanctuary ios/Assets/_Project/Scripts/UI/TapFX.cs:115>
+		Image_tBC1D03F63BF71132E9A5E472B8742F172A011E7E* L_2 = __this->___img;
+		NullCheck(L_2);
+		Color_tD001788D726C3A7F1379BEED0260B9591F440C1F L_3;
+		L_3 = VirtualFuncInvoker0< Color_tD001788D726C3A7F1379BEED0260B9591F440C1F >::Invoke(22, L_2);
+		V_0 = L_3;
+		//<source_info:C:/Users/harry/Touhou Sanctuary ios/Assets/_Project/Scripts/UI/TapFX.cs:116>
+		float L_4 = ___0_a;
+		float L_5;
+		L_5 = Mathf_Clamp01_mA7E048DBDA832D399A581BE4D6DED9FA44CE0F14_inline(L_4, NULL);
+		(&V_0)->___a = L_5;
+		//<source_info:C:/Users/harry/Touhou Sanctuary ios/Assets/_Project/Scripts/UI/TapFX.cs:117>
+		Image_tBC1D03F63BF71132E9A5E472B8742F172A011E7E* L_6 = __this->___img;
+		Color_tD001788D726C3A7F1379BEED0260B9591F440C1F L_7 = V_0;
+		NullCheck(L_6);
+		VirtualActionInvoker1< Color_tD001788D726C3A7F1379BEED0260B9591F440C1F >::Invoke(23, L_6, L_7);
+		//<source_info:C:/Users/harry/Touhou Sanctuary ios/Assets/_Project/Scripts/UI/TapFX.cs:118>
+		return;
+	}
+}
+// Method Definition Index: 87856
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void TapFX__ctor_m86FD8F7D1E439B3941B7485D97484BA07213D86A (TapFX_t123805582160BE88FC13C2756F1EB7AD79D02673* __this, const RuntimeMethod* method) 
+{
+	{
+		//<source_info:C:/Users/harry/Touhou Sanctuary ios/Assets/_Project/Scripts/UI/TapFX.cs:36>
+		__this->___popScaleMultiplier = (1.14999998f);
+		//<source_info:C:/Users/harry/Touhou Sanctuary ios/Assets/_Project/Scripts/UI/TapFX.cs:39>
+		__this->___fadeOutDuration = (0.219999999f);
+		MonoBehaviour__ctor_m592DB0105CA0BC97AA1C5F4AD27B12D68A3B7C1E(__this, NULL);
+		return;
+	}
+}
+#ifdef __clang__
+#pragma clang diagnostic pop
+#endif
+#ifdef __clang__
+#pragma clang diagnostic push
+#pragma clang diagnostic ignored "-Winvalid-offsetof"
+#pragma clang diagnostic ignored "-Wunused-variable"
+#endif
+// Method Definition Index: 87857
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void TapFxOnUI_OnPointerClick_m2F04BA9E5B49F1D4064656C36C97457F0AB7BF9C (TapFxOnUI_tBC5F3DCA836102DAEAED2EBAB6BA51C467FD60EB* __this, PointerEventData_t9670F3C7D823CCB738A1604C72A1EB90292396FB* ___0_e, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&RectTransformUtility_t65C00A84A72F17D78B81F2E7D88C2AA98AB61244_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&RectTransform_t6C5DA5E41A89E0F488B001E45E58963480E543A5_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 V_0;
+	memset((&V_0), 0, sizeof(V_0));
+	{
+		//<source_info:C:/Users/harry/Touhou Sanctuary ios/Assets/_Project/Scripts/UI/TapFxOnUI.cs:12>
+		//<source_info:C:/Users/harry/Touhou Sanctuary ios/Assets/_Project/Scripts/UI/TapFxOnUI.cs:13>
+		Canvas_t2DB4CEFDFF732884866C83F11ABF75F5AE8FFB26* L_0 = __this->___canvas;
+		NullCheck(L_0);
+		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_1;
+		L_1 = Component_get_transform_m2919A1D81931E6932C7F06D4C2F0AB8DDA9A5371(L_0, NULL);
+		PointerEventData_t9670F3C7D823CCB738A1604C72A1EB90292396FB* L_2 = ___0_e;
+		NullCheck(L_2);
+		Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 L_3;
+		L_3 = PointerEventData_get_position_m5BE71C28EB72EFB8435749E4E6E839213AEF458C_inline(L_2, NULL);
+		Canvas_t2DB4CEFDFF732884866C83F11ABF75F5AE8FFB26* L_4 = __this->___canvas;
+		NullCheck(L_4);
+		Camera_tA92CC927D7439999BC82DBEDC0AA45B470F9E184* L_5;
+		L_5 = Canvas_get_worldCamera_mD2FDE13B61A5213F4E64B40008EB0A8D2D07B853(L_4, NULL);
+		il2cpp_codegen_runtime_class_init_inline(RectTransformUtility_t65C00A84A72F17D78B81F2E7D88C2AA98AB61244_il2cpp_TypeInfo_var);
+		bool L_6;
+		L_6 = RectTransformUtility_ScreenPointToLocalPointInRectangle_m01A75CAFB6D1019F1C65BA606635EAB10AF31195(((RectTransform_t6C5DA5E41A89E0F488B001E45E58963480E543A5*)CastclassSealed((RuntimeObject*)L_1, RectTransform_t6C5DA5E41A89E0F488B001E45E58963480E543A5_il2cpp_TypeInfo_var)), L_3, L_5, (&V_0), NULL);
+		//<source_info:C:/Users/harry/Touhou Sanctuary ios/Assets/_Project/Scripts/UI/TapFxOnUI.cs:14>
+		GlobalTapFx_tB57F3378472579BAAA054D582DB27B3CB5011392* L_7 = __this->___fx;
+		Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 L_8 = V_0;
+		NullCheck(L_7);
+		GlobalTapFx_SpawnAt_mCF0823825D8A7600D61FD8E6E53C2C07DE714863(L_7, L_8, NULL);
+		//<source_info:C:/Users/harry/Touhou Sanctuary ios/Assets/_Project/Scripts/UI/TapFxOnUI.cs:15>
+		return;
+	}
+}
+// Method Definition Index: 87858
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void TapFxOnUI__ctor_mA0E34C10E260F0570599EC95132F1B8EA9131C63 (TapFxOnUI_tBC5F3DCA836102DAEAED2EBAB6BA51C467FD60EB* __this, const RuntimeMethod* method) 
+{
+	{
+		MonoBehaviour__ctor_m592DB0105CA0BC97AA1C5F4AD27B12D68A3B7C1E(__this, NULL);
+		return;
+	}
+}
+#ifdef __clang__
+#pragma clang diagnostic pop
+#endif
+#ifdef __clang__
+#pragma clang diagnostic push
+#pragma clang diagnostic ignored "-Winvalid-offsetof"
+#pragma clang diagnostic ignored "-Wunused-variable"
+#endif
+// Method Definition Index: 87859
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void TapInputCatcherUI_Update_m5060AB0F00BDC719300B613CDE09FE7B9D39A103 (TapInputCatcherUI_t6672867F410DAEF8089FD59F78069EFC7A2282E2* __this, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&InputControl_1_ReadValue_m362E05F00FE8CF8FC52F0D673291907EC7FA6541_RuntimeMethod_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	Pointer_t800EF2832B62E889AC9C182E3B18098AF220E32A* V_0 = NULL;
+	Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 V_1;
+	memset((&V_1), 0, sizeof(V_1));
+	{
+		//<source_info:C:/Users/harry/Touhou Sanctuary ios/Assets/_Project/Scripts/UI/TapInputCatcherUI.cs:8>
+		Pointer_t800EF2832B62E889AC9C182E3B18098AF220E32A* L_0;
+		L_0 = Pointer_get_current_m207443803344C305DEAAEBA56C445980D6C22CB3_inline(NULL);
+		if (L_0)
+		{
+			goto IL_0008;
+		}
+	}
+	{
+		//<source_info:C:/Users/harry/Touhou Sanctuary ios/Assets/_Project/Scripts/UI/TapInputCatcherUI.cs:8>
+		return;
+	}
+
+IL_0008:
+	{
+		//<source_info:C:/Users/harry/Touhou Sanctuary ios/Assets/_Project/Scripts/UI/TapInputCatcherUI.cs:10>
+		Pointer_t800EF2832B62E889AC9C182E3B18098AF220E32A* L_1;
+		L_1 = Pointer_get_current_m207443803344C305DEAAEBA56C445980D6C22CB3_inline(NULL);
+		V_0 = L_1;
+		//<source_info:C:/Users/harry/Touhou Sanctuary ios/Assets/_Project/Scripts/UI/TapInputCatcherUI.cs:13>
+		Pointer_t800EF2832B62E889AC9C182E3B18098AF220E32A* L_2 = V_0;
+		NullCheck(L_2);
+		ButtonControl_t85949109B98AAF5B7ADC0285F0EC98A61EC88ECF* L_3;
+		L_3 = Pointer_get_press_mAA52CB31F8DC8DB039435D78EB327F79ACD937AD_inline(L_2, NULL);
+		NullCheck(L_3);
+		bool L_4;
+		L_4 = ButtonControl_get_wasPressedThisFrame_m6ED1DB185035A406B0659A055C3096A5058DBD5B(L_3, NULL);
+		if (!L_4)
+		{
+			goto IL_0032;
+		}
+	}
+	{
+		//<source_info:C:/Users/harry/Touhou Sanctuary ios/Assets/_Project/Scripts/UI/TapInputCatcherUI.cs:15>
+		Pointer_t800EF2832B62E889AC9C182E3B18098AF220E32A* L_5 = V_0;
+		NullCheck(L_5);
+		Vector2Control_t8D1B4021A1D82671AF916D3C0A476AA94E46A432* L_6;
+		L_6 = Pointer_get_position_m4286004169788483EEDA6AF833CEFDB04FEDF3D8_inline(L_5, NULL);
+		NullCheck(L_6);
+		Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 L_7;
+		L_7 = InputControl_1_ReadValue_m362E05F00FE8CF8FC52F0D673291907EC7FA6541(L_6, InputControl_1_ReadValue_m362E05F00FE8CF8FC52F0D673291907EC7FA6541_RuntimeMethod_var);
+		V_1 = L_7;
+		//<source_info:C:/Users/harry/Touhou Sanctuary ios/Assets/_Project/Scripts/UI/TapInputCatcherUI.cs:16>
+		GlobalTapFx_tB57F3378472579BAAA054D582DB27B3CB5011392* L_8;
+		L_8 = GlobalTapFx_get_Instance_m9172AE239843DFB51ADC7FC05D421EB7D26C8C6F_inline(NULL);
+		Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 L_9 = V_1;
+		NullCheck(L_8);
+		GlobalTapFx_SpawnAt_mCF0823825D8A7600D61FD8E6E53C2C07DE714863(L_8, L_9, NULL);
+	}
+
+IL_0032:
+	{
+		//<source_info:C:/Users/harry/Touhou Sanctuary ios/Assets/_Project/Scripts/UI/TapInputCatcherUI.cs:18>
+		return;
+	}
+}
+// Method Definition Index: 87860
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void TapInputCatcherUI__ctor_mBAFC235874ED6C2C3543C09956D6BB5985005C28 (TapInputCatcherUI_t6672867F410DAEF8089FD59F78069EFC7A2282E2* __this, const RuntimeMethod* method) 
+{
+	{
+		MonoBehaviour__ctor_m592DB0105CA0BC97AA1C5F4AD27B12D68A3B7C1E(__this, NULL);
+		return;
+	}
+}
+#ifdef __clang__
+#pragma clang diagnostic pop
+#endif
+#ifdef __clang__
+#pragma clang diagnostic push
+#pragma clang diagnostic ignored "-Winvalid-offsetof"
+#pragma clang diagnostic ignored "-Wunused-variable"
+#endif
+// Method Definition Index: 87861
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void UIButtonPulse_Awake_m5F517585C643DA3A5C07EA9C9710E2127A09D872 (UIButtonPulse_tC501CB0AE459445BBF8BBC07E74BDCEE79806023* __this, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Component_GetComponent_TisRectTransform_t6C5DA5E41A89E0F488B001E45E58963480E543A5_m0640480E7E38BB88B0D1F6AD59E697C8EE6AAFA4_RuntimeMethod_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	{
+		//<source_info:C:/Users/harry/Touhou Sanctuary ios/Assets/_Project/Scripts/UI/UIButtonPulse.cs:24>
+		RectTransform_t6C5DA5E41A89E0F488B001E45E58963480E543A5* L_0;
+		L_0 = Component_GetComponent_TisRectTransform_t6C5DA5E41A89E0F488B001E45E58963480E543A5_m0640480E7E38BB88B0D1F6AD59E697C8EE6AAFA4(__this, Component_GetComponent_TisRectTransform_t6C5DA5E41A89E0F488B001E45E58963480E543A5_m0640480E7E38BB88B0D1F6AD59E697C8EE6AAFA4_RuntimeMethod_var);
+		__this->___rt = L_0;
+		Il2CppCodeGenWriteBarrier((void**)(&__this->___rt), (void*)L_0);
+		//<source_info:C:/Users/harry/Touhou Sanctuary ios/Assets/_Project/Scripts/UI/UIButtonPulse.cs:25>
+		return;
+	}
+}
+// Method Definition Index: 87862
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void UIButtonPulse_Update_m725574102D4AD9FBEB5CA756611823009EF1B4E1 (UIButtonPulse_tC501CB0AE459445BBF8BBC07E74BDCEE79806023* __this, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	float V_0 = 0.0f;
+	float V_1 = 0.0f;
+	{
+		//<source_info:C:/Users/harry/Touhou Sanctuary ios/Assets/_Project/Scripts/UI/UIButtonPulse.cs:29>
+		RectTransform_t6C5DA5E41A89E0F488B001E45E58963480E543A5* L_0 = __this->___rt;
+		il2cpp_codegen_runtime_class_init_inline(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
+		bool L_1;
+		L_1 = Object_op_Equality_mB6120F782D83091EF56A198FCEBCF066DB4A9605(L_0, (Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C*)NULL, NULL);
+		if (!L_1)
+		{
+			goto IL_000f;
+		}
+	}
+	{
+		//<source_info:C:/Users/harry/Touhou Sanctuary ios/Assets/_Project/Scripts/UI/UIButtonPulse.cs:29>
+		return;
+	}
+
+IL_000f:
+	{
+		//<source_info:C:/Users/harry/Touhou Sanctuary ios/Assets/_Project/Scripts/UI/UIButtonPulse.cs:31>
+		float L_2;
+		L_2 = Time_get_unscaledTime_mAF4040B858903E1325D1C65B8BF1AC61460B2503(NULL);
+		float L_3 = __this->___speed;
+		float L_4;
+		L_4 = sinf(((float)il2cpp_codegen_multiply(L_2, L_3)));
+		V_0 = ((float)il2cpp_codegen_multiply(((float)il2cpp_codegen_add(L_4, (1.0f))), (0.5f)));
+		//<source_info:C:/Users/harry/Touhou Sanctuary ios/Assets/_Project/Scripts/UI/UIButtonPulse.cs:32>
+		float L_5 = __this->___scaleMin;
+		float L_6 = __this->___scaleMax;
+		float L_7 = V_0;
+		float L_8;
+		L_8 = Mathf_Lerp_m47EF2FFB7647BD0A1FDC26DC03E28B19812139B5_inline(L_5, L_6, L_7, NULL);
+		V_1 = L_8;
+		//<source_info:C:/Users/harry/Touhou Sanctuary ios/Assets/_Project/Scripts/UI/UIButtonPulse.cs:33>
+		RectTransform_t6C5DA5E41A89E0F488B001E45E58963480E543A5* L_9 = __this->___rt;
+		float L_10 = V_1;
+		float L_11 = V_1;
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_12;
+		memset((&L_12), 0, sizeof(L_12));
+		Vector3__ctor_m376936E6B999EF1ECBE57D990A386303E2283DE0_inline((&L_12), L_10, L_11, (1.0f), NULL);
+		NullCheck(L_9);
+		Transform_set_localScale_mBA79E811BAF6C47B80FF76414C12B47B3CD03633(L_9, L_12, NULL);
+		//<source_info:C:/Users/harry/Touhou Sanctuary ios/Assets/_Project/Scripts/UI/UIButtonPulse.cs:34>
+		return;
+	}
+}
+// Method Definition Index: 87863
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void UIButtonPulse__ctor_m214A5AFDC765023AC64EF2E407438EE0A8D1B9B6 (UIButtonPulse_tC501CB0AE459445BBF8BBC07E74BDCEE79806023* __this, const RuntimeMethod* method) 
+{
+	{
+		//<source_info:C:/Users/harry/Touhou Sanctuary ios/Assets/_Project/Scripts/UI/UIButtonPulse.cs:16>
+		__this->___scaleMin = (0.980000019f);
+		//<source_info:C:/Users/harry/Touhou Sanctuary ios/Assets/_Project/Scripts/UI/UIButtonPulse.cs:17>
+		__this->___scaleMax = (1.01999998f);
+		//<source_info:C:/Users/harry/Touhou Sanctuary ios/Assets/_Project/Scripts/UI/UIButtonPulse.cs:18>
+		__this->___speed = (2.0f);
+		MonoBehaviour__ctor_m592DB0105CA0BC97AA1C5F4AD27B12D68A3B7C1E(__this, NULL);
+		return;
+	}
+}
+#ifdef __clang__
+#pragma clang diagnostic pop
+#endif
+#ifdef __clang__
+#pragma clang diagnostic push
+#pragma clang diagnostic ignored "-Winvalid-offsetof"
+#pragma clang diagnostic ignored "-Wunused-variable"
+#endif
+// Method Definition Index: 87864
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR MonoScriptData_t8F50E352855B96FFFC1D9CB07EACC90C99D73A3E UnitySourceGeneratedAssemblyMonoScriptTypes_v1_Get_mBEB95BEB954BB63E9710BBC7AD5E78C4CB0A0033 (const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&U3CPrivateImplementationDetailsU3E_t0F5473E849A5A5185A9F4C5246F0C32816C49FCA____41FC1441F4580DDFDD6F1558C298C46306DD55412F63041A98CA4BA48ACFE095_FieldInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&U3CPrivateImplementationDetailsU3E_t0F5473E849A5A5185A9F4C5246F0C32816C49FCA____BACEEEE725EBDDB60292DD96EAF371BDCA91CF7FE82E5F37D02E9685F0F17AB0_FieldInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	MonoScriptData_t8F50E352855B96FFFC1D9CB07EACC90C99D73A3E V_0;
+	memset((&V_0), 0, sizeof(V_0));
+	{
+		il2cpp_codegen_initobj((&V_0), sizeof(MonoScriptData_t8F50E352855B96FFFC1D9CB07EACC90C99D73A3E));
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_0 = (ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031*)(ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031*)SZArrayNew(ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031_il2cpp_TypeInfo_var, (uint32_t)((int32_t)490));
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_1 = L_0;
+		RuntimeFieldHandle_t6E4C45B6D2EA12FC99185805A7E77527899B25C5 L_2 = { reinterpret_cast<intptr_t> (U3CPrivateImplementationDetailsU3E_t0F5473E849A5A5185A9F4C5246F0C32816C49FCA____41FC1441F4580DDFDD6F1558C298C46306DD55412F63041A98CA4BA48ACFE095_FieldInfo_var) };
+		RuntimeHelpers_InitializeArray_m751372AA3F24FBF6DA9B9D687CBFA2DE436CAB9B((RuntimeArray*)L_1, L_2, NULL);
+		(&V_0)->___FilePathsData = L_1;
+		Il2CppCodeGenWriteBarrier((void**)(&(&V_0)->___FilePathsData), (void*)L_1);
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_3 = (ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031*)(ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031*)SZArrayNew(ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031_il2cpp_TypeInfo_var, (uint32_t)((int32_t)177));
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_4 = L_3;
+		RuntimeFieldHandle_t6E4C45B6D2EA12FC99185805A7E77527899B25C5 L_5 = { reinterpret_cast<intptr_t> (U3CPrivateImplementationDetailsU3E_t0F5473E849A5A5185A9F4C5246F0C32816C49FCA____BACEEEE725EBDDB60292DD96EAF371BDCA91CF7FE82E5F37D02E9685F0F17AB0_FieldInfo_var) };
+		RuntimeHelpers_InitializeArray_m751372AA3F24FBF6DA9B9D687CBFA2DE436CAB9B((RuntimeArray*)L_4, L_5, NULL);
+		(&V_0)->___TypesData = L_4;
+		Il2CppCodeGenWriteBarrier((void**)(&(&V_0)->___TypesData), (void*)L_4);
+		(&V_0)->___TotalFiles = ((int32_t)10);
+		(&V_0)->___TotalTypes = ((int32_t)11);
+		(&V_0)->___IsEditorOnly = (bool)0;
+		MonoScriptData_t8F50E352855B96FFFC1D9CB07EACC90C99D73A3E L_6 = V_0;
+		return L_6;
+	}
+}
+// Method Definition Index: 87865
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void UnitySourceGeneratedAssemblyMonoScriptTypes_v1__ctor_mE70FB23ACC1EA12ABC948AA22C2E78B2D0AA39B1 (UnitySourceGeneratedAssemblyMonoScriptTypes_v1_tC95F24D0C6E6B77389433852BB389F39C692926E* __this, const RuntimeMethod* method) 
+{
+	{
+		Object__ctor_mE837C6B9FA8C6D5D109F4B2EC885D79919AC0EA2(__this, NULL);
+		return;
+	}
+}
+#ifdef __clang__
+#pragma clang diagnostic pop
+#endif
+#ifdef __clang__
+#pragma clang diagnostic push
+#pragma clang diagnostic ignored "-Winvalid-offsetof"
+#pragma clang diagnostic ignored "-Wunused-variable"
+#endif
+IL2CPP_EXTERN_C void MonoScriptData_t8F50E352855B96FFFC1D9CB07EACC90C99D73A3E_marshal_pinvoke(const MonoScriptData_t8F50E352855B96FFFC1D9CB07EACC90C99D73A3E& unmarshaled, MonoScriptData_t8F50E352855B96FFFC1D9CB07EACC90C99D73A3E_marshaled_pinvoke& marshaled)
+{
+	marshaled.___FilePathsData = il2cpp_codegen_com_marshal_safe_array(IL2CPP_VT_I1, unmarshaled.___FilePathsData);
+	marshaled.___TypesData = il2cpp_codegen_com_marshal_safe_array(IL2CPP_VT_I1, unmarshaled.___TypesData);
+	marshaled.___TotalTypes = unmarshaled.___TotalTypes;
+	marshaled.___TotalFiles = unmarshaled.___TotalFiles;
+	marshaled.___IsEditorOnly = static_cast<int32_t>(unmarshaled.___IsEditorOnly);
+}
+IL2CPP_EXTERN_C void MonoScriptData_t8F50E352855B96FFFC1D9CB07EACC90C99D73A3E_marshal_pinvoke_back(const MonoScriptData_t8F50E352855B96FFFC1D9CB07EACC90C99D73A3E_marshaled_pinvoke& marshaled, MonoScriptData_t8F50E352855B96FFFC1D9CB07EACC90C99D73A3E& unmarshaled)
+{
+	unmarshaled.___FilePathsData = (ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031*)il2cpp_codegen_com_marshal_safe_array_result(IL2CPP_VT_I1, il2cpp_defaults.byte_class, marshaled.___FilePathsData);
+	Il2CppCodeGenWriteBarrier((void**)(&unmarshaled.___FilePathsData), (void*)(ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031*)il2cpp_codegen_com_marshal_safe_array_result(IL2CPP_VT_I1, il2cpp_defaults.byte_class, marshaled.___FilePathsData));
+	unmarshaled.___TypesData = (ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031*)il2cpp_codegen_com_marshal_safe_array_result(IL2CPP_VT_I1, il2cpp_defaults.byte_class, marshaled.___TypesData);
+	Il2CppCodeGenWriteBarrier((void**)(&unmarshaled.___TypesData), (void*)(ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031*)il2cpp_codegen_com_marshal_safe_array_result(IL2CPP_VT_I1, il2cpp_defaults.byte_class, marshaled.___TypesData));
+	int32_t unmarshaledTotalTypes_temp_2 = 0;
+	unmarshaledTotalTypes_temp_2 = marshaled.___TotalTypes;
+	unmarshaled.___TotalTypes = unmarshaledTotalTypes_temp_2;
+	int32_t unmarshaledTotalFiles_temp_3 = 0;
+	unmarshaledTotalFiles_temp_3 = marshaled.___TotalFiles;
+	unmarshaled.___TotalFiles = unmarshaledTotalFiles_temp_3;
+	bool unmarshaledIsEditorOnly_temp_4 = false;
+	unmarshaledIsEditorOnly_temp_4 = static_cast<bool>(marshaled.___IsEditorOnly);
+	unmarshaled.___IsEditorOnly = unmarshaledIsEditorOnly_temp_4;
+}
+IL2CPP_EXTERN_C void MonoScriptData_t8F50E352855B96FFFC1D9CB07EACC90C99D73A3E_marshal_pinvoke_cleanup(MonoScriptData_t8F50E352855B96FFFC1D9CB07EACC90C99D73A3E_marshaled_pinvoke& marshaled)
+{
+	il2cpp_codegen_com_destroy_safe_array(marshaled.___FilePathsData);
+	marshaled.___FilePathsData = NULL;
+	il2cpp_codegen_com_destroy_safe_array(marshaled.___TypesData);
+	marshaled.___TypesData = NULL;
+}
+IL2CPP_EXTERN_C void MonoScriptData_t8F50E352855B96FFFC1D9CB07EACC90C99D73A3E_marshal_com(const MonoScriptData_t8F50E352855B96FFFC1D9CB07EACC90C99D73A3E& unmarshaled, MonoScriptData_t8F50E352855B96FFFC1D9CB07EACC90C99D73A3E_marshaled_com& marshaled)
+{
+	marshaled.___FilePathsData = il2cpp_codegen_com_marshal_safe_array(IL2CPP_VT_I1, unmarshaled.___FilePathsData);
+	marshaled.___TypesData = il2cpp_codegen_com_marshal_safe_array(IL2CPP_VT_I1, unmarshaled.___TypesData);
+	marshaled.___TotalTypes = unmarshaled.___TotalTypes;
+	marshaled.___TotalFiles = unmarshaled.___TotalFiles;
+	marshaled.___IsEditorOnly = static_cast<int32_t>(unmarshaled.___IsEditorOnly);
+}
+IL2CPP_EXTERN_C void MonoScriptData_t8F50E352855B96FFFC1D9CB07EACC90C99D73A3E_marshal_com_back(const MonoScriptData_t8F50E352855B96FFFC1D9CB07EACC90C99D73A3E_marshaled_com& marshaled, MonoScriptData_t8F50E352855B96FFFC1D9CB07EACC90C99D73A3E& unmarshaled)
+{
+	unmarshaled.___FilePathsData = (ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031*)il2cpp_codegen_com_marshal_safe_array_result(IL2CPP_VT_I1, il2cpp_defaults.byte_class, marshaled.___FilePathsData);
+	Il2CppCodeGenWriteBarrier((void**)(&unmarshaled.___FilePathsData), (void*)(ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031*)il2cpp_codegen_com_marshal_safe_array_result(IL2CPP_VT_I1, il2cpp_defaults.byte_class, marshaled.___FilePathsData));
+	unmarshaled.___TypesData = (ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031*)il2cpp_codegen_com_marshal_safe_array_result(IL2CPP_VT_I1, il2cpp_defaults.byte_class, marshaled.___TypesData);
+	Il2CppCodeGenWriteBarrier((void**)(&unmarshaled.___TypesData), (void*)(ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031*)il2cpp_codegen_com_marshal_safe_array_result(IL2CPP_VT_I1, il2cpp_defaults.byte_class, marshaled.___TypesData));
+	int32_t unmarshaledTotalTypes_temp_2 = 0;
+	unmarshaledTotalTypes_temp_2 = marshaled.___TotalTypes;
+	unmarshaled.___TotalTypes = unmarshaledTotalTypes_temp_2;
+	int32_t unmarshaledTotalFiles_temp_3 = 0;
+	unmarshaledTotalFiles_temp_3 = marshaled.___TotalFiles;
+	unmarshaled.___TotalFiles = unmarshaledTotalFiles_temp_3;
+	bool unmarshaledIsEditorOnly_temp_4 = false;
+	unmarshaledIsEditorOnly_temp_4 = static_cast<bool>(marshaled.___IsEditorOnly);
+	unmarshaled.___IsEditorOnly = unmarshaledIsEditorOnly_temp_4;
+}
+IL2CPP_EXTERN_C void MonoScriptData_t8F50E352855B96FFFC1D9CB07EACC90C99D73A3E_marshal_com_cleanup(MonoScriptData_t8F50E352855B96FFFC1D9CB07EACC90C99D73A3E_marshaled_com& marshaled)
+{
+	il2cpp_codegen_com_destroy_safe_array(marshaled.___FilePathsData);
+	marshaled.___FilePathsData = NULL;
+	il2cpp_codegen_com_destroy_safe_array(marshaled.___TypesData);
+	marshaled.___TypesData = NULL;
+}
+#ifdef __clang__
+#pragma clang diagnostic pop
+#endif
+#ifdef __clang__
+#pragma clang diagnostic push
+#pragma clang diagnostic ignored "-Winvalid-offsetof"
+#pragma clang diagnostic ignored "-Wunused-variable"
+#endif
+#ifdef __clang__
+#pragma clang diagnostic pop
+#endif
+#ifdef __clang__
+#pragma clang diagnostic push
+#pragma clang diagnostic ignored "-Winvalid-offsetof"
+#pragma clang diagnostic ignored "-Wunused-variable"
+#endif
+#ifdef __clang__
+#pragma clang diagnostic pop
+#endif
+#ifdef __clang__
+#pragma clang diagnostic push
+#pragma clang diagnostic ignored "-Winvalid-offsetof"
+#pragma clang diagnostic ignored "-Wunused-variable"
+#endif
+#ifdef __clang__
+#pragma clang diagnostic pop
+#endif
+// Method Definition Index: 33478
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR bool Rect_op_Equality_mF2A038255CAF5F1E86079B9EE0FC96DE54307C1F_inline (Rect_tA04E0F8A1830E767F40FB27ECD8D309303571F0D ___0_lhs, Rect_tA04E0F8A1830E767F40FB27ECD8D309303571F0D ___1_rhs, const RuntimeMethod* method) 
+{
+	bool V_0 = false;
+	int32_t G_B5_0 = 0;
+	{
+		float L_0;
+		L_0 = Rect_get_x_mB267B718E0D067F2BAE31BA477647FBF964916EB_inline((&___0_lhs), NULL);
+		float L_1;
+		L_1 = Rect_get_x_mB267B718E0D067F2BAE31BA477647FBF964916EB_inline((&___1_rhs), NULL);
+		if ((!(((float)L_0) == ((float)L_1))))
+		{
+			goto IL_0043;
+		}
+	}
+	{
+		float L_2;
+		L_2 = Rect_get_y_mC733E8D49F3CE21B2A3D40A1B72D687F22C97F49_inline((&___0_lhs), NULL);
+		float L_3;
+		L_3 = Rect_get_y_mC733E8D49F3CE21B2A3D40A1B72D687F22C97F49_inline((&___1_rhs), NULL);
+		if ((!(((float)L_2) == ((float)L_3))))
+		{
+			goto IL_0043;
+		}
+	}
+	{
+		float L_4;
+		L_4 = Rect_get_width_m620D67551372073C9C32C4C4624C2A5713F7F9A9_inline((&___0_lhs), NULL);
+		float L_5;
+		L_5 = Rect_get_width_m620D67551372073C9C32C4C4624C2A5713F7F9A9_inline((&___1_rhs), NULL);
+		if ((!(((float)L_4) == ((float)L_5))))
+		{
+			goto IL_0043;
+		}
+	}
+	{
+		float L_6;
+		L_6 = Rect_get_height_mE1AA6C6C725CCD2D317BD2157396D3CF7D47C9D8_inline((&___0_lhs), NULL);
+		float L_7;
+		L_7 = Rect_get_height_mE1AA6C6C725CCD2D317BD2157396D3CF7D47C9D8_inline((&___1_rhs), NULL);
+		G_B5_0 = ((((float)L_6) == ((float)L_7))? 1 : 0);
+		goto IL_0044;
+	}
+
+IL_0043:
+	{
+		G_B5_0 = 0;
+	}
+
+IL_0044:
+	{
+		V_0 = (bool)G_B5_0;
+		goto IL_0047;
+	}
+
+IL_0047:
+	{
+		bool L_8 = V_0;
+		return L_8;
+	}
+}
+// Method Definition Index: 34996
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void Vector2__ctor_m9525B79969AFFE3254B303A40997A56DEEB6F548_inline (Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7* __this, float ___0_x, float ___1_y, const RuntimeMethod* method) 
+{
+	{
+		float L_0 = ___0_x;
+		__this->___x = L_0;
+		float L_1 = ___1_y;
+		__this->___y = L_1;
+		return;
+	}
+}
+// Method Definition Index: 33464
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR float Rect_get_xMin_mE89C40702926D016A633399E20DB9501E251630D_inline (Rect_tA04E0F8A1830E767F40FB27ECD8D309303571F0D* __this, const RuntimeMethod* method) 
+{
+	float V_0 = 0.0f;
+	{
+		float L_0 = __this->___m_XMin;
+		V_0 = L_0;
+		goto IL_000a;
+	}
+
+IL_000a:
+	{
+		float L_1 = V_0;
+		return L_1;
+	}
+}
+// Method Definition Index: 33466
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR float Rect_get_yMin_mB19848FB25DE61EDF958F7A22CFDD86DE103062F_inline (Rect_tA04E0F8A1830E767F40FB27ECD8D309303571F0D* __this, const RuntimeMethod* method) 
+{
+	float V_0 = 0.0f;
+	{
+		float L_0 = __this->___m_YMin;
+		V_0 = L_0;
+		goto IL_000a;
+	}
+
+IL_000a:
+	{
+		float L_1 = V_0;
+		return L_1;
+	}
+}
+// Method Definition Index: 33468
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR float Rect_get_xMax_m2339C7D2FCDA98A9B007F815F6E2059BA6BE425F_inline (Rect_tA04E0F8A1830E767F40FB27ECD8D309303571F0D* __this, const RuntimeMethod* method) 
+{
+	float V_0 = 0.0f;
+	{
+		float L_0 = __this->___m_Width;
+		float L_1 = __this->___m_XMin;
+		V_0 = ((float)il2cpp_codegen_add(L_0, L_1));
+		goto IL_0011;
+	}
+
+IL_0011:
+	{
+		float L_2 = V_0;
+		return L_2;
+	}
+}
+// Method Definition Index: 33470
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR float Rect_get_yMax_mBC37BEE1CD632AADD8B9EAF9FE3BA143F79CAF8E_inline (Rect_tA04E0F8A1830E767F40FB27ECD8D309303571F0D* __this, const RuntimeMethod* method) 
+{
+	float V_0 = 0.0f;
+	{
+		float L_0 = __this->___m_Height;
+		float L_1 = __this->___m_YMin;
+		V_0 = ((float)il2cpp_codegen_add(L_0, L_1));
+		goto IL_0011;
+	}
+
+IL_0011:
+	{
+		float L_2 = V_0;
+		return L_2;
+	}
+}
+// Method Definition Index: 35030
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 Vector2_get_zero_m32506C40EC2EE7D5D4410BF40D3EE683A3D5F32C_inline (const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 V_0;
+	memset((&V_0), 0, sizeof(V_0));
+	{
+		Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 L_0 = ((Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7_StaticFields*)il2cpp_codegen_static_fields_for(Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7_il2cpp_TypeInfo_var))->___zeroVector;
+		V_0 = L_0;
+		goto IL_0009;
+	}
+
+IL_0009:
+	{
+		Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 L_1 = V_0;
+		return L_1;
+	}
+}
+// Method Definition Index: 87802
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR GlobalTapFx_tB57F3378472579BAAA054D582DB27B3CB5011392* GlobalTapFx_get_Instance_m9172AE239843DFB51ADC7FC05D421EB7D26C8C6F_inline (const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&GlobalTapFx_tB57F3378472579BAAA054D582DB27B3CB5011392_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	{
+		//<source_info:C:/Users/harry/Touhou Sanctuary ios/Assets/_Project/Scripts/UI/GlobalTapFx.cs:5>
+		GlobalTapFx_tB57F3378472579BAAA054D582DB27B3CB5011392* L_0 = ((GlobalTapFx_tB57F3378472579BAAA054D582DB27B3CB5011392_StaticFields*)il2cpp_codegen_static_fields_for(GlobalTapFx_tB57F3378472579BAAA054D582DB27B3CB5011392_il2cpp_TypeInfo_var))->___U3CInstanceU3Ek__BackingField;
+		return L_0;
+	}
+}
+// Method Definition Index: 87803
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void GlobalTapFx_set_Instance_m21635A38868D1B243C9F316D2A8CFDB32DB164FB_inline (GlobalTapFx_tB57F3378472579BAAA054D582DB27B3CB5011392* ___0_value, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&GlobalTapFx_tB57F3378472579BAAA054D582DB27B3CB5011392_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	{
+		//<source_info:C:/Users/harry/Touhou Sanctuary ios/Assets/_Project/Scripts/UI/GlobalTapFx.cs:5>
+		GlobalTapFx_tB57F3378472579BAAA054D582DB27B3CB5011392* L_0 = ___0_value;
+		((GlobalTapFx_tB57F3378472579BAAA054D582DB27B3CB5011392_StaticFields*)il2cpp_codegen_static_fields_for(GlobalTapFx_tB57F3378472579BAAA054D582DB27B3CB5011392_il2cpp_TypeInfo_var))->___U3CInstanceU3Ek__BackingField = L_0;
+		Il2CppCodeGenWriteBarrier((void**)(&((GlobalTapFx_tB57F3378472579BAAA054D582DB27B3CB5011392_StaticFields*)il2cpp_codegen_static_fields_for(GlobalTapFx_tB57F3378472579BAAA054D582DB27B3CB5011392_il2cpp_TypeInfo_var))->___U3CInstanceU3Ek__BackingField), (void*)L_0);
+		return;
+	}
+}
+// Method Definition Index: 34856
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void Vector3__ctor_m376936E6B999EF1ECBE57D990A386303E2283DE0_inline (Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2* __this, float ___0_x, float ___1_y, float ___2_z, const RuntimeMethod* method) 
+{
+	{
+		float L_0 = ___0_x;
+		__this->___x = L_0;
+		float L_1 = ___1_y;
+		__this->___y = L_1;
+		float L_2 = ___2_z;
+		__this->___z = L_2;
+		return;
+	}
+}
+// Method Definition Index: 35031
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 Vector2_get_one_m9097EB8DC23C26118A591AF16702796C3EF51DFB_inline (const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 V_0;
+	memset((&V_0), 0, sizeof(V_0));
+	{
+		Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 L_0 = ((Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7_StaticFields*)il2cpp_codegen_static_fields_for(Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7_il2cpp_TypeInfo_var))->___oneVector;
+		V_0 = L_0;
+		goto IL_0009;
+	}
+
+IL_0009:
+	{
+		Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 L_1 = V_0;
+		return L_1;
+	}
+}
+// Method Definition Index: 34909
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Quaternion_tDA59F214EF07D7700B26E40E562F267AF7306974 Quaternion_get_identity_m7E701AE095ED10FD5EA0B50ABCFDE2EEFF2173A5_inline (const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Quaternion_tDA59F214EF07D7700B26E40E562F267AF7306974_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	Quaternion_tDA59F214EF07D7700B26E40E562F267AF7306974 V_0;
+	memset((&V_0), 0, sizeof(V_0));
+	{
+		Quaternion_tDA59F214EF07D7700B26E40E562F267AF7306974 L_0 = ((Quaternion_tDA59F214EF07D7700B26E40E562F267AF7306974_StaticFields*)il2cpp_codegen_static_fields_for(Quaternion_tDA59F214EF07D7700B26E40E562F267AF7306974_il2cpp_TypeInfo_var))->___identityQuaternion;
+		V_0 = L_0;
+		goto IL_0009;
+	}
+
+IL_0009:
+	{
+		Quaternion_tDA59F214EF07D7700B26E40E562F267AF7306974 L_1 = V_0;
+		return L_1;
+	}
+}
+// Method Definition Index: 34879
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 Vector3_get_one_mC9B289F1E15C42C597180C9FE6FB492495B51D02_inline (const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 V_0;
+	memset((&V_0), 0, sizeof(V_0));
+	{
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_0 = ((Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2_StaticFields*)il2cpp_codegen_static_fields_for(Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2_il2cpp_TypeInfo_var))->___oneVector;
+		V_0 = L_0;
+		goto IL_0009;
+	}
+
+IL_0009:
+	{
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_1 = V_0;
+		return L_1;
+	}
+}
+// Method Definition Index: 73448
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Sprite_tAFF74BC83CD68037494CB0B4F28CBDF8971CAB99* Image_get_sprite_mB2AA377708722E100574F6F75BC102513BB3BCB1_inline (Image_tBC1D03F63BF71132E9A5E472B8742F172A011E7E* __this, const RuntimeMethod* method) 
+{
+	{
+		//<source_info:./Library/PackageCache/com.unity.ugui@7056cb05de4c/Runtime/UGUI/UI/Core/Image.cs:280>
+		Sprite_tAFF74BC83CD68037494CB0B4F28CBDF8971CAB99* L_0 = __this->___m_Sprite;
+		return L_0;
+	}
+}
+// Method Definition Index: 73454
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR int32_t Image_get_type_m7CE3AA14B38E1C50AC8362176AE842992DA8C639_inline (Image_tBC1D03F63BF71132E9A5E472B8742F172A011E7E* __this, const RuntimeMethod* method) 
+{
+	{
+		//<source_info:./Library/PackageCache/com.unity.ugui@7056cb05de4c/Runtime/UGUI/UI/Core/Image.cs:422>
+		int32_t L_0 = __this->___m_Type;
+		return L_0;
+	}
+}
+// Method Definition Index: 73456
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR bool Image_get_preserveAspect_mCF10199F127659628F58CDC7C91E686816B34B5F_inline (Image_tBC1D03F63BF71132E9A5E472B8742F172A011E7E* __this, const RuntimeMethod* method) 
+{
+	{
+		//<source_info:./Library/PackageCache/com.unity.ugui@7056cb05de4c/Runtime/UGUI/UI/Core/Image.cs:429>
+		bool L_0 = __this->___m_PreserveAspect;
+		return L_0;
+	}
+}
+// Method Definition Index: 34979
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR bool Mathf_Approximately_m1DADD012A8FC82E11FB282501AE2EBBF9A77150B_inline (float ___0_a, float ___1_b, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Mathf_tE284D016E3B297B72311AAD9EB8F0E643F6A4682_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	bool V_0 = false;
+	{
+		float L_0 = ___1_b;
+		float L_1 = ___0_a;
+		float L_2;
+		L_2 = fabsf(((float)il2cpp_codegen_subtract(L_0, L_1)));
+		float L_3 = ___0_a;
+		float L_4;
+		L_4 = fabsf(L_3);
+		float L_5 = ___1_b;
+		float L_6;
+		L_6 = fabsf(L_5);
+		float L_7;
+		L_7 = Mathf_Max_mF5379E63D2BBAC76D090748695D833934F8AD051_inline(L_4, L_6, NULL);
+		float L_8 = ((Mathf_tE284D016E3B297B72311AAD9EB8F0E643F6A4682_StaticFields*)il2cpp_codegen_static_fields_for(Mathf_tE284D016E3B297B72311AAD9EB8F0E643F6A4682_il2cpp_TypeInfo_var))->___Epsilon;
+		float L_9;
+		L_9 = Mathf_Max_mF5379E63D2BBAC76D090748695D833934F8AD051_inline(((float)il2cpp_codegen_multiply((9.99999997E-07f), L_7)), ((float)il2cpp_codegen_multiply(L_8, (8.0f))), NULL);
+		V_0 = (bool)((((float)L_2) < ((float)L_9))? 1 : 0);
+		goto IL_0035;
+	}
+
+IL_0035:
+	{
+		bool L_10 = V_0;
+		return L_10;
+	}
+}
+// Method Definition Index: 34974
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR float Mathf_Clamp01_mA7E048DBDA832D399A581BE4D6DED9FA44CE0F14_inline (float ___0_value, const RuntimeMethod* method) 
+{
+	bool V_0 = false;
+	float V_1 = 0.0f;
+	bool V_2 = false;
+	{
+		float L_0 = ___0_value;
+		V_0 = (bool)((((float)L_0) < ((float)(0.0f)))? 1 : 0);
+		bool L_1 = V_0;
+		if (!L_1)
+		{
+			goto IL_0015;
+		}
+	}
+	{
+		V_1 = (0.0f);
+		goto IL_002d;
+	}
+
+IL_0015:
+	{
+		float L_2 = ___0_value;
+		V_2 = (bool)((((float)L_2) > ((float)(1.0f)))? 1 : 0);
+		bool L_3 = V_2;
+		if (!L_3)
+		{
+			goto IL_0029;
+		}
+	}
+	{
+		V_1 = (1.0f);
+		goto IL_002d;
+	}
+
+IL_0029:
+	{
+		float L_4 = ___0_value;
+		V_1 = L_4;
+		goto IL_002d;
+	}
+
+IL_002d:
+	{
+		float L_5 = V_1;
+		return L_5;
+	}
+}
+// Method Definition Index: 34975
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR float Mathf_Lerp_m47EF2FFB7647BD0A1FDC26DC03E28B19812139B5_inline (float ___0_a, float ___1_b, float ___2_t, const RuntimeMethod* method) 
+{
+	float V_0 = 0.0f;
+	{
+		float L_0 = ___0_a;
+		float L_1 = ___1_b;
+		float L_2 = ___0_a;
+		float L_3 = ___2_t;
+		float L_4;
+		L_4 = Mathf_Clamp01_mA7E048DBDA832D399A581BE4D6DED9FA44CE0F14_inline(L_3, NULL);
+		V_0 = ((float)il2cpp_codegen_add(L_0, ((float)il2cpp_codegen_multiply(((float)il2cpp_codegen_subtract(L_1, L_2)), L_4))));
+		goto IL_0010;
+	}
+
+IL_0010:
+	{
+		float L_5 = V_0;
+		return L_5;
+	}
+}
+// Method Definition Index: 34717
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void Color__ctor_m3786F0D6E510D9CFA544523A955870BD2A514C8C_inline (Color_tD001788D726C3A7F1379BEED0260B9591F440C1F* __this, float ___0_r, float ___1_g, float ___2_b, float ___3_a, const RuntimeMethod* method) 
+{
+	{
+		float L_0 = ___0_r;
+		__this->___r = L_0;
+		float L_1 = ___1_g;
+		__this->___g = L_1;
+		float L_2 = ___2_b;
+		__this->___b = L_2;
+		float L_3 = ___3_a;
+		__this->___a = L_3;
+		return;
+	}
+}
+// Method Definition Index: 73145
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR ButtonClickedEvent_t8EA72E90B3BD1392FB3B3EF167D5121C23569E4C* Button_get_onClick_m701712A7F7F000CC80D517C4510697E15722C35C_inline (Button_t6786514A57F7AFDEE5431112FEA0CAB24F5AE098* __this, const RuntimeMethod* method) 
+{
+	{
+		//<source_info:./Library/PackageCache/com.unity.ugui@7056cb05de4c/Runtime/UGUI/UI/Core/Button.cs:60>
+		ButtonClickedEvent_t8EA72E90B3BD1392FB3B3EF167D5121C23569E4C* L_0 = __this->___m_OnClick;
+		return L_0;
+	}
+}
+// Method Definition Index: 34957
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR float Mathf_Max_mF5379E63D2BBAC76D090748695D833934F8AD051_inline (float ___0_a, float ___1_b, const RuntimeMethod* method) 
+{
+	float V_0 = 0.0f;
+	float G_B3_0 = 0.0f;
+	{
+		float L_0 = ___0_a;
+		float L_1 = ___1_b;
+		if ((((float)L_0) > ((float)L_1)))
+		{
+			goto IL_0008;
+		}
+	}
+	{
+		float L_2 = ___1_b;
+		G_B3_0 = L_2;
+		goto IL_0009;
+	}
+
+IL_0008:
+	{
+		float L_3 = ___0_a;
+		G_B3_0 = L_3;
+	}
+
+IL_0009:
+	{
+		V_0 = G_B3_0;
+		goto IL_000c;
+	}
+
+IL_000c:
+	{
+		float L_4 = V_0;
+		return L_4;
+	}
+}
+// Method Definition Index: 34889
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 Vector3_op_Multiply_m87BA7C578F96C8E49BB07088DAAC4649F83B0353_inline (Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 ___0_a, float ___1_d, const RuntimeMethod* method) 
+{
+	Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 V_0;
+	memset((&V_0), 0, sizeof(V_0));
+	{
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_0 = ___0_a;
+		float L_1 = L_0.___x;
+		float L_2 = ___1_d;
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_3 = ___0_a;
+		float L_4 = L_3.___y;
+		float L_5 = ___1_d;
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_6 = ___0_a;
+		float L_7 = L_6.___z;
+		float L_8 = ___1_d;
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_9;
+		memset((&L_9), 0, sizeof(L_9));
+		Vector3__ctor_m376936E6B999EF1ECBE57D990A386303E2283DE0_inline((&L_9), ((float)il2cpp_codegen_multiply(L_1, L_2)), ((float)il2cpp_codegen_multiply(L_4, L_5)), ((float)il2cpp_codegen_multiply(L_7, L_8)), NULL);
+		V_0 = L_9;
+		goto IL_0021;
+	}
+
+IL_0021:
+	{
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_10 = V_0;
+		return L_10;
+	}
+}
+// Method Definition Index: 34880
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 Vector3_get_forward_mAA55A7034304DF8B2152EAD49AE779FC4CA2EB4A_inline (const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 V_0;
+	memset((&V_0), 0, sizeof(V_0));
+	{
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_0 = ((Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2_StaticFields*)il2cpp_codegen_static_fields_for(Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2_il2cpp_TypeInfo_var))->___forwardVector;
+		V_0 = L_0;
+		goto IL_0009;
+	}
+
+IL_0009:
+	{
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_1 = V_0;
+		return L_1;
+	}
+}
+// Method Definition Index: 74744
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 PointerEventData_get_position_m5BE71C28EB72EFB8435749E4E6E839213AEF458C_inline (PointerEventData_t9670F3C7D823CCB738A1604C72A1EB90292396FB* __this, const RuntimeMethod* method) 
+{
+	{
+		//<source_info:./Library/PackageCache/com.unity.ugui@7056cb05de4c/Runtime/UGUI/EventSystem/EventData/PointerEventData.cs:117>
+		Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 L_0 = __this->___U3CpositionU3Ek__BackingField;
+		return L_0;
+	}
+}
+// Method Definition Index: 23486
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Pointer_t800EF2832B62E889AC9C182E3B18098AF220E32A* Pointer_get_current_m207443803344C305DEAAEBA56C445980D6C22CB3_inline (const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Pointer_t800EF2832B62E889AC9C182E3B18098AF220E32A_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@be6c4fd0abf5/InputSystem/Devices/Pointer.cs:198>
+		Pointer_t800EF2832B62E889AC9C182E3B18098AF220E32A* L_0 = ((Pointer_t800EF2832B62E889AC9C182E3B18098AF220E32A_StaticFields*)il2cpp_codegen_static_fields_for(Pointer_t800EF2832B62E889AC9C182E3B18098AF220E32A_il2cpp_TypeInfo_var))->___U3CcurrentU3Ek__BackingField;
+		return L_0;
+	}
+}
+// Method Definition Index: 23482
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR ButtonControl_t85949109B98AAF5B7ADC0285F0EC98A61EC88ECF* Pointer_get_press_mAA52CB31F8DC8DB039435D78EB327F79ACD937AD_inline (Pointer_t800EF2832B62E889AC9C182E3B18098AF220E32A* __this, const RuntimeMethod* method) 
+{
+	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@be6c4fd0abf5/InputSystem/Devices/Pointer.cs:184>
+		ButtonControl_t85949109B98AAF5B7ADC0285F0EC98A61EC88ECF* L_0 = __this->___U3CpressU3Ek__BackingField;
+		return L_0;
+	}
+}
+// Method Definition Index: 23474
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Vector2Control_t8D1B4021A1D82671AF916D3C0A476AA94E46A432* Pointer_get_position_m4286004169788483EEDA6AF833CEFDB04FEDF3D8_inline (Pointer_t800EF2832B62E889AC9C182E3B18098AF220E32A* __this, const RuntimeMethod* method) 
+{
+	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@be6c4fd0abf5/InputSystem/Devices/Pointer.cs:104>
+		Vector2Control_t8D1B4021A1D82671AF916D3C0A476AA94E46A432* L_0 = __this->___U3CpositionU3Ek__BackingField;
+		return L_0;
+	}
+}
+// Method Definition Index: 33447
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR float Rect_get_x_mB267B718E0D067F2BAE31BA477647FBF964916EB_inline (Rect_tA04E0F8A1830E767F40FB27ECD8D309303571F0D* __this, const RuntimeMethod* method) 
+{
+	float V_0 = 0.0f;
+	{
+		float L_0 = __this->___m_XMin;
+		V_0 = L_0;
+		goto IL_000a;
+	}
+
+IL_000a:
+	{
+		float L_1 = V_0;
+		return L_1;
+	}
+}
+// Method Definition Index: 33449
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR float Rect_get_y_mC733E8D49F3CE21B2A3D40A1B72D687F22C97F49_inline (Rect_tA04E0F8A1830E767F40FB27ECD8D309303571F0D* __this, const RuntimeMethod* method) 
+{
+	float V_0 = 0.0f;
+	{
+		float L_0 = __this->___m_YMin;
+		V_0 = L_0;
+		goto IL_000a;
+	}
+
+IL_000a:
+	{
+		float L_1 = V_0;
+		return L_1;
+	}
+}
+// Method Definition Index: 33458
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR float Rect_get_width_m620D67551372073C9C32C4C4624C2A5713F7F9A9_inline (Rect_tA04E0F8A1830E767F40FB27ECD8D309303571F0D* __this, const RuntimeMethod* method) 
+{
+	float V_0 = 0.0f;
+	{
+		float L_0 = __this->___m_Width;
+		V_0 = L_0;
+		goto IL_000a;
+	}
+
+IL_000a:
+	{
+		float L_1 = V_0;
+		return L_1;
+	}
+}
+// Method Definition Index: 33460
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR float Rect_get_height_mE1AA6C6C725CCD2D317BD2157396D3CF7D47C9D8_inline (Rect_tA04E0F8A1830E767F40FB27ECD8D309303571F0D* __this, const RuntimeMethod* method) 
+{
+	float V_0 = 0.0f;
+	{
+		float L_0 = __this->___m_Height;
+		V_0 = L_0;
+		goto IL_000a;
+	}
+
+IL_000a:
+	{
+		float L_1 = V_0;
+		return L_1;
+	}
+}

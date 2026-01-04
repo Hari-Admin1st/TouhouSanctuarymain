@@ -1,0 +1,20 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1045 &1
+EditorBuildSettings:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Scenes:
+  - enabled: 1
+    path: Assets/_Project/Scenes/StartScene.unity
+    guid: e2b64053028ba134f80dc9a0011ed4ad
+  - enabled: 1
+    path: Assets/_Project/Scenes/SampleScene.unity
+    guid: 99c9720ab356a0642a771bea13969a05
+  m_configObjects:
+    com.unity.adaptiveperformance.google.android.provider_settings: {fileID: 11400000, guid: e4f36b93744ebb64986cb5ad351c0430, type: 2}
+    com.unity.adaptiveperformance.loader_settings: {fileID: 11400000, guid: c68925f35e610d546880d8846f55987c, type: 2}
+    com.unity.adaptiveperformance.simulator.provider_settings: {fileID: 11400000, guid: 888b0f2b5c38c6e44b5ed112754a8c24, type: 2}
+    com.unity.input.settings: {fileID: 11400000, guid: fa6cf87177c1b964dab82732e011a3d0, type: 2}
+    com.unity.input.settings.actions: {fileID: -944628639613478452, guid: 052faaac586de48259a63d0c4782560b, type: 3}
+  m_UseUCBPForAssetBundles: 0
